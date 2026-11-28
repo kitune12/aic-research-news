@@ -1,0 +1,126 @@
+{
+  "date": "2026-11-29",
+  "top": {
+    "kicker": "AI政策",
+    "headline": "政府、AI法改正の骨子 命令違反に罰則",
+    "subhead": "高性能AI事業者に悪用防止と重大事案の報告を義務づけ",
+    "lead": "政府の人工知能戦略専門調査会は27日、AI法改正案の骨子をまとめた。",
+    "body": [
+      "骨子では、高性能AIの事業者にサイバー攻撃などへの悪用を防ぐ義務と、重大な事案を国へ報告する義務を課す。国には勧告や命令の権限を与え、命令に違反した場合の罰則を定めるとしている。",
+      "改正案は近く策定し、国会への提出を目指す。現時点は骨子の段階で、法律として成立したものではない。",
+      "これまで促進を中心としてきた法律が、拘束力のある規律へ向かう動きといえる。"
+    ],
+    "url": "https://www.nippon.com/ja/articles/-/58130",
+    "source": "時事通信（nippon.com）",
+    "image": {
+      "src": "https://nippon.ismcdn.jp/mwimgs/e/0/1200wm/img_e0e7a7d406a4ffa53925a7d50d22c9e543421.jpg"
+    }
+  },
+  "stories": [
+    {
+      "kicker": "市場",
+      "headline": "日経平均、週間2,274円高で58,711円",
+      "body": "日経平均は週間で2,274.46円（+4.03%）上昇し、58,711.11円で週を越した。来週の予想レンジは5万6,000〜6万500円で、12月4日の米雇用統計と8〜9日のFOMCが焦点となる。",
+      "url": "https://diamond.jp/zai/articles/-/1076175",
+      "source": "ザイ・オンライン",
+      "image": {
+        "src": "https://dfinance.ismcdn.jp/zai/mwimgs/7/6/-/img_7618914a5dc65b044fee6e6e4c4eb1855732.png"
+      }
+    },
+    {
+      "kicker": "AI",
+      "headline": "OpenAI、Appleを反訴",
+      "body": "OpenAIは、Appleが夏に起こした訴訟に対して反訴した。営業秘密の窃取と、共通サプライヤーへの威圧があったと主張している。Financial Timesの報道という。",
+      "url": "https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/",
+      "source": "The Decoder",
+      "image": {
+        "src": "https://the-decoder.com/wp-content/uploads/2026/11/openai_apple.png"
+      }
+    },
+    {
+      "kicker": "研究",
+      "headline": "DeepMindの新試験、繰り返しで露呈するAIの弱点",
+      "body": "DeepMindの「Humanity's First Exam」では、18モデルのうち、繰り返しや変種の全てで無誤答だったモデルはなかった。誤りの73%は視覚認識に由来するという。",
+      "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/",
+      "source": "The Decoder",
+      "image": {
+        "src": "https://the-decoder.com/wp-content/uploads/2026/11/neural_network_coffee.png"
+      }
+    },
+    {
+      "kicker": "ロボット",
+      "headline": "Embo、シードで1億1,000万ドル調達",
+      "body": "ロボット向けAIを開発するEmboが、シードラウンドで1億1,000万ドルを調達した。a16zが主導し、Khosla Ventures、DST Global、Nvidiaが参加した。world model型のロボットAIを手がける。",
+      "url": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/",
+      "source": "The Decoder",
+      "image": {
+        "src": "https://the-decoder.com/wp-content/uploads/2026/11/embo_logo-1200x675.png"
+      }
+    },
+    {
+      "kicker": "農業",
+      "headline": "新米の1等米比率79.7%",
+      "body": "10月末までの検査で、新米の1等米比率は79.7%だった。長雨が懸念されたが、品質はおおむね平年並みとされる。",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261127de82378",
+      "source": "NHK",
+      "image": {
+        "src": "https://imgu.web.nhk/news/u/news/nd/kiji/20261127de82378/20261127de82378_E0000216443_1_l.jpg"
+      }
+    },
+    {
+      "kicker": "開発",
+      "headline": "24KBのアセンブリ製OSでQwen3-0.6Bを実行",
+      "body": "バイナリが24,252バイトのOSで、Qwen3-0.6Bを動かした。起動は74〜94msで、llama.cpp比で最大54%高速という。数値は開発者の自己申告。",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
+      "source": "Tom's Hardware",
+      "image": {
+        "src": "https://cdn.mos.cms.futurecdn.net/Hq9boHAew6Tq3qR8Vsnd6c-1920-80.jpg"
+      }
+    },
+    {
+      "kicker": "アプリ",
+      "headline": "ChatGPTのAndroid版に通話や画面読み取りの兆し",
+      "body": "ChatGPTのAndroidアプリ（v1.2026.328）の解析で、通話、テキスト送受信、画面読み取りに関連する文字列が見つかった。記事は、機能が提供されない可能性もあると明記している。",
+      "url": "https://www.digitaltrends.com/computing/chatgpt-on-android-is-apparently-learning-to-call-text-and-read-your-screen/",
+      "source": "Digital Trends",
+      "image": {
+        "src": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2025/10/chatgpt-phone.jpg?resize=1200%2C630&ssl=1"
+      }
+    },
+    {
+      "kicker": "SaaS",
+      "headline": "DataLabs、八千代エンジニヤリングと資本業務提携",
+      "body": "建設向け3DデータのDataLabsが、八千代エンジニヤリングと資本業務提携した。金額は非公開。鉄筋検査のModelyとHatsulyの累計導入は500社。",
+      "url": "https://thebridge.jp/2026/11/datalabs-yachiyo-capital-alliance",
+      "source": "THE BRIDGE",
+      "image": {
+        "src": "https://i0.wp.com/thebridge.jp/wp-content/uploads/2026/11/screenshot_581695.png?resize=1200%2C675&ssl=1"
+      }
+    }
+  ],
+  "briefs": [
+    "来週は米雇用統計とFOMCが焦点",
+    "AIは「一度解ける」より「毎回解ける」が問われる",
+    "AI法は骨子段階、詳細な要件はこれから"
+  ],
+  "column": {
+    "title": "編集後記",
+    "body": "政府は高性能AIに報告義務や命令権限を設ける方向を示し、研究の側では繰り返しても誤らない信頼性が問われている。規律も評価も、AIを一度うまく動かせるかではなく、安定して任せられるかへ重心が移りつつある。"
+  },
+  "issue_no": 17,
+  "_build": "1795903754",
+  "numbers": [
+    {
+      "value": "7,297.49",
+      "label": "S&P500（11/27 終値・▲1.60%）"
+    },
+    {
+      "value": "58,711円",
+      "label": "日経平均（11/27 終値・▲2.11%）"
+    },
+    {
+      "value": "159.51円",
+      "label": "ドル円（11/28 14:20 時点・▲0.15%）"
+    }
+  ]
+}
