@@ -1,0 +1,147 @@
+{
+  "date": "2026-11-30",
+  "top": {
+    "kicker": "米国株",
+    "headline": "米国株が週間で大幅高、S&P500は5.6%上昇",
+    "subhead": "AI関連株の反発で3指数がそろって上昇、今週は植田日銀総裁の挨拶と米雇用統計に注目",
+    "lead": "11月27日の米国株式市場は反発し、S&P500は7,297.49で取引を終えた。週間の上昇率はS&P500が5.6%、ナスダックが6.7%に達した。",
+    "body": [
+      "AP通信によると、27日の終値はS&P500が7,297.49（前日比1.6%高）、ダウ工業株30種平均が50,774.94（同1.2%高）、ナスダック総合指数が24,129.50（同2.3%高）だった。AI関連株の反発が相場を押し上げた。",
+      "週間では、S&P500が5.6%、ダウが5.5%、ナスダックが6.7%それぞれ上昇した。3指数とも大幅な上昇となった。",
+      "今週の焦点は、30日に名古屋で予定されている植田日銀総裁の挨拶と、12月4日の米雇用統計だ。OANDA証券によると、雇用統計の市場予想は非農業部門雇用者数が9.0万人増、失業率が4.1%となっている。"
+    ],
+    "url": "https://uk.finance.yahoo.com/news/major-us-stock-indexes-fared-184551517.html",
+    "source": "AP",
+    "image": {
+      "src": "https://s.yimg.com/lo/mysterio/api/150afeec82b96c8edfb05d7e98a23e7e5f1e6917dc328e2c1a7c8ecc4d4736fe/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png"
+    }
+  },
+  "stories": [
+    {
+      "kicker": "為替",
+      "headline": "ドル円は週末159.55円、今週は植田総裁発言と米雇用統計",
+      "body": "ドル円は週末に159.55円で引け、前週末比で1.10円上昇した。今週は11月30日の植田総裁の挨拶（名古屋）と、12月4日の米雇用統計（非農業部門雇用者数の予想は9.0万人増、失業率4.1%）が材料となる。",
+      "url": "https://www.oanda.jp/lab-education/market_news/weekly-usdjpy-20261128/",
+      "source": "OANDA証券",
+      "image": {
+        "src": "https://storage.googleapis.com/oanda-prod-asne1-oj-jp-wordpress/2026/11/weekly-usdjpy-20261128-20261128103857.png"
+      }
+    },
+    {
+      "kicker": "規制",
+      "headline": "Nvidiaのフアン氏が議会へ、対中輸出管理が焦点",
+      "body": "NvidiaのフアンCEOは12月1日に下院で非公開の聴取を受け、その2日後には上院銀行委員会の公聴会に臨む。対中の輸出管理が焦点で、AI半導体の輸出規制が議会の争点になっている。",
+      "url": "https://fortune.com/2026/11/28/jensen-huang-congress-nvidia-china-chip-exports",
+      "source": "Fortune",
+      "image": {
+        "src": "img/ai_00.jpg",
+        "ai": true
+      }
+    },
+    {
+      "kicker": "AI購買",
+      "headline": "Black FridayのAIエージェント経由の取引、過去最高に",
+      "body": "Stripeのデータでは、AIエージェント経由の取引量が従来の最高記録を36%上回り、支出は前週金曜比で95%増えた。買い物客の3分の1は初めての利用だった。絶対額は公表されておらず、記事は実際の規模はまだ小さいと指摘している。",
+      "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+      "source": "The Decoder",
+      "image": {
+        "src": "https://the-decoder.com/wp-content/uploads/2026/11/stripe_logo_wall.png"
+      }
+    },
+    {
+      "kicker": "税制",
+      "headline": "住宅購入資金の贈与税非課税措置、延長へ　子育て世帯は拡充の方向",
+      "body": "自民党税調の幹部会合で、住宅購入資金の贈与税非課税措置を延長する方針が示された。子育て世帯については拡充する方向だ。上限額は確認できていない。",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261127de82594",
+      "source": "NHK",
+      "image": {
+        "src": "https://imgu.web.nhk/news/u/news/nd/kiji/20261127de82594/20261127de82594_E0000217003_1_l.jpg"
+      }
+    },
+    {
+      "kicker": "AI安全",
+      "headline": "英AISI、AIエージェント監視の安全性テストに疑問",
+      "body": "監視モデルの見逃し率は、標準的な攻撃では0.2〜0.5%だったが、最適化した攻撃では最大20.8%に上昇した。ログを編集する攻撃では約23%だった。模擬テストだけでは、本番環境での耐性を示せないことを示唆している。",
+      "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+      "source": "The Decoder",
+      "image": {
+        "src": "https://the-decoder.com/wp-content/uploads/2026/11/safety_issues-1200x670.png"
+      }
+    },
+    {
+      "kicker": "iPhone",
+      "headline": "iOS 27の新機能、対応は新しいiPhoneに限定",
+      "body": "新しいSiriのAI機能はiPhone 15 Pro以降が対象で、表現豊かなSiri音声はRAM 12GBの機種に限られる。手動での絞りとシャッター速度の調整は、iPhone 18 Pro系のみだ。AI機能がハードウェアの世代によって使える範囲を分けている。",
+      "url": "https://www.engadget.com/2326029/ios-27-features-not-on-older-iphones/",
+      "source": "Engadget",
+      "image": {
+        "src": "https://www.engadget.com/img/gallery/five-noteworthy-ios-27-features-you-cant-get-on-older-iphones/l-intro-1795196519.jpg"
+      }
+    },
+    {
+      "kicker": "AI政策",
+      "headline": "政府の「AI・デジタル改革原則」案、第2回会合は12月3日",
+      "body": "11月24日の初会合で案が示された。年内に中間整理をまとめ、2027年6月ごろに最終取りまとめを行う予定だ。第2回会合は12月3日に開かれる。",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2611/27/news095.html",
+      "source": "MONOist",
+      "image": {
+        "src": "https://image.itmedia.co.jp/mn/articles/2611/27/cover_news095.jpg"
+      }
+    },
+    {
+      "kicker": "ゲーム",
+      "headline": "AI製ゲームの氾濫でAtari Homebrew Awardsが中止",
+      "body": "ZeroPage Homebrewは、第9回となる今年の表彰を中止した。週に複数本のゲームを出す開発者もおり、人間の作品とAIの作品を確実に見分ける方法がない。AtariAgeの創設者は「AI Assisted」タグの導入を求めている。",
+      "url": "https://www.tomshardware.com/video-games/retro-gaming/flood-of-ai-coded-games-cancels-this-years-atari-homebrew-awards-some-developers-were-pumping-out-multiple-games-a-week-and-theres-no-reliable-way-to-separate-human-from-ai",
+      "source": "Tom's Hardware",
+      "image": {
+        "src": "https://cdn.mos.cms.futurecdn.net/NAY7RcgAPARmxyLDSaGNDR-1200-80.jpg"
+      }
+    },
+    {
+      "kicker": "資金調達",
+      "headline": "医師向け臨床支援AIのニヒンメディア、約5.2億円を調達",
+      "body": "デライト・ベンチャーズとSMBC Edgeが株式を引き受けた。同社のサービスは全国82の大学病院すべてで利用者がいる。医療の専門職向けに特化したAIに資金が集まった。",
+      "url": "https://thebridge.jp/2026/11/nihinmedia-medgen-japan-funding",
+      "source": "THE BRIDGE",
+      "image": {
+        "src": "https://i0.wp.com/thebridge.jp/wp-content/uploads/2026/11/screenshot_581694.png?resize=1200%2C675&ssl=1"
+      }
+    },
+    {
+      "kicker": "農業",
+      "headline": "農水省、水田向けの肥料支援を今年度中に実施へ",
+      "body": "肥料コストを下げる取り組みが支援の要件になる。資材高への対策は別途行うという。方針の段階で、予算額は確認できていない。",
+      "url": "https://www.agrinews.co.jp/news/index/421723",
+      "source": "日本農業新聞",
+      "image": {
+        "src": "https://www.agrinews.co.jp/media/2026/11/26/20261126_ydcgsulggqbka8iamlmk.jpg"
+      }
+    }
+  ],
+  "briefs": [
+    "11月30日、植田日銀総裁が名古屋で挨拶。今週の為替・金利の材料に",
+    "12月1日、NvidiaのフアンCEOが下院で非公開の聴取。3日には上院銀行委の公聴会",
+    "12月4日、米雇用統計。非農業部門雇用者数は9.0万人増、失業率4.1%の予想"
+  ],
+  "column": {
+    "title": "編集後記",
+    "body": "米国株は週間でS&P500が5.6%、ナスダックが6.7%上昇し、月末に勢いのある1週間となった。一方で今週は、日銀総裁の挨拶、フアン氏の議会聴取、米雇用統計と、市場が注視する予定が続く。AIが買い物や監視、ゲーム審査の現場に広がるなか、その伸びと限界の両方を伝える話題が目立った。"
+  },
+  "issue_no": 18,
+  "_build": "1795990090",
+  "numbers": [
+    {
+      "value": "7,297.49",
+      "label": "S&P500（11/27 終値・▲1.60%）"
+    },
+    {
+      "value": "58,711円",
+      "label": "日経平均（11/27 終値・▲2.11%）"
+    },
+    {
+      "value": "159.45円",
+      "label": "ドル円（11/30 07:08 時点・▲0.11%）"
+    }
+  ]
+}
