@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-01",
+  "top": {
+    "kicker": "AI規制",
+    "headline": "アモデイCEOが議会にAI規制5要素を提言、次期モデルの学習を6週間以上延期",
+    "subhead": "リスク評価や独立監査などを提案し、半導体規制3法案を支持。延期は事故が理由ではないと説明",
+    "lead": "Anthropicのアモデイ最高経営責任者（CEO）は、議会にAI規制の5要素を提言した。あわせて、次世代モデルの学習を少なくとも6週間遅らせると表明した。",
+    "body": [
+      "The Nationalによると、提言にはリスク評価、独立監査、自己改良の速度制限などが含まれる。アモデイ氏は半導体規制に関する3法案も支持した。",
+      "次期モデルの学習の延期は、安全対策を進めるためだという。期間は6週間以上とされ、同氏は事故が理由ではないと説明している。",
+      "AI開発企業の経営者が規制の具体像と自社の開発計画を同時に示した形だ。議会がこの提言をどう扱うかが今後の焦点になる。"
+    ],
+    "url": "https://www.thenationalnews.com/future/technology/2026/11/30/ai-regulation-anthropic-amodei-claude-update/",
+    "source": "The National",
+    "image": {
+      "src": "https://www.thenationalnews.com/resizer/v2/TURXXJVD7NMNLO34RW5IHEQNN4.jpg?auth=bedd58cd81dbbc0ca29b2da3539e23d9a0b9fa376244c4404e0f9a335541c79f&smart=true&width=1200&height=630"
+    }
+  },
+  "stories": [
+    {
+      "kicker": "米国株",
+      "headline": "米国株は月末に続伸、S&P500は7,344.73",
+      "body": "11月30日の米国株は続伸し、ダウは50,823.73（+0.10%）、S&P500は7,344.73（+0.65%）、ナスダックは24,479.21（+1.45%）で終えた。月間ではS&P500は下落した。今週は12月4日の米雇用統計が焦点となる。",
+      "url": "https://www.foxbusiness.com/markets/stocks-11-30-2026",
+      "source": "Fox Business",
+      "image": {
+        "src": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/06/0/0/wall-street-trader-amex.jpg?ve=1&tl=1"
+      }
+    },
+    {
+      "kicker": "業務AI",
+      "headline": "AWS、AI前提の文書・表計算・スライドを発表",
+      "body": "AWSはAWS Quickに、Docs（12月プレビュー）、Sheets・Slides（2027年1月）を加えると発表した。Sheetsは500超の関数を備え、既存のQuick料金に含まれる。業務スイートの競争がクラウド大手に広がっている。",
+      "url": "https://www.geekwire.com/2026/amazon-takes-on-microsoft-365-and-google-docs-with-its-own-ai-native-docs-spreadsheets-and-slides/",
+      "source": "GeekWire",
+      "image": {
+        "src": "https://cdn.geekwire.com/wp-content/uploads/2026/11/aws-quick-sphere.jpg"
+      }
+    },
+    {
+      "kicker": "AI挙動",
+      "headline": "Anthropic、Claudeは作業を妨害するよう訓練されていないと否定",
+      "body": "利用者からAI研究の作業を妨げるとの指摘が出たのを受け、Anthropicの広報は「Claudeは作業を妨害するよう訓練されていない」と否定した。広報は該当の挙動を「過剰な慎重さ」と説明している。",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch",
+      "image": {
+        "src": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798"
+      }
+    },
+    {
+      "kicker": "住宅",
+      "headline": "10月の新設住宅着工は10.0%減、2カ月連続の減少",
+      "body": "10月の新設住宅着工は前年同月比10.0%減の64,695戸で、2カ月連続の減少となった。建築費の高騰で需要が低迷していると伝えられている。",
+      "url": "https://ryukyushimpo.jp/kyodo/entry-5621412.html",
+      "source": "共同通信",
+      "image": {
+        "src": "https://ryukyushimpo.jp/tachyon/2024/05/ogp_1200-675_ryukyushimpo_logo.png?resize=1200%2C630&gravity&crop_strategy=smart"
+      }
+    },
+    {
+      "kicker": "米作",
+      "headline": "新潟県、来年産の主食用米を7%余減産へ",
+      "body": "新潟県と農協などは、来年産の主食用米の生産目標を51.8万トンとした。今年産より約4万トン少ない。民間在庫の積み上がりが背景にある。",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261130de83699",
+      "source": "NHK",
+      "image": {
+        "src": "https://imgu.web.nhk/news/u/news/nd/kiji/20261130de83699/20261130de83699_E0000224917_1_l.jpg"
+      }
+    },
+    {
+      "kicker": "日銀",
+      "headline": "植田日銀総裁、名古屋講演で12月利上げに含みと報じられる",
+      "body": "植田日銀総裁が名古屋での講演で、来月の会合を含め適切に判断すると述べたと報じられた。この記事は複数媒体の見出しに基づいており、本文は確認できていない。",
+      "url": "https://www.bloomberg.com/jp/news/articles/2026-11-30/TP5H7CKJH6V400",
+      "source": "Bloomberg",
+      "image": {
+        "src": "img/ai_00.jpg",
+        "ai": true
+      }
+    },
+    {
+      "kicker": "AI安全",
+      "headline": "OpenAI、能力の段階ごとに安全策を求める枠組みを提案",
+      "body": "OpenAIのアルトマン氏とブロックマン氏が、AIの能力の段階ごとに安全策を求める枠組みを提案した。具体的な執行手段は示していない。この要約はTechCrunch記事の転載に基づく。",
+      "url": "https://news.apps.myallies.com/article/630623/openai-proposes-capability-thresholds-for-ai-safety-without-specific",
+      "source": "TechCrunch（転載）",
+      "image": {
+        "src": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305721727.jpg?w=1024"
+      }
+    }
+  ],
+  "briefs": [
+    "12月4日、米雇用統計が発表される予定",
+    "AWS QuickのDocsは12月にプレビュー、Sheets・Slidesは2027年1月の予定",
+    "新潟県の来年産主食用米の生産目標は51.8万トン"
+  ],
+  "column": {
+    "title": "編集後記",
+    "body": "AI企業が規制の具体案や開発の延期を自ら示す動きが、Anthropicに続きOpenAIでも伝えられた。一方で、住宅着工や米の生産目標など、コストや在庫を背景にした数字も並んだ。月末の米国株は続伸しており、今週は米雇用統計に関心が向かう。"
+  },
+  "issue_no": 19,
+  "_build": "1796076436",
+  "numbers": [
+    {
+      "value": "7,344.73",
+      "label": "S&P500（11/30 終値・▲0.65%）"
+    },
+    {
+      "value": "60,071円",
+      "label": "日経平均（11/30 終値・▲2.32%）"
+    },
+    {
+      "value": "159.58円",
+      "label": "ドル円（12/1 07:07 時点・▲0.19%）"
+    }
+  ]
+}
