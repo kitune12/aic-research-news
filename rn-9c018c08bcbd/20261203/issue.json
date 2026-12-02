@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-03",
+  "top": {
+    "kicker": "EU規制",
+    "headline": "EU AI法、12月2日から新たな禁止規定が適用開始、生成AIの表示義務の猶予も終了",
+    "subhead": "AI生成の児童性的虐待画像などが禁止に。高リスクAIの義務は2027年12月2日へ延期",
+    "lead": "EU AI法の新たな禁止規定が12月2日から適用された。生成AIの合成コンテンツ表示義務（50条2項）の猶予も同日で終わった。",
+    "body": [
+      "CEA Digital Lawによると、12月2日からAI生成の児童性的虐待画像と、同意のない性的画像が新たに禁止された。",
+      "生成AIが作る合成コンテンツに、それと分かる表示を付ける義務（50条2項）の猶予も終了した。一方、高リスク（附属書III）に当たるAIの義務は2027年12月2日へ延期されている。",
+      "生成AIを提供する事業者には、透かしなどの表示への対応がすぐに求められる形だ。EU向けにサービスを出す国内事業者も点検が必要になる。"
+    ],
+    "url": "https://ceadigilaw.org/en/blog/ai-act-new-prohibitions-and-content-marking-apply-from-today/",
+    "source": "CEA Digital Law",
+    "image": {
+      "src": "https://ceadigilaw.org/wp-content/uploads/2026/12/cea-digital-law-ai-act-new-prohibitions-content-marking.jpg"
+    }
+  },
+  "stories": [
+    {
+      "kicker": "AIデータ",
+      "headline": "破産のCharacter.AI、2,100万アカウント分のユーザーデータを1,000万ドルで売却へ",
+      "body": "破産したCharacter.AIが、米国の2,100万アカウント分のユーザーデータを1,000万ドルで匿名の入札者（Smirks and Pangs Acquisition LLC）に売却する見通しだ。州司法長官42人が反対している。破産時のAI利用者データ、特に未成年のデータの扱いが新たな論点になっている。",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "source": "TechCrunch",
+      "image": {
+        "src": "https://techcrunch.com/wp-content/uploads/2025/04/Screenshot-2025-04-22-at-1.24.23PM.png?resize=1200,672"
+      }
+    },
+    {
+      "kicker": "AI検索",
+      "headline": "Google、検索を個人向けAIエージェントにする計画と報道、2027年以降",
+      "body": "Business Insiderは社内の戦略文書をもとに、Googleが検索を個人向けのAIエージェントにする計画だと報じた。2027年以降に、メールの送信や買い物、事業者への電話を代行させる構想と伝えられる。Googleはコメントしておらず、公式の発表はない。",
+      "url": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
+      "source": "The Decoder",
+      "image": {
+        "src": "https://the-decoder.com/wp-content/uploads/2026/12/google_ai_agents.png"
+      }
+    },
+    {
+      "kicker": "AI研究",
+      "headline": "Ai2、オープンな調査エージェント「DR Tulu 2」を公開",
+      "body": "Ai2は、オープンな調査エージェント「DR Tulu 2」を公開した。4Bパラメータで蒸留を使わず、オープンな調査エージェントとして10のベンチマークのうち9で最高水準という。重み、コード、学習基盤も公開され、小型モデルでも調査エージェントが成り立つことを示した。",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "source": "Hugging Face Blog（Ai2）",
+      "image": {
+        "src": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/QQq0wmkssD9S-AMbK1H9Q.png"
+      }
+    },
+    {
+      "kicker": "半導体",
+      "headline": "NVIDIA、SpaceXと宇宙向け計算基盤「Vera Rubin NVL72」を発表",
+      "body": "NVIDIAはGTC Washington D.C.で、SpaceXと組んだ宇宙向けの計算基盤「Vera Rubin NVL72」を発表した。Rubin GPU 72基とVera CPU 36基を接続する構成だ。提供時期は決まっておらず、打ち上げ時期も一次発表には書かれていない。",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+      "source": "NVIDIA Newsroom",
+      "image": {
+        "src": "https://iprsoftwaremedia.com/219/files/202612/bd05cc4e817ccfe056c19e5fff2b369d/6b0e5be53d6332aeb6d60bf9_nvidia-space-computing-1600x900/nvidia-space-computing-1600x900_f38c28f4-b922-4adf-b4e0-832b17c2ffcf-prv.jpg?v=f38c28f4-b922-4adf-b4e0-832b17c2ffcf"
+      }
+    },
+    {
+      "kicker": "日本株",
+      "headline": "日経平均は12月2日に60,632円で上昇、ドル円は160円台後半",
+      "body": "12月2日の日経平均終値は60,632.73円で、前日比276.88円高だった。ドル円は東京15時時点で160.84円と円安水準にある。12月の日銀会合への関心が為替にも及んでいる。",
+      "url": "https://zai.diamond.jp/articles/-/500062",
+      "source": "ザイFX!",
+      "image": {
+        "src": "https://zai.diamond.jp/mwimgs/d/e/-/img_de5845d33aad6b8661ac5aaa2d18e5ff58015.png"
+      }
+    },
+    {
+      "kicker": "鳥インフル",
+      "headline": "埼玉県杉戸町の採卵鶏農場で鳥インフル疑い、今季国内6例目",
+      "body": "農林水産省は12月1日、埼玉県杉戸町の採卵鶏農場（約1.8万羽）で高病原性鳥インフルエンザの疑似患畜を確認したと発表した。今シーズンの国内では6例目となる。発生が相次いでおり、卵の供給と価格に注意が要る。",
+      "url": "https://www.maff.go.jp/j/press/syouan/douei/261201.html",
+      "source": "農林水産省",
+      "image": {
+        "src": "img/ai_00.jpg",
+        "ai": true
+      }
+    },
+    {
+      "kicker": "資金調達",
+      "headline": "情シス向けポータル「Dolphin」のEntaar、約14億円を調達",
+      "body": "Entaarが総額約14億円を調達した。運営する「Dolphin」は、AIネイティブなITコンサルと、IT製品の選定・調達・共同購買を組み合わせた情シス部門向けのポータルだ。売り手にも開く流通基盤の構想も発表した。",
+      "url": "https://sogyotecho.jp/news/20261202entaar/",
+      "source": "創業手帳",
+      "image": {
+        "src": "https://sogyotecho.jp/wp-content/themes/techo-web/images/news/news_top_fundraising.webp"
+      }
+    },
+    {
+      "kicker": "税制",
+      "headline": "住宅購入資金の贈与非課税、延長・拡充を自民党税調が了承",
+      "body": "住宅を買うための資金の贈与について、最大1,000万円まで非課税とする措置の延長と拡充を、自民党税調が11月30日に了承した。詳しい内容は税制改正大綱で決まる見込みだ。",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261130de83981",
+      "source": "NHK",
+      "image": {
+        "src": "https://imgu.web.nhk/news/u/news/nd/kiji/20261130de83981/20261130de83981_E0000227023_1_l.jpg"
+      }
+    }
+  ],
+  "briefs": [
+    "米国株12月2日は、ダウが上昇、ナスダックが下落、S&P500はほぼ横ばい",
+    "埼玉県杉戸町の採卵鶏農場の鳥インフル疑い、今季国内6例目",
+    "EU AI法の高リスクAI（附属書III）の義務は2027年12月2日へ延期"
+  ],
+  "column": {
+    "title": "編集後記",
+    "body": "EUでは生成AIの表示義務の猶予が終わり、米国では破産企業のAI利用者データの売却に州司法長官が反対している。AIをめぐるルールが、規制と運用の両面で現実の場面に入ってきた。Googleの検索エージェント計画はあくまで報道の段階で、続報を見たい。"
+  },
+  "issue_no": 21,
+  "_build": "1796249291",
+  "numbers": [
+    {
+      "value": "7,401.26",
+      "label": "S&P500（12/2 終値・▼0.04%）"
+    },
+    {
+      "value": "60,633円",
+      "label": "日経平均（12/2 終値・▲0.46%）"
+    },
+    {
+      "value": "160.81円",
+      "label": "ドル円（12/3 07:08 時点・▲0.75%）"
+    }
+  ]
+}
