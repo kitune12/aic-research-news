@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-04",
+  "top": {
+    "kicker": "輸出管理",
+    "headline": "NVIDIAのフアンCEO、米上院で対中密輸を認める、コンプラ担当役員を新設へ",
+    "subhead": "取締役会に安保・輸出管理委員会、チップ追跡技術の導入も表明",
+    "lead": "NVIDIAのジェンスン・フアンCEOが12月3日、米上院銀行委員会で証言し、自社チップを搭載したコンピューターが中国へ密輸されていたことを認めた。",
+    "body": [
+      "Al Jazeeraによると、フアン氏は自社チップを搭載したコンピューターの対中密輸を認めた。再発を防ぐ対策として、コンプライアンス担当の役員を置くことを明らかにした。",
+      "あわせて、取締役会に安全保障・輸出管理を扱う委員会を設けることと、チップ追跡技術を導入することも表明した。",
+      "委員会は、商務長官が12月17日に出席しない場合に備え、召喚の権限を委員長に与えた。AIチップの輸出管理をめぐる議会の監視は、強まる方向にある。"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways",
+    "source": "Al Jazeera",
+    "image": {
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2307466324-1796326065.jpg?resize=1920%2C1440"
+    }
+  },
+  "stories": [
+    {
+      "kicker": "AI規制",
+      "headline": "政府、AI活用を妨げる規制の見直し工程表を2027年3月までに策定へ",
+      "body": "政府は、AIの活用を妨げる規制を見直すための工程表を、2027年3月までに策定する。1万6千以上の法令などを再点検する。",
+      "url": "https://ryukyushimpo.jp/kyodo/entry-5624493.html",
+      "source": "共同通信（琉球新報）",
+      "image": {
+        "src": "https://ryukyushimpo.jp/tachyon/2024/05/ogp_1200-675_ryukyushimpo_logo.png?resize=1200%2C630&gravity&crop_strategy=smart"
+      }
+    },
+    {
+      "kicker": "日本株",
+      "headline": "日経平均は12月3日に61,609.90円、6日続伸",
+      "body": "12月3日の日経平均株価の終値は61,609.90円で、前日より977.17円（1.61%）高かった。上昇は6営業日連続となった。",
+      "url": "https://www.zaikei.co.jp/article/20261203/880418.html",
+      "source": "財経新聞（フィスコ）",
+      "image": {
+        "src": "https://www.zaikei.co.jp/images/zaikei_og_image.jpg"
+      }
+    },
+    {
+      "kicker": "エージェント",
+      "headline": "Claude Managed AgentsがAmazon Bedrockでパブリックプレビュー",
+      "body": "Anthropicは12月2日、Claude Managed AgentsをAmazon Bedrockでパブリックプレビューとして提供開始した。追加料金はなく、モデルとAWSのリソースは既存の料金のままだ。導入企業の1社は、同じ精度でモデルコストが41%減ったと述べている。",
+      "url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
+      "source": "Anthropic",
+      "image": {
+        "src": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock/opengraph-image/og"
+      }
+    },
+    {
+      "kicker": "AI研究",
+      "headline": "Ai2、オープンなWebエージェント「MolmoWeb 2」を公開",
+      "body": "Ai2は12月2日、オープンなWebエージェント「MolmoWeb 2」を公開した。Online-Mind2Webのタスク成功率は、27Bモデルで75.3%、4Bモデルで60.3%だった。",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "source": "Hugging Face Blog（Ai2）",
+      "image": {
+        "src": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Tb7Gm0zs0ibw3PsL9fTyU.png"
+      }
+    },
+    {
+      "kicker": "開発ツール",
+      "headline": "Vercel MCPから、AI Gatewayのモデルを直接実行できるように",
+      "body": "Vercel MCPから、AI Gatewayのモデルを直接実行できるようになった。text、image、decision、extractionの4つのツールがある。別途APIキーは要らず、料金はチームのAI Gatewayクレジットから引かれ、画像は1回で最大4枚まで扱える。",
+      "url": "https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models",
+      "source": "Vercel Changelog",
+      "image": {
+        "src": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/1mV0SGMYzgYFHVhjDXUB6E/e90c2254c7e1524f75869498fb6a1a4a/vercel-mcp-ai-gateway-models.png"
+      }
+    },
+    {
+      "kicker": "米国株",
+      "headline": "米国株は12月3日にまちまち、ダウ下落・ナスダック上昇",
+      "body": "12月3日の米国株は、ダウ平均が51,157ドルで0.20%下げ、ナスダックは24,773で0.34%上げた。S&P500は7,400台で小幅高だった。",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/",
+      "source": "Motley Fool",
+      "image": {
+        "src": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F743170078e024778e35fe4eed349e8ac05aac77a-1280x854.jpg&w=1200&op=resize"
+      }
+    },
+    {
+      "kicker": "資金調達",
+      "headline": "eスポーツ運営のCELLORB、地銀系VCなどから5億円を調達",
+      "body": "eスポーツ「VARREL」を運営するCELLORBが、地銀系のVC5者などから5億円を調達した。株式調達の累計は15億円になる。ふくおかFG、京都銀行、伊予銀行、十六FG、七十七銀行の各グループVCが新たに加わった。",
+      "url": "https://thebridge.jp/2026/12/cellorb-varrel-regional-vc-funding",
+      "source": "THE BRIDGE",
+      "image": {
+        "src": "https://i0.wp.com/thebridge.jp/wp-content/uploads/2026/12/ogp_581775.png?resize=1200%2C675&ssl=1"
+      }
+    }
+  ],
+  "briefs": [
+    "米国株12月3日は、ダウが下落、ナスダックが上昇し、まちまち",
+    "農業は12月4日の食糧部会で、備蓄米の方針が示される予定",
+    "NVIDIAをめぐる上院委員会は、商務長官が12月17日に出席しない場合の召喚権限を委員長に付与"
+  ],
+  "column": {
+    "title": "編集後記",
+    "body": "NVIDIAのCEOが上院で対中密輸を認め、AIチップの輸出管理への監視が強まっている。国内では、AI活用を妨げる規制を見直す工程表づくりが始まる。海外では管理を締め、国内では緩める方向で、AIをめぐる制度の動きが並んだ日となった。"
+  },
+  "issue_no": 22,
+  "_build": "1796335859",
+  "numbers": [
+    {
+      "value": "7,405.98",
+      "label": "S&P500（12/3 終値・▲0.06%）"
+    },
+    {
+      "value": "61,610円",
+      "label": "日経平均（12/3 終値・▲1.61%）"
+    },
+    {
+      "value": "160.79円",
+      "label": "ドル円（12/4 07:10 時点・▲0.05%）"
+    }
+  ]
+}
