@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-05",
+  "top": {
+    "kicker": "米国株",
+    "headline": "米11月雇用統計は6,000人減、予想は9万人増　AI株安でハイテク下落",
+    "subhead": "WSJはOpenAIのQ4売上が社内目標未達と報道、QQQは2.6%下落",
+    "lead": "12月4日の米国株は、11月の雇用統計が予想を大きく下回ったことに加え、AI関連の悪材料も重なり、ハイテク株が下落した。",
+    "body": [
+      "Unusual Whalesによると、米11月の雇用統計は非農業部門の雇用者数が6,000人減だった。予想は9万人増。失業率は4.0%だった。",
+      "同サイトによれば、WSJはOpenAIの第4四半期の売上が社内目標に届かなかったと報じた（WSJ報道の引用）。",
+      "終値はQQQが2.6%安、SPYが1.5%安、DIAが0.8%安だった。指数そのものの終値は元の記事になく、ETFの値で記載している。"
+    ],
+    "url": "https://unusualwhales.com/news/stock-market-close-nvidia-ai-selloff-jobs-report-2026-12-04",
+    "source": "Unusual Whales",
+    "image": {
+      "src": "https://storage.ghost.io/c/da/89/da8911cd-a144-4d0d-bd28-eff773074ac3/content/images/2026/12/ss-2420558233-6.jpg"
+    }
+  },
+  "stories": [
+    {
+      "kicker": "セキュリティ",
+      "headline": "Chrome、ECDSA P-256のCA鍵に連なる証明書を2027年3月15日から不信任に",
+      "body": "Googleは、ECDSA P-256のCA鍵に連なる証明書を、2027年3月15日からChromeで信頼しないと発表した（12月3日）。該当するサイトには全画面の警告が出る。GoogleはCNSA 1.0に準拠したCAと、ハイブリッドML-KEM（X25519MLKEM768）を推奨している。サイト運営者は、証明書チェーンの鍵の種類を点検しておく必要がある。",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "source": "Google",
+      "image": {
+        "src": "https://blog.google/static/blogv2/images/google-1000x1000.png?version=pr20261202-2024"
+      }
+    },
+    {
+      "kicker": "AI規制",
+      "headline": "NSAなど、AI研究所に暗号解読研究への懸念　NYT報道",
+      "body": "Gizmodoは12月3日、NYTの報道を引用して伝えた。それによると、NSAはAnthropicとOpenAIに、暗号解読に関する研究の一時停止を求めた。NSA、ONCD、CISAは、AIの能力が暗号の安全性に及ぶことへの懸念を示している。RSA-2048に差し迫った危険はないとしつつ、新しい暗号への移行準備を求めたという（NYT報道の引用）。",
+      "url": "https://gizmodo.com/nsa-asks-ai-labs-to-please-stop-trying-to-break-cryptography-2000848817",
+      "source": "Gizmodo（NYT報道の引用）",
+      "image": {
+        "src": "https://gizmodo.com/app/uploads/2026/11/nsa-headquarters-fort-meade-1200x675.jpg"
+      }
+    },
+    {
+      "kicker": "日本株",
+      "headline": "日経平均は12月4日に59,944.73円、7営業日ぶり反落で6万円割れ",
+      "body": "12月4日の日経平均株価の終値は59,944.73円で、前日より1,665.17円（2.70%）安かった。7営業日ぶりの反落で、6万円を割り込んだ。下落の要因は、元の記事には書かれていない。",
+      "url": "https://www.zaikei.co.jp/article/20261204/880643.html",
+      "source": "財経新聞",
+      "image": {
+        "src": "https://www.zaikei.co.jp/images/zaikei_og_image.jpg"
+      }
+    },
+    {
+      "kicker": "オープンモデル",
+      "headline": "Alibaba、「Qwen4-35B-A3B」を公開　ネイティブ1Mコンテキスト",
+      "body": "Alibabaは「Qwen4-35B-A3B」を公開した（Hugging Face Blog、12月4日）。ライセンスはApache-2.0。1トークンあたりのアクティブパラメータは約3.8Bで、ネイティブで100万トークンのコンテキストを扱える。入力はテキスト、画像、動画に対応する。",
+      "url": "https://huggingface.co/blog/qwen4",
+      "source": "Hugging Face Blog",
+      "image": {
+        "src": "https://huggingface.co/blog/assets/qwen4/thumbnail.png"
+      }
+    },
+    {
+      "kicker": "医療AI",
+      "headline": "Google、医療向けオープンモデル「MedGemma 2」を公開",
+      "body": "Googleは12月3日、医療向けのオープンモデル「MedGemma 2」を公開した。Gemma 4をベースに、26B MoE（推論時のアクティブは4B）と、端末向けのE4Bがある。初代は18か月で1,000万ダウンロードを超え、派生モデルは1,000を超えた。",
+      "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+      "source": "Google",
+      "image": {
+        "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/V3_Hero_Image.width-1300.png"
+      }
+    },
+    {
+      "kicker": "農業",
+      "headline": "備蓄米の保管期間を約5年から約3年に短縮、2028年度から",
+      "body": "備蓄米の保管期間を、約5年から約3年に短縮する。2028年度からの適用で、来年産は29万トンを買い入れる。備蓄量の見込みは、2027年6月末が63万トン、2028年6月末が81万トン。輸出用の販売は、1万〜3万トンで試行する。",
+      "url": "https://www.nippon.com/ja/articles/-/58426",
+      "source": "nippon.com（共同）",
+      "image": {
+        "src": "https://nippon.ismcdn.jp/mwimgs/a/1/1200wm/img_a1caca1ad6dffffe915bb6698034b1cd89225.jpg"
+      }
+    },
+    {
+      "kicker": "資金調達",
+      "headline": "JPYC、横浜キャピタルから3億円の新株予約権付融資",
+      "body": "円建てステーブルコインのJPYCが、横浜キャピタルから3億円の新株予約権付融資を受ける。発表は11月30日。同VCは4月にもJPYCに出資している。",
+      "url": "https://thebridge.jp/2026/12/jpyc-yokohama-capital-loan",
+      "source": "THE BRIDGE",
+      "image": {
+        "src": "https://i0.wp.com/thebridge.jp/wp-content/uploads/2026/12/ogp_581776.png?resize=1200%2C675&ssl=1"
+      }
+    }
+  ],
+  "briefs": [
+    "米11月の失業率は4.0%だった（Unusual Whales）",
+    "MedGemma 2のE4Bは端末向けのモデル",
+    "備蓄米の輸出用販売は、1万〜3万トンで試行する"
+  ],
+  "column": {
+    "title": "編集後記",
+    "body": "米国では雇用統計の悪化とAI企業の売上報道が重なり、ハイテク株が下げた。日本の日経平均も6万円を割り込んだが、元の記事は下落の要因に触れていない。一方で、ChromeやNSAをめぐる話題は、暗号と証明書の備えを考える日となった。"
+  },
+  "issue_no": 23,
+  "_build": "1796422037",
+  "numbers": [
+    {
+      "value": "7,297.07",
+      "label": "S&P500（12/4 終値・▼1.47%）"
+    },
+    {
+      "value": "59,945円",
+      "label": "日経平均（12/4 終値・▼2.70%）"
+    },
+    {
+      "value": "160.71円",
+      "label": "ドル円（12/5 06:59 時点・▲0.08%）"
+    }
+  ]
+}
