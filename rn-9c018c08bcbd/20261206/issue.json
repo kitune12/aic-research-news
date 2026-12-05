@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-06",
+  "top": {
+    "kicker": "米国株",
+    "headline": "米国株が下落、S&P500は1.5%安　弱い雇用統計で債券は上昇",
+    "subhead": "スワップ市場は来週の0.25pt利上げを完全に織り込む",
+    "lead": "12月4日の米国株は、弱い雇用統計を受けて下落し、債券は上昇した。",
+    "body": [
+      "Bloomberg配信の記事によると、12月4日の終値はS&P500が1.5%安、ナスダック100が2.6%安だった。",
+      "10年債利回りは7bp下がり、5%前後になった。",
+      "スワップ市場は来週の0.25ptの利上げを完全に織り込み、来年も少なくとも2回の利上げを見込んでいる。"
+    ],
+    "url": "https://www.swissinfo.ch/eng/stocks-slide,-treasuries-climb-on-weak-jobs-data:-markets-wrap/92485213",
+    "source": "Bloomberg（swissinfo配信）",
+    "image": {
+      "src": "https://www.swissinfo.ch/eng/wp-content/uploads/swissinfo-theme/swi-fallback-featured-image.jpg?ver=1790698611"
+    }
+  },
+  "stories": [
+    {
+      "kicker": "AI・暗号",
+      "headline": "Anthropic・OpenAI、ポスト量子暗号への移行を2027年上期に前倒し",
+      "body": "両社は共同声明で、未公開モデルの検証中に一部の暗号の弱点を見つけたと説明した。自社システムのPQC移行は2027年上期に完了させ、重要なシステムはそれより早く終える。弱点は米政府に報告済みで、NISTのPQC標準には影響しないとしている。影響の評価は両社自身によるもので、第三者は検証していない（12月5日）。",
+      "url": "https://www.unite.ai/anthropic-and-openai-move-up-post-quantum-migration-after-ai-discoveries/",
+      "source": "Unite.AI",
+      "image": {
+        "src": "https://www.unite.ai/wp-content/uploads/2026/12/anthropic-openai-post-quantum-migration-ai-discoveries.jpg"
+      }
+    },
+    {
+      "kicker": "FOMC",
+      "headline": "来週のFOMC、結果は日本時間12月10日（木）に公表",
+      "body": "外為どっとコムによると、CME FedWatchによる0.25%利上げの織り込みは91.2%。結果の公表後にウォーシュ議長が会見する（12月4日）。",
+      "url": "https://www.gaitame.com/media/entry/2026/12/04/172827",
+      "source": "外為どっとコム",
+      "image": {
+        "src": "https://cdn.image.st-hatena.com/image/scale/aacb4516e7334ec03b8757e0abdf64e1a9d2663e/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fn%2Fnavimedia%2F20260821%2F20260821145144.png"
+      }
+    },
+    {
+      "kicker": "農業",
+      "headline": "宮崎県都城市で鳥インフルの疑似患畜、今季国内7例目",
+      "body": "農林水産省によると、肉用鶏約5.3万羽の農場で、12月5日7時に遺伝子検査で確認した。半径3km以内は移動制限、3〜10kmは搬出制限となる。",
+      "url": "https://www.maff.go.jp/j/press/syouan/douei/261205.html",
+      "source": "農林水産省",
+      "image": {
+        "src": "img/ai_00.jpg",
+        "ai": true
+      }
+    },
+    {
+      "kicker": "買収",
+      "headline": "F5、AIエージェント向けセキュリティのZenityを約7億ドルで買収へ",
+      "body": "キャッシュフリー・デットフリーの条件で買収する。従業員向けの株式付与を含めると9億ドルを超える可能性がある。完了は2027年1〜3月の見込みで、規制当局の承認が条件。BigGo Financeの報道で、F5の公式リリースは未確認（12月4日）。",
+      "url": "https://finance.biggo.com/news/83095cf9-ccf1-4029-8c96-04dfdd83031f",
+      "source": "BigGo Finance",
+      "image": {
+        "src": "https://img.biggo.com/VG8X4MMh0NAhEPGz5d1gkSJpd3tm04cQGU53kl5gEuA/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzgzMDk1Y2Y5LWNjZjEtNDAyOS04Yzk2LTA0ZGZkZDgzMDMxZl8xNzk2NDE5Njk5X2RlZmF1bHQuanBn.jpg"
+      }
+    },
+    {
+      "kicker": "暗号資産",
+      "headline": "Kraken親会社Payward、米OCCから国法信託銀行の条件付き承認",
+      "body": "申請は2026年5月。残りの要件を満たすまでは開業できず、開業日は決まっていない（12月5日）。",
+      "url": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
+      "source": "The Block",
+      "image": {
+        "src": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2291185106.jpg"
+      }
+    },
+    {
+      "kicker": "銀行規制",
+      "headline": "米銀行規制、Basel IIIの最終化は年末の見通し",
+      "body": "BPIのニュースレターによると、FRBは改定Basel III資本枠組みを年末までに最終化する見通し。12月10日にはFRB理事会がBasel規則を採決する予定。当局の一次資料とは未照合（12月5日）。",
+      "url": "https://bpi.com/bpinsights-december-5-2026/",
+      "source": "BPI",
+      "image": {
+        "src": "img/ai_01.jpg",
+        "ai": true
+      }
+    },
+    {
+      "kicker": "オープンモデル",
+      "headline": "Amazon、時系列予測モデルChronos-3を公開",
+      "body": "Apache 2.0のオープンウェイトで、5サイズを用意。Largeはfev-bench・GIFT-Eval・TIMEの3つのベンチマークで1位。テキストで文脈を与えると予測誤差が平均約30%減る（同社のfev-textによる）。12月4日の発表。",
+      "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+      "source": "Amazon Science",
+      "image": {
+        "src": "https://cdn.amazon.science/dims4/default/a9037ec/2147483647/strip/true/crop/1200x630+0+23/resize/1200x630!/quality/90/?url=https%3A%2F%2Famzn-science-production-science.s3.us-east-1.amazonaws.com%2Fscience%2F90%2F2f%2F3662f2714528ab0c8b2b70911dff%2F02-text-forecast-easter-monday.gif"
+      }
+    },
+    {
+      "kicker": "資金調達",
+      "headline": "建設ロボの米TerraFirma、シリーズBで2.9億ドルを調達",
+      "body": "Felicisが主導し、評価額は29億ドル、累計調達額は約4.05億ドル。パイロット1人で3〜4台の建機を遠隔で監督する（12月3日）。",
+      "url": "https://thebridge.jp/2026/12/terrafirma-series-b",
+      "source": "THE BRIDGE",
+      "image": {
+        "src": "https://i0.wp.com/thebridge.jp/wp-content/uploads/2026/12/ogp_581779.png?resize=1200%2C675&ssl=1"
+      }
+    }
+  ],
+  "briefs": [
+    "米10年債利回りは7bp低下し、5%前後に（Bloomberg）",
+    "Chronos-3は5サイズで公開、ライセンスはApache 2.0",
+    "鳥インフルの疑似患畜は、約5.3万羽の農場で確認"
+  ],
+  "column": {
+    "title": "編集後記",
+    "body": "米国では弱い雇用統計で株が下げ、来週のFOMCでは0.25ptの利上げが見込まれている。AI分野ではAnthropicとOpenAIが暗号の移行を前倒しすると発表した。国内では鳥インフルの発生が続いており、冬の間は動向を見ていきたい。"
+  },
+  "issue_no": 24,
+  "_build": "1796508354",
+  "numbers": [
+    {
+      "value": "7,297.07",
+      "label": "S&P500（12/4 終値・▼1.47%）"
+    },
+    {
+      "value": "59,945円",
+      "label": "日経平均（12/4 終値・▼2.70%）"
+    },
+    {
+      "value": "160.71円",
+      "label": "ドル円（12/5 06:59 時点・▲0.08%）"
+    }
+  ]
+}
