@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-08",
+  "top": {
+    "kicker": "AI",
+    "headline": "YouTube、完全AI生成曲をサブスク収益の分配対象から外す",
+    "subhead": "AI楽曲の削除まではしない一方、声を模した楽曲の削除依頼ツールをアーティストに提供",
+    "lead": "YouTubeが、完全にAIで生成した楽曲をサブスクリプション収益の分配対象から外すと発表した。",
+    "body": [
+      "TechCrunchが12月5日に伝えたところによると、YouTubeは完全にAIで生成した楽曲を、サブスクリプション収益の分配対象から除外する。ただし、AI生成曲そのものの削除まではしない。",
+      "あわせて、自分の声を模したAI楽曲を探して削除を依頼できるツールを、アーティストに提供する。",
+      "生成AI楽曲の収益化に、プラットフォーム側が制限をかけ始めた形だ。"
+    ],
+    "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+    "source": "TechCrunch",
+    "image": {
+      "src": "https://techcrunch.com/wp-content/uploads/2024/07/youtube-music-icon.jpg?resize=1200,800"
+    }
+  },
+  "stories": [
+    {
+      "kicker": "開発",
+      "headline": "AWS、「AWS Context」とKiroのエンタープライズ管理を一般提供",
+      "body": "AWS Contextは、MCP対応のエージェントに社内の用語・計算式・ルールの共通マップを渡す。回答の出典をたどれ、閲覧権限も反映する。Kiroはポリシーをコードとして管理でき、OpenTelemetryでエージェントの動作とコストを見られる。",
+      "url": "https://community.amazondeveloper.com/t/aws-re-invent-2026-announcements-dec-7-2026/30112",
+      "source": "Amazon Developer Community",
+      "image": {
+        "src": "https://d3mq594dkmpl37.cloudfront.net/original/2X/5/5f1f41a08bf1c928782767008d86f9a2b6a2a21b.png"
+      }
+    },
+    {
+      "kicker": "市場",
+      "headline": "日経平均が続落、59,623.36円 6万円を回復できず",
+      "body": "12月7日の日経平均の終値は59,623.36円で、前週末比321.37円(0.54%)安となった。12月4日に6万円を割り込んだ後も、戻せていない。",
+      "url": "https://www.zaikei.co.jp/article/20261207/880943.html",
+      "source": "財経新聞",
+      "image": {
+        "src": "https://www.zaikei.co.jp/images/zaikei_og_image.jpg"
+      }
+    },
+    {
+      "kicker": "AI",
+      "headline": "Cohere、オープンの音声認識モデル「Transcribe 2」と軽量版「Nano」を公開",
+      "body": "Transcribe 2は20億パラメータ、Nanoは4.5億パラメータで一般の端末で動く。OpenASRリーダーボードのオープンモデルで首位とするが、これは同社の主張で、記事は独自に検証していない。",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "source": "TechCrunch",
+      "image": {
+        "src": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2305437480.jpg?resize=1200,800"
+      }
+    },
+    {
+      "kicker": "規制",
+      "headline": "EU、無同意の性的画像を生成するAIの禁止を適用開始",
+      "body": "EU AI法に基づく禁止の適用が始まった。制裁金は最大3,500万ユーロ、または世界売上の7%。ガイドライン案への意見募集は2027年1月8日まで。DSAに基づき、Google Play・App Store・Google検索・Metaに情報提供も求めた。",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+      "source": "欧州委員会",
+      "image": {
+        "src": "img/ai_00.jpg",
+        "ai": true
+      }
+    },
+    {
+      "kicker": "開発",
+      "headline": "AWS、Aurora PostgreSQLの「データベースブランチ」をプレビュー公開",
+      "body": "本番DBから分離した自動失効のコピーを作り、差分だけを保持する。本番に触れずに移行作業を試せる。",
+      "url": "https://community.amazondeveloper.com/t/aws-re-invent-2026-announcements-dec-7-2026/30112",
+      "source": "Amazon Developer Community",
+      "image": {
+        "src": "https://d3mq594dkmpl37.cloudfront.net/original/2X/5/5f1f41a08bf1c928782767008d86f9a2b6a2a21b.png"
+      }
+    }
+  ],
+  "briefs": [
+    "YouTube、自分の声を模したAI楽曲を探して削除を依頼できるツールをアーティストに提供",
+    "Cohere「Transcribe 2」は20億パラメータ、軽量版「Nano」は4.5億パラメータ",
+    "EUのヌーディフィケーションAI禁止、意見募集は2027年1月8日まで"
+  ],
+  "column": {
+    "title": "編集後記",
+    "body": "音楽配信ではAI生成曲への線引きが進み、EUでは画像生成AIの禁止規定が動き出した。一方、開発の現場ではAIエージェントの統制や安全な検証環境が標準機能になりつつある。AIは広がるほど、ルールと管理が問われる。"
+  },
+  "issue_no": 26,
+  "_build": "1796681169",
+  "numbers": [
+    {
+      "value": "7,222.54",
+      "label": "S&P500（12/7 終値・▼1.02%）"
+    },
+    {
+      "value": "59,623円",
+      "label": "日経平均（12/7 終値・▼0.54%）"
+    },
+    {
+      "value": "160.35円",
+      "label": "ドル円（12/8 07:06 時点・▼0.36%）"
+    }
+  ]
+}
