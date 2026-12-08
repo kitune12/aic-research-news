@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-09",
+  "top": {
+    "kicker": "開発",
+    "headline": "Cursor、クラウドエージェントを複数人で操作可能に",
+    "subhead": "Slack・Teams・GitHubなどから起動、チーム所有のサービスアカウントで動作",
+    "lead": "Cursorが、クラウド上のコーディングエージェントを複数人で操作できるようにした。",
+    "body": [
+      "Cursorの公式changelogによると、エージェントはSlack、Teams、Linear、GitHub、Jiraから起動でき、チーム所有のサービスアカウントで動く。",
+      "PR、コミット、利用料は、指示した本人に帰属する。利用には、管理者が「Team Followups」を有効にする必要がある。",
+      "コーディングエージェントが、個人の道具からチームで共有する基盤へ移りつつある。"
+    ],
+    "url": "https://cursor.com/changelog/multiplayer-slack",
+    "source": "Cursor",
+    "image": {
+      "src": "https://ptht05hbb1ssoooe.public.blob.vercel-storage.com/assets/og/opengraph-default.png"
+    }
+  },
+  "stories": [
+    {
+      "kicker": "資金",
+      "headline": "Formal、エージェントのアクセス統制で3,500万ドル調達",
+      "body": "a16z主導のシリーズA。エージェントと社内システムの間にプロキシを置き、DB・API・MCPサーバーへのアクセスを制御する。Cursorでは週約60万セッションを処理している。",
+      "url": "https://www.unite.ai/formal-raises-35m-series-a-to-expand-ai-agent-access-controls/",
+      "source": "Unite.AI",
+      "image": {
+        "src": "https://www.unite.ai/wp-content/uploads/2026/12/formal-raises-35m-series-a-to-expand-ai-agent-access-controls.jpg"
+      }
+    },
+    {
+      "kicker": "市場",
+      "headline": "日経平均が反発し6万円を回復、終値60,012.33円",
+      "body": "12月8日の終値は前日比388.97円(0.65%)高で、3営業日ぶりの反発。一時は1,000円超下げたが、半導体株の買い戻しで反転した。",
+      "url": "https://www.zaikei.co.jp/article/20261208/881188.html",
+      "source": "財経新聞",
+      "image": {
+        "src": "https://www.zaikei.co.jp/images/zaikei_og_image.jpg"
+      }
+    },
+    {
+      "kicker": "規制",
+      "headline": "英国、AIチャットボットをオンライン安全法の対象へ",
+      "body": "7週間の意見募集で詳細を決め、Ofcomが監督する。児童保護や、詐欺・自傷を助長するコンテンツへの対策が焦点。最終規則は未発表。",
+      "url": "https://www.analyticsinsight.net/news/chatbots-cant-hide-anymore-uk-brings-ai-under-online-safety-law",
+      "source": "Analytics Insight",
+      "image": {
+        "src": "https://media.assettype.com/analyticsinsight%2F2026-12-08%2F4h5egyfi%2FChatbots-Cant-Hide-Anymore-UK-Brings-AI-Under-Online-Safety-Law.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100"
+      }
+    },
+    {
+      "kicker": "市場",
+      "headline": "FOMC、日本時間12月10日4時に結果発表",
+      "body": "12月9日14時(米東部時間)に結果を発表し、その後ウォーシュ議長が会見する。CME FedWatchは0.25%ptの利上げを94.9%織り込む。",
+      "url": "https://financefeeds.com/dow-jones-50421-tuesday-three-straight-losses-as-fed-meeting-opens-bull-51257-bear-50183/",
+      "source": "FinanceFeeds",
+      "image": {
+        "src": "https://financefeeds.com/wp-content/uploads/2026/10/nyse-trading-floor-us500-cfd-spreads.jpg"
+      }
+    },
+    {
+      "kicker": "規制",
+      "headline": "Microsoftのスミス氏、危険なAI能力への法的制限を要請",
+      "body": "フロンティアモデルの政府評価やクラウド事業者の顧客確認などを提案した。あわせてOpenAI・Nvidia・Notionと、AIツール間で文脈を共有する「interoperable context」を打ち出した。",
+      "url": "https://dailycaller.com/2026/12/08/microsoft-ai-slipping-control-brad-smith-openai-nvidia/",
+      "source": "Daily Caller",
+      "image": {
+        "src": "https://images.dailycaller.com/image/width=1280,height=549,fit=cover,format=webp,f=auto/https://cdn01.dailycaller.com/wp-content/uploads/2026/12/2308307250_7x3_2048x878.jpg"
+      }
+    },
+    {
+      "kicker": "AI",
+      "headline": "Ai2、気象ダウンスケーリングのオープンモデル「Vernier」を公開",
+      "body": "米NOAAの3km格子予報を約30倍細かい100m四方に細分化する。テストでは10m風速の誤差が59%減、2m気温が26%減、露点が38%減。コードと重みを公開した。",
+      "url": "https://allenai.org/blog/weather-downscaling",
+      "source": "Ai2",
+      "image": {
+        "src": "https://www.datocms-assets.com/64837/1796666438-vernier-featured-46.png"
+      }
+    },
+    {
+      "kicker": "農業",
+      "headline": "新潟県阿賀町の鳥インフルエンザを高病原性と確定、国内5例目",
+      "body": "12月1日に疑似患畜と判定し、遺伝子解析で高病原性を確認して患畜と確定した。亜型はH5N9。",
+      "url": "https://www.maff.go.jp/j/press/syouan/douei/261207.html",
+      "source": "農林水産省",
+      "image": {
+        "src": "img/ai_00.jpg",
+        "ai": true
+      }
+    }
+  ],
+  "briefs": [
+    "日経平均は12月8日、半導体株の買い戻しで一時1,000円超安から反転",
+    "英国のAIチャットボット規制、意見募集は7週間でOfcomが監督",
+    "Formalのプロキシ、Cursorで週約60万セッションを処理"
+  ],
+  "column": {
+    "title": "編集後記",
+    "body": "エージェントが個人の道具からチームの基盤に移るにつれ、権限管理に資金が集まり、英国ではチャットボットへの規制も動き出した。AIは使う人が増えるほど、誰が何を許すかが問われる。"
+  },
+  "issue_no": 27,
+  "_build": "1796767563",
+  "numbers": [
+    {
+      "value": "7,257.08",
+      "label": "S&P500（12/8 終値・▲0.48%）"
+    },
+    {
+      "value": "60,012円",
+      "label": "日経平均（12/8 終値・▲0.65%）"
+    },
+    {
+      "value": "160.69円",
+      "label": "ドル円（12/9 07:06 時点・▼0.03%）"
+    }
+  ]
+}
