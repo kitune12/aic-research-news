@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-10",
+  "top": {
+    "kicker": "金融",
+    "headline": "FRBが0.25%pt利上げ、政策金利は4.00〜4.25%に",
+    "subhead": "12対0の全会一致、2027年も追加利上げの見通し",
+    "lead": "米連邦準備制度理事会(FRB)は12月9日のFOMCで、政策金利を0.25%pt引き上げ、4.00〜4.25%とした。",
+    "body": [
+      "FRBの声明によると、今回の決定は12対0の全会一致だった。",
+      "Reutersによると、新しい見通しでは2027年に少なくとも0.5%ptの追加利上げが示された。参加者18人のうち8人は、2027年に3回目の利上げも見込んでいる。",
+      "米株は一時下げたが、ほぼ横ばいで終えた。12月9日のS&P500は7,258.07、ダウは50,735.17だった。"
+    ],
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "source": "FRB",
+    "image": {
+      "src": "https://www.federalreserve.gov/images/social-media/social-default-image-opengraph.jpg"
+    }
+  },
+  "stories": [
+    {
+      "kicker": "規制",
+      "headline": "英CMA、WhatsAppのAIエージェント制限でMetaを調査",
+      "body": "競合するAIエージェントの利用をMetaが制限した疑いを調べる。違法かどうかの判断はまだで、緊急の暫定措置を課す方向で検討している。CMAによると、欧州委員会も調査中で、すでに暫定措置を課した。",
+      "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
+      "source": "英CMA",
+      "image": {
+        "src": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+      }
+    },
+    {
+      "kicker": "市場",
+      "headline": "日経平均が反落、終値59,354.99円で6万円割れ",
+      "body": "12月9日の終値は前日比657.34円(1.10%)安。前日に回復した6万円を維持できなかった。FOMCの結果が出る前の終値で、東京市場の反応は12月10日に出る。",
+      "url": "https://www.zaikei.co.jp/article/20261209/881395.html",
+      "source": "財経新聞",
+      "image": {
+        "src": "https://www.zaikei.co.jp/images/zaikei_og_image.jpg"
+      }
+    },
+    {
+      "kicker": "セキュリティ",
+      "headline": "Microsoftの12月月例更新、1,300件超の脆弱性を修正",
+      "body": "今回の修正分に悪用の確認はない。一方、悪用されているExchangeの脆弱性(CVE-2026-145693)は未修正で、運用者は修正が出るまで緩和策を続ける必要がある。",
+      "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
+      "source": "SecurityWeek",
+      "image": {
+        "src": "https://www.securityweek.com/wp-content/uploads/2023/12/Microsoft-Security-leaders.jpg"
+      }
+    },
+    {
+      "kicker": "AI",
+      "headline": "Google、画像モデル「Nano Banana 3」を公開",
+      "body": "画像を背景・物体・文字のレイヤーに分けられ、APIとFlowではSVGも出力できる。全画像にSynthIDとC2PAを付ける。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "source": "Google",
+      "image": {
+        "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png"
+      }
+    },
+    {
+      "kicker": "AI",
+      "headline": "Meta「Muse Ember 1.1」、性能は上がるが誤答も増える",
+      "body": "Artificial Analysisの測定では、総合指標が5点増の41、1タスク0.08ドル。ハルシネーション率は17.4%から24.2%に上がった。Metaの発表は未確認。",
+      "url": "https://artificialanalysis.ai/articles/muse-ember-1-1",
+      "source": "Artificial Analysis",
+      "image": {
+        "src": "https://cdn.sanity.io/images/6vfeftx9/articles/8bf9ef104a46ee468df147b317b47e4c59e879c1-1440x1440.png?w=1200&auto=format"
+      }
+    },
+    {
+      "kicker": "資金",
+      "headline": "「AI従業員」のViktor、1億ドルを調達",
+      "body": "DST Global主導のシリーズBで、評価額は20億ドル。SlackやTeamsの中で働き、料金は席数ではなくワークスペース単位。",
+      "url": "https://thebridge.jp/2026/12/viktor-raises-100m-series-b",
+      "source": "THE BRIDGE",
+      "image": {
+        "src": "https://i0.wp.com/thebridge.jp/wp-content/uploads/2026/12/ogp_582016.png?resize=1200%2C675&ssl=1"
+      }
+    },
+    {
+      "kicker": "政策",
+      "headline": "公取委、企業結合ガイドラインを改定",
+      "body": "供給の安定、環境性能の向上、投資拡大などを競争促進効果として考慮すると明記した。長期の市場状況も考慮する。適用時期は未確認。",
+      "url": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261209_kiketsu_kouhyou.html",
+      "source": "公正取引委員会",
+      "image": {
+        "src": "img/ai_00.jpg",
+        "ai": true
+      }
+    },
+    {
+      "kicker": "農業",
+      "headline": "気候変動等対応品種法の計画認定制度が開始",
+      "body": "高温耐性や多収性を持つ品種の育成計画は国が、種苗の生産計画は知事が認定する。農研機構の設備利用や、出願料・登録料の減免を受けられる。",
+      "url": "https://www.affrc.maff.go.jp/docs/press/261208.html",
+      "source": "農林水産省",
+      "image": {
+        "src": "img/ai_01.jpg",
+        "ai": true
+      }
+    },
+    {
+      "kicker": "科学",
+      "headline": "Claudeを使った探索で準惑星の候補を発見",
+      "body": "トロント大の博士課程学生が公開観測データを5時間弱で探索した。直径は推定700〜900km。MITのチームも同じ天体を独立に発見したが、正式な認定はまだ。Anthropicの発表による。",
+      "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+      "source": "Anthropic",
+      "image": {
+        "src": "https://assets.claude.com/1ee596bd3c9c64a7795ad56105e4f28d31585c95.jpg"
+      }
+    }
+  ],
+  "briefs": [
+    "12月9日のS&P500は7,258.07、ダウは50,735.17",
+    "Muse Ember 1.1のハルシネーション率は24.2%に上昇",
+    "品種法の種苗生産計画は、基本計画を公表した都道府県から受付開始"
+  ],
+  "column": {
+    "title": "編集後記",
+    "body": "金利が高い状態は2027年も続く見通しだ。一方でAIは、画像を部分的に直せるモデルや、誤答が増える新モデルなど、性能と使い勝手の両面で動いている。数字の良し悪しだけでなく、中身を確かめて選ぶ姿勢が要る。"
+  },
+  "issue_no": 28,
+  "_build": "1796854035",
+  "numbers": [
+    {
+      "value": "7,258.07",
+      "label": "S&P500（12/9 終値・▲0.01%）"
+    },
+    {
+      "value": "59,355円",
+      "label": "日経平均（12/9 終値・▼1.10%）"
+    },
+    {
+      "value": "161.00円",
+      "label": "ドル円（12/10 07:07 時点・▲0.42%）"
+    }
+  ]
+}
