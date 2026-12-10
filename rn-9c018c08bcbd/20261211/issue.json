@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-11",
+  "top": {
+    "kicker": "市場",
+    "headline": "米国株が約3%下落、物価高と利上げ見通しが重しに",
+    "subhead": "S&P500は7,046.57、ダウは49,148.59。10年債利回りは一時4.99%",
+    "lead": "12月10日の米国株は大幅に下落した。S&P500は7,046.57(-211.50、-2.9%)、ダウは49,148.59(-1,586.58、-3.1%)で引けた。",
+    "body": [
+      "APによると、11月の消費者物価は前年比3.7%上昇した。前日の利上げに加え、来年も2回の追加利上げが見込まれていることが重なり、株価の重しになった。",
+      "ナスダックは23,334.34(-729.04)だった。10年債利回りは一時4.99%まで上がり、終値は4.92%だった。",
+      "S&P500は前日の7,258.07との差が記事の数字と一致した。利上げが続くとの見方が、株価の下げの背景にある。"
+    ],
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html",
+    "source": "AP",
+    "image": {
+      "src": "https://s.yimg.com/lo/mysterio/api/150afeec82b96c8edfb05d7e98a23e7e5f1e6917dc328e2c1a7c8ecc4d4736fe/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png"
+    }
+  },
+  "stories": [
+    {
+      "kicker": "市場",
+      "headline": "日経平均が反発、終値59,814.04円",
+      "body": "12月10日の終値は前日比459.05円(0.77%)高。TOPIXは3,894.61(+23.72)だった。米国株の急落より前の終値で、東京市場の反応は12月11日に出る。",
+      "url": "https://www.zaikei.co.jp/article/20261210/881617.html",
+      "source": "財経新聞",
+      "image": {
+        "src": "https://www.zaikei.co.jp/images/zaikei_og_image.jpg"
+      }
+    },
+    {
+      "kicker": "AI",
+      "headline": "Google Workspaceに「Gemini agent」と「team minis」",
+      "body": "Gemini agentは、目的を渡すとGmail・Docs・Sheets・Driveなど複数のアプリをまたいで作業する。team minisは専用のアカウント・メール・Driveを持つAI同僚で、初期状態では個人データに触れられない。いずれもプレビュー提供。",
+      "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+      "source": "Google",
+      "image": {
+        "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/28390_Sobi_Blog-Graphics_2436x1200_2_1.max-2500x2500.png"
+      }
+    },
+    {
+      "kicker": "AI",
+      "headline": "OpenAIとMazda、AIエージェントで車の部品を設計",
+      "body": "衝撃吸収部品は、シミュレーション上で吸収エネルギーがほぼ2倍になった。複数チームの案を組み合わせた車体は、抵抗が9.3%減る推定だった。一方、低精度の計算で良く見えた前面パネル案が、Mazdaの高精度計算で車全体の抵抗が増えた例も公開された。",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+      "source": "OpenAI",
+      "image": {
+        "src": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill"
+      }
+    },
+    {
+      "kicker": "規制",
+      "headline": "EU、AWSとAzureをDMAのゲートキーパーに指定",
+      "body": "12月8日の決定で、クラウドの指定は初めて。規模などの通常基準は満たさず、定性的な評価による。順守期限は6か月後で、Amazonは提訴の方針、MicrosoftはGoogle Cloudが対象外な点を批判している。欧州委の決定文書は未照合。",
+      "url": "https://thenextweb.com/news/eu-aws-azure-first-cloud-gatekeepers-dma",
+      "source": "The Next Web",
+      "image": {
+        "src": "https://media.thenextweb.com/2026/10/eu-flags-berlaymont-building-brussels.jpg"
+      }
+    },
+    {
+      "kicker": "資金",
+      "headline": "AIエージェント向け検索のExa、5億ドルを調達",
+      "body": "Menlo Ventures主導のシリーズDで、評価額は70億ドル。約7か月前のシリーズC(評価額22億ドル)から約3倍になった。ARRは1億ドル超。",
+      "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+      "source": "TechCrunch",
+      "image": {
+        "src": "https://techcrunch.com/wp-content/uploads/2024/07/Exa-founders.jpg?resize=1200,725"
+      }
+    },
+    {
+      "kicker": "AI",
+      "headline": "Anthropic、事前学習データの絞り込みとAIの不整合を検証",
+      "body": "トークンの3%を除く広いフィルタで、研究用モデルの不整合の検出率は約1〜2%から約0.3〜0.9%に下がった。本番の強いベースモデルでは、未フィルタで約25%、改良フィルタでも約16%だった。データでの対策は効くが、それだけでは足りない。",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "source": "Anthropic",
+      "image": {
+        "src": "https://alignment.anthropic.com/2026/pretraining-misalignment/og.png"
+      }
+    },
+    {
+      "kicker": "資金",
+      "headline": "AIコーディング向けデプロイ基盤のEncore、700万ドル調達",
+      "body": "DIG Ventures主導のシード追加で、累計は約1,150万ドル。エージェントが自社のAWSやGoogle Cloudへ分散システムを配置するのを支える。単一媒体の報道。",
+      "url": "https://www.thesaasnews.com/news/encore-raises-7m-seed-extension",
+      "source": "The SaaS News",
+      "image": {
+        "src": "https://storage.ghost.io/c/f5/53/f553e469-869c-4d2a-8612-9a82f2694bce/content/images/size/w1200/2026/05/d45bcafdbda0139a034e28c465639bba.jpg"
+      }
+    }
+  ],
+  "briefs": [
+    "ナスダックは23,334.34(-729.04)",
+    "TOPIXは3,894.61(+23.72)",
+    "令和9年度税制改正大綱は12月中旬に決定の見込み"
+  ],
+  "column": {
+    "title": "編集後記",
+    "body": "事実として、12月10日の米国株は約3%下がり、物価は前年比3.7%上昇、10年債利回りは一時4.99%だった。東京市場は急落前の終値で反発しており、12月11日の動きが焦点になる。見立てとしては、利上げが続くとの見方が当面の相場の重しになりそうだ。一方でAIは、複数アプリをまたぐ作業や設計の現場へ広がっている。"
+  },
+  "issue_no": 29,
+  "_build": "1796940422",
+  "numbers": [
+    {
+      "value": "7,046.57",
+      "label": "S&P500（12/10 終値・▼2.91%）"
+    },
+    {
+      "value": "59,814円",
+      "label": "日経平均（12/10 終値・▲0.77%）"
+    },
+    {
+      "value": "161.59円",
+      "label": "ドル円（12/11 07:06 時点・▲0.53%）"
+    }
+  ]
+}
