@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-12",
+  "top": {
+    "kicker": "市場",
+    "headline": "日経平均が急落、終値57,564.61円",
+    "subhead": "前日比2,249.43円安(-3.76%)。TOPIXは3,779.24(-2.96%)",
+    "lead": "12月11日の日経平均は57,564.61円で引け、前日比2,249.43円(3.76%)安と急落した。前日の米国株の急落が東京市場に波及した。",
+    "body": [
+      "財経新聞によると、米国株の急落とAI関連株の売りが波及した。前日の終値59,814.04円との差が2,249.43円で、記事の数字と一致した。",
+      "TOPIXは3,779.24で、115.37(2.96%)下げた。前日の12月10日は日経平均が反発して終えており、急落前の終値からの下げになる。",
+      "一方、12月11日の米国株は方向が割れた。S&P500は上昇、ダウは下落で、東京市場の急落が米国で続く形にはならなかった。"
+    ],
+    "url": "https://www.zaikei.co.jp/article/20261211/881886.html",
+    "source": "財経新聞",
+    "image": {
+      "src": "https://www.zaikei.co.jp/images/zaikei_og_image.jpg"
+    }
+  },
+  "stories": [
+    {
+      "kicker": "市場",
+      "headline": "米国株はまちまち、半導体が反発しエネルギー株は下落",
+      "body": "12月11日のS&P500は7,066.17(+0.28%)、ナスダックは23,587.96(+1.09%)、ダウは48,993.88(-0.31%)だった。半導体指数SOXは+4.24%、WTI原油は約6%安の約77ドルでエネルギー株が約5%下げた。週間では3指数とも下落し、S&P500は-3.2%、ダウは-3.5%、ナスダックは-2.5%だった。",
+      "url": "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026",
+      "source": "The Company Chronicle",
+      "image": {
+        "src": "https://thecompanychronicle.com/assets/stories/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026.png"
+      }
+    },
+    {
+      "kicker": "AI",
+      "headline": "Anthropic、Claude Duetのウェイトリストを撤廃",
+      "body": "先回り型の業務エージェントで、150か国以上のPro/Max/Ultra/Teamプランで使える。EEA・英国・スイスは未対応で、Enterpriseはプライベートベータ。メール・カレンダー・文書作業の前の確認依頼が約3分の1減ったとしている。",
+      "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "source": "Anthropic",
+      "image": {
+        "src": "https://claude.com/resources/articles/claude-duet-waitlist-lifted/opengraph-image/og"
+      }
+    },
+    {
+      "kicker": "規制",
+      "headline": "インド準備銀行、金融機関のAI活用指針を公表",
+      "body": "取締役会承認のAI方針を求める。AIエージェントには、自律範囲の定義、アクセス制限、人の承認が要る行為の明示、停止できる仕組みを求めた。第三者のAIを使っても顧客への責任は金融機関が負う。位置づけは任意の参考資料で、RBIの原文は未照合。",
+      "url": "https://d2233.cms.socastsrm.com/2026/12/10/indian-central-bank-issues-guidelines-on-financial-sector-ai-adoption/",
+      "source": "ロイター",
+      "image": {
+        "src": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/10/2026-12-10T103237Z_1_LYNXMPEMB910A_RTROPTP_3_INDIA-ECONOMY-RATES.JPG"
+      }
+    },
+    {
+      "kicker": "資金",
+      "headline": "金融特化AIのRogo、4億ドルを調達",
+      "body": "シリーズEで評価額は37.5億ドル。4月のシリーズC時点は報道で約20億ドルだった。ARRは1億ドル超で、1月から約6倍(同社発表)、顧客は500社超。",
+      "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+      "source": "TechCrunch",
+      "image": {
+        "src": "https://techcrunch.com/wp-content/uploads/2026/11/Raising-money.jpg?resize=1200,829"
+      }
+    },
+    {
+      "kicker": "資金",
+      "headline": "ERP刷新をAIで支援するConduct、1億ドル調達",
+      "body": "ICONIQ主導のシリーズBで、評価額は13.5億ドル。独自コードの把握時間を80%減らせると同社は主張している。顧客にはDHL、Daimler Truck、Continentalがある。",
+      "url": "https://siliconangle.com/2026/12/10/conduct-raises-100m-at-1-35b-valuation-to-speed-up-erp-upgrades",
+      "source": "SiliconANGLE",
+      "image": {
+        "src": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Conduct.png"
+      }
+    },
+    {
+      "kicker": "開発",
+      "headline": "Amazon SageMaker AI、AWS Glue Data Catalogと統合",
+      "body": "テーブル・データセット・モデルなど5種をオプトインで登録できる。来歴はOpenLineage互換で、DatabricksやSnowflakeのカタログとも連携する。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/",
+      "source": "AWS",
+      "image": {
+        "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/01/ML-22117-featured-image.png"
+      }
+    },
+    {
+      "kicker": "農業",
+      "headline": "2026年産主食用米は736万3千トンの見通し",
+      "body": "農水省が11日に発表した。前年比約1%減だが2年連続の高水準で、作況単収指数は101。スーパーの5キロ平均価格は年初の4千円台から、9月以降は2千円台後半になっている。",
+      "url": "https://www.oanda.jp/lab-education/market_news/kn_2026121101002485/",
+      "source": "共同通信",
+      "image": {
+        "src": "img/ai_00.jpg",
+        "ai": true
+      }
+    }
+  ],
+  "briefs": [
+    "TOPIXは3,779.24(-115.37、-2.96%)",
+    "S&P500は7,066.17(+0.28%)、ダウは48,993.88(-0.31%)",
+    "WTI原油は約6%安の約77ドル"
+  ],
+  "column": {
+    "title": "編集後記",
+    "body": "事実として、12月11日の日経平均は57,564.61円で3.76%下げ、TOPIXも2.96%下がった。同じ日の米国株は、S&P500とナスダックが上昇、ダウが下落と割れ、週間では3指数とも下落した。見立てとしては、急落のあとの値動きが業種ごとに分かれており、しばらく神経質な展開が続きそうだ。一方でAIでは、先回り型エージェントの一般提供や、規制当局による権限管理の指針が出ている。"
+  },
+  "issue_no": 30,
+  "_build": "1797026855",
+  "numbers": [
+    {
+      "value": "7,066.17",
+      "label": "S&P500（12/11 終値・▲0.28%）"
+    },
+    {
+      "value": "57,565円",
+      "label": "日経平均（12/11 終値・▼3.76%）"
+    },
+    {
+      "value": "161.37円",
+      "label": "ドル円（12/12 06:59 時点・▲0.17%）"
+    }
+  ]
+}
