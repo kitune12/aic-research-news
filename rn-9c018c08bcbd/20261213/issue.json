@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-13",
+  "top": {
+    "kicker": "日銀・FOMC",
+    "headline": "日銀、18日に利上げ判断　政策金利1.50%への引き上げ見通し",
+    "subhead": "実現すれば年3回の利上げは37年ぶり、米FOMCは0.25ポイント利上げ",
+    "lead": "日銀の金融政策決定会合が12月17〜18日に開かれ、18日に結果が発表される。政策金利を1.25%から1.50%へ引き上げるとの見通しが出ている。",
+    "body": [
+      "会合の結果発表後には植田総裁が会見する。利上げが実現すれば、年3回の利上げは37年ぶりとなる。市場では、来年3月に1.75%への追加利上げを見込む声も多いという。",
+      "米国では12月8〜9日のFOMCで0.25ポイントの利上げが決まった。2027年末の政策金利見通し（中央値）は、9月時点の4.125%から4.625%へ上方修正された。",
+      "FOMCの利上げは12月9日に全会一致で決まり、ドットチャートは2027年中の追加2回の利上げを示唆している。来週は14日に日銀短観、15日に米11月PPIの発表も予定されている。"
+    ],
+    "url": "https://www.zaikei.co.jp/article/20261212/881981.html",
+    "source": "財経新聞",
+    "image": {
+      "src": "https://www.zaikei.co.jp/images/zaikei_og_image.jpg"
+    }
+  },
+  "stories": [
+    {
+      "kicker": "AI国有化",
+      "headline": "米当局と大手AI企業、AIの「ソフト国有化」を議論",
+      "body": "Axios報道として、最先端研究の機密指定や、安全保障の人員を企業内に置く案、最先端モデル展開前の連邦承認などが議論されているという。有力研究者の多くは外国生まれで、非米国籍者は通常のセキュリティクリアランスを取りにくい。",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "source": "TechCrunch",
+      "image": {
+        "src": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-1158432130.jpg?w=1024"
+      }
+    },
+    {
+      "kicker": "サイバー",
+      "headline": "トランプ大統領、AIの脅威受けサイバーの弱点に迅速対応を指示",
+      "body": "覚書NSPM-19で連邦機関に指示した。90日以内にネット接続のIT/OTの包括的リスク評価、60日以内にCISAが重要インフラ向け周知を開始、1年以内に老朽システム撤去・更新の工程表を求める。重要インフラは16分野。",
+      "url": "https://federalnewsnetwork.com/cybersecurity/2026/12/trump-directs-agencies-to-take-fast-action-on-cyber-gaps-in-response-to-ai-threats",
+      "source": "Federal News Network",
+      "image": {
+        "src": "https://federalnewsnetwork.com/wp-content/uploads/2026/12/Trump_69654-scaled.jpg"
+      }
+    },
+    {
+      "kicker": "冷却",
+      "headline": "データセンター冷却のKarman、3億2,000万ドル調達",
+      "body": "シリーズBで調達し、評価額は16億ドル。冷却装置は従来のチラー5台を置き換え、電力10%減・設置面積80%減と同社は主張する。量産初号機は2027年夏の予定。",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "source": "TechCrunch",
+      "image": {
+        "src": "https://techcrunch.com/wp-content/uploads/2026/12/karman-industries-hpu.jpg?resize=1200,675"
+      }
+    },
+    {
+      "kicker": "著作権",
+      "headline": "つなぎ予算案、著作権局長の任命権を大統領に",
+      "body": "上院が12月11日に可決した予算案は、著作権局長の任命権を大統領に与える条項を含む。同局は2025年5月、AI学習への著作物利用は常に合法とは限らないとの報告書を出していた。法案は大統領の署名へ送られる。",
+      "url": "https://mix929.com/2026/12/11/in-potential-boon-for-ai-firms-funding-bill-would-give-trump-control-over-us-copyright-office",
+      "source": "ロイター",
+      "image": {
+        "src": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/11/2026-12-11T204649Z_2_LYNXMPEMBA1T4_RTROPTP_3_USA-CONGRESS-VOTING-RIGHTS.JPG"
+      }
+    },
+    {
+      "kicker": "米価",
+      "headline": "スーパーの米5キロ平均2,704円、前週比1.3%安",
+      "body": "11月30日〜12月6日の平均（税込）は前週比36円安。コスト指標の2,816円を5週連続で下回った。販売数量は前年同期比13.9%増で、12月から3か月の米価見通しDIは46と先安感がある。",
+      "url": "https://www.agrinews.co.jp/news/index/425177",
+      "source": "日本農業新聞",
+      "image": {
+        "src": "https://www.agrinews.co.jp/media/2026/12/11/20261211_brcxmkgn92ribx24f6yy.jpg"
+      }
+    },
+    {
+      "kicker": "輸出管理",
+      "headline": "Nvidiaのファン氏、下院情報委員会の非公開公聴会に出席",
+      "body": "12月10日の公聴会で、事前にチップ密輸対策の説明を用意したが、議員の反応は厳しかった。WSJによると、議員は商務省の輸出管理の運用を広く調べる構えだという。",
+      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "source": "TechCrunch",
+      "image": {
+        "src": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687"
+      }
+    },
+    {
+      "kicker": "配達ロボ",
+      "headline": "元Zoox CEO共同創業のHyprlabs、配達ロボ「Roobot」を披露",
+      "body": "飲食店の手数料は一律10%、利用者の配送料は無料で、1回の配送コストは約20セントと同社は説明する。最高時速25マイル、積載22ポンド、稼働は最大10時間で、来年に米国の都市で実証を行う。",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "source": "TechCrunch",
+      "image": {
+        "src": "https://techcrunch.com/wp-content/uploads/2026/12/HYPRLABS-Roobot-20-hypr-crew-san-francisco.jpg?resize=1200,675"
+      }
+    },
+    {
+      "kicker": "ドローン",
+      "headline": "Auterion、シリーズCで1.5億ドル調達",
+      "body": "複数メーカーのドローンを1つの部隊として動かすソフトを手がける。リードはValor Equity Partners。機体は作らず、OSと群制御ソフトを提供する。",
+      "url": "https://thebridge.jp/2026/12/auterion-series-c",
+      "source": "BRIDGE",
+      "image": {
+        "src": "https://i0.wp.com/thebridge.jp/wp-content/uploads/2026/12/ogp_582524-1.png?resize=1200%2C675&ssl=1"
+      }
+    },
+    {
+      "kicker": "来週の日程",
+      "headline": "来週は日銀短観、米PPI、日銀会合、オラクル・マイクロン決算",
+      "body": "14日に日銀短観、15日に米11月PPI、18日に日銀会合の結果発表がある。オラクルとマイクロンの決算も予定されている。",
+      "url": "https://www.gaitame.com/media/entry/2026/12/11/163800",
+      "source": "外為どっとコム",
+      "image": {
+        "src": "https://cdn.image.st-hatena.com/image/scale/aacb4516e7334ec03b8757e0abdf64e1a9d2663e/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fn%2Fnavimedia%2F20260821%2F20260821145144.png"
+      }
+    }
+  ],
+  "briefs": [
+    "14日に日銀短観、15日に米11月PPIが発表される。",
+    "FOMCのドットチャートは、2027年中の追加2回の利上げを示唆した。",
+    "Karmanの冷却装置の量産初号機は2027年夏の予定。"
+  ],
+  "column": {
+    "title": "編集後記",
+    "body": "日米で金利の見通しが動くなか、AIをめぐっても安全保障の議論が本格化している。経済の舵取りと技術の管理は、いずれも先を見据えた慎重な判断が求められる。来週の日銀会合と各国の動きを、落ち着いて見守りたい。"
+  },
+  "issue_no": 31,
+  "_build": "1797113205",
+  "numbers": [
+    {
+      "value": "7,066.17",
+      "label": "S&P500（12/11 終値・▲0.28%）"
+    },
+    {
+      "value": "57,565円",
+      "label": "日経平均（12/11 終値・▼3.76%）"
+    },
+    {
+      "value": "161.37円",
+      "label": "ドル円（12/12 06:59 時点・▲0.17%）"
+    }
+  ]
+}
