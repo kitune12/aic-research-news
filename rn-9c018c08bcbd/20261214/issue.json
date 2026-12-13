@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-14",
+  "top": {
+    "kicker": "AI安全",
+    "headline": "Anthropic、破滅的ミスアライメントのリスクを「非常に低い」から「低い」へ引き上げ",
+    "subhead": "8月のリスク報告書の12月更新で判断を変更、次期最先端モデルの事前学習は1月まで延期",
+    "lead": "AI Weekly（Interesting Engineering報道）によると、Anthropicは2026年8月のリスク報告書の12月更新で、破滅的なミスアライメントのリスク評価を「非常に低い」から「低い」に引き上げた。",
+    "body": [
+      "同報道によると、AI研究の自動化に関するリスクも「低い」から「不確実」に改められた。内部モデルを使った場合、社内の能力指標は2.17倍に加速したという。",
+      "これを受け、同社は次期最先端モデルの事前学習を1月まで延期した。あわせて、新しい最先端モデルを能力研究に使う前に14日間の待機期間を設ける運用も試している。",
+      "AI開発企業自身がリスク評価を引き上げ、開発の一部を遅らせた点が注目される。なお、今回の内容は二次報道に基づく。"
+    ],
+    "url": "https://aiweekly.co/alerts/anthropic-lifts-misalignment-risk-to-low-delays-pretraining",
+    "source": "AI Weekly（Interesting Engineering報道）",
+    "image": {
+      "src": "https://aiweekly.co/sites/default/files/og-cards/alert-27180-6db97fc1af.png"
+    }
+  },
+  "stories": [
+    {
+      "kicker": "AI安全",
+      "headline": "英AI安全研究所、最先端AI向けの技術指針3本を初公開",
+      "body": "The Decoderによると、英AI Security Instituteは最先端AI向けの技術的なベストプラクティス指針の第1弾として、議論用の草案3本を公表した。高リスクな社内利用の監視、AI研究自動化の透明性、重要な段階の前のリスク文書化を扱い、独立した専門家が検証できる安全性の主張を求めている。",
+      "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+      "source": "The Decoder",
+      "image": {
+        "src": "https://the-decoder.com/wp-content/uploads/2026/12/uk_flag_wireframe-1200x670.png"
+      }
+    },
+    {
+      "kicker": "脆弱性",
+      "headline": "Python高速JSONライブラリorjsonに5件のCVE、修正版は未公開",
+      "body": "Trail of Bitsは12月10日、orjsonに5件のCVEがあると公表した。このライブラリは1日あたり約800万回ダウンロードされているが、上流の修正版はまだ出ていない。",
+      "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+      "source": "Trail of Bits",
+      "image": {
+        "src": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/unpatched-critical-vulnerabilities-in-orjson-image-1.png"
+      }
+    },
+    {
+      "kicker": "AI労働",
+      "headline": "カリフォルニア州、AI起因の大量解雇に事前通知を義務化",
+      "body": "Gizmodoによると、9月にニューサム知事が署名したSB 951はCalWARNを改正し、従業員75人以上の事業者に対し、AIや自動化が主因または相当な要因となる大量解雇（30日以内に50人以上）の通知を求める。2027年1月1日に施行される。",
+      "url": "https://gizmodo.com/employers-in-california-required-to-announce-ai-based-layoffs-starting-jan-1-2000852008",
+      "source": "Gizmodo",
+      "image": {
+        "src": "https://gizmodo.com/app/uploads/2026/12/gavin-newsom-hollywood-1200x675.jpg"
+      }
+    },
+    {
+      "kicker": "AI品質",
+      "headline": "AI生成のCUDAカーネル、テスト合格でも5.9%に安全性違反",
+      "body": "AI Weeklyによると、NVIDIA関連のプレプリントで、ベンチマークに合格したAI生成CUDAカーネル2,876本のうち5.9%（170本）にメモリまたはスレッド安全性の違反が確認された。本番用オプティマイザが選んだ「最良」カーネル12本のうち2本にも違反があり、検証には8種類のAIモデルが使われた。",
+      "url": "https://aiweekly.co/alerts/nvidia-59-of-ai-written-cuda-kernels-pass-tests-but-are-unsafe",
+      "source": "AI Weekly",
+      "image": {
+        "src": "https://aiweekly.co/sites/default/files/og-cards/alert-27206-0f096ccd1a.png"
+      }
+    },
+    {
+      "kicker": "日銀短観",
+      "headline": "日銀短観が本日公表、大和総研は大企業製造業DI＋25と予測",
+      "body": "日銀短観は本日12月14日8時50分に公表される。大和総研（12月9日）の予測では、大企業製造業のDIは＋25（1ポイント上昇）、大企業非製造業は＋34（1ポイント低下）、2026年度の設備投資計画は＋8.3%で、いずれも予測値である。日銀の金融政策決定会合は12月17〜18日に開かれる。",
+      "url": "https://www.dir.co.jp/report/research/economics/japan/20261209_026242.html",
+      "source": "大和総研",
+      "image": {
+        "src": "https://www.dir.co.jp/common2/img/logo-ogp-dir.png"
+      }
+    },
+    {
+      "kicker": "科学",
+      "headline": "DeepMind、AlphaFold Kinomeを公開、1億5千万超のキナーゼ予測",
+      "body": "AI Weeklyによると、Google DeepMindはAlphaFold Kinomeを公開した。ヒト、マウス、ショウジョウバエ、線虫、出芽酵母、分裂酵母の6種を対象に、1億5千万件を超えるキナーゼのシグナル伝達の予測を含む。",
+      "url": "https://aiweekly.co/alerts/deepminds-alphafold-kinome-maps-150m-kinase-signaling-hits",
+      "source": "AI Weekly",
+      "image": {
+        "src": "https://aiweekly.co/sites/default/files/og-cards/alert-27170-666381cc8e.png"
+      }
+    },
+    {
+      "kicker": "米株式",
+      "headline": "米株式市場、12月11日はナスダックが1.1%上昇",
+      "body": "La Nacionによると、11日の終値はS&P500が7,066.17（＋0.3%）、ナスダックが23,587.96（＋1.1%）、ダウ平均が48,993.88（－0.3%）、ラッセル2000が2,646.16（－0.3%）だった。",
+      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/",
+      "source": "La Nacion",
+      "image": {
+        "src": "https://www.lanacion.com.ar/resizer/v2/how-major-us-stock-indexes-fared-friday-SQXI2BZTVNG4XC6UQ6LLWCZRGA.jpg?auth=0642c2a1acbca12d6a00d8f405c2b508045087eb9e57d32f838784f328d1df43&width=1200&height=800&quality=70&smart=true"
+      }
+    },
+    {
+      "kicker": "コメ",
+      "headline": "2026年産主食用米は736万3千トン、需給は転作が課題",
+      "body": "農林水産省の発表によると、2026年産の主食用米の収穫量は736万3千トンで前年比1%（10万5千トン）減、従来の見込みより2千トン少ない。作況指数は101。2027年産が目標どおりなら2028年6月末の民間在庫は249万トンまで増える見通しで、適正水準は180〜200万トンのため、転作の推進が課題となる。",
+      "url": "https://www.agrinews.co.jp/news/index/425030",
+      "source": "日本農業新聞",
+      "image": {
+        "src": "https://www.agrinews.co.jp/media/2026/12/12/20261212_i9qvxikyidsooxvjc82x.jpg"
+      }
+    },
+    {
+      "kicker": "資金調達",
+      "headline": "Rogoが4億ドル調達、評価額37.5億ドル",
+      "body": "FinTech Globalによると、RogoはシリーズEで4億ドルを調達し、評価額は37.5億ドルとなった。BessemerとGeneral Catalystが共同主導した。今週のフィンテック調達は15件で計16億ドルだった。",
+      "url": "https://fintech.global/2026/12/11/a-total-of-1-6bn-raised-across-15-deals-this-week/",
+      "source": "FinTech Global",
+      "image": {
+        "src": "https://fintech.global/wp-content/uploads/2026/12/A-total-of-1.6bn-raised-across-15-deals-this-week--scaled.jpg"
+      }
+    }
+  ],
+  "briefs": [
+    "日銀の金融政策決定会合は12月17〜18日に開かれる。",
+    "今週のフィンテック調達は15件で計16億ドル（FinTech Global）。",
+    "カリフォルニア州のAI起因の大量解雇通知義務は2027年1月1日に施行される。"
+  ],
+  "column": {
+    "title": "編集後記",
+    "body": "AIの能力が伸びるほど、開発側も規制当局も「確認できる安全性」を重く見始めている。今日はAnthropicのリスク評価の引き上げ、英国の指針草案、AI生成コードの検証結果が並んだ。速さと検証の両立が、これからの共通の課題になりそうだ。"
+  },
+  "issue_no": 32,
+  "_build": "1797199698",
+  "numbers": [
+    {
+      "value": "7,066.17",
+      "label": "S&P500（12/11 終値・▲0.28%）"
+    },
+    {
+      "value": "57,565円",
+      "label": "日経平均（12/11 終値・▼3.76%）"
+    },
+    {
+      "value": "161.32円",
+      "label": "ドル円（12/14 07:08 時点・▼0.15%）"
+    }
+  ]
+}
