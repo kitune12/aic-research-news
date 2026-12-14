@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-15",
+  "top": {
+    "kicker": "日銀短観",
+    "headline": "日銀12月短観、大企業製造業DIは+27へ改善、予測の+25を上回る",
+    "subhead": "非製造業は+36、26年度の設備投資計画は大企業全産業で11.4%増",
+    "lead": "日本銀行が12月14日に公表した12月の全国企業短期経済観測調査（短観）で、大企業製造業の業況判断DIは+27となり、前回9月の+24から改善した。",
+    "body": [
+      "大企業非製造業のDIは+36で、前回の+35から1ポイント上昇した。2026年度の設備投資計画は、大企業全産業で前年度比11.4%増となっている。",
+      "大和総研の事前予測では、大企業製造業のDIは+25だった。実績はこの予測を上回った。",
+      "日銀の金融政策決定会合は12月17〜18日に開かれる。予測を上回る改善は、会合での判断材料になるとみられる。これは見立てであり、会合の結果を示すものではない。"
+    ],
+    "url": "https://www.boj.or.jp/statistics/tk/yoshi/tk2612.htm",
+    "source": "日本銀行",
+    "image": {
+      "src": "https://www.boj.or.jp/common2/img/common/og_img.jpg"
+    }
+  },
+  "stories": [
+    {
+      "kicker": "脆弱性",
+      "headline": "Viteの重大な脆弱性が悪用、AIコーディングツールの認証情報が標的に",
+      "body": "The Hacker Newsによると、Viteの重大な脆弱性CVE-2026-140097（CVSS 9.1）が悪用されている。--host などでネットワークに公開した開発サーバーが対象で、AIコーディングツールの認証情報や.envが盗まれている。米CISAの悪用既知の脆弱性カタログ（KEV）にも追加された。開発サーバーを外部に出さない運用の点検が求められる。",
+      "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+      "source": "The Hacker News",
+      "image": {
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOwleYB8KqA8vihIJLp3Rw6yGumsqyuq3xXobTUC0b6hcfCBNfkmO2eXHCpRSI9mMo1y206a7KsZqzLmYOfURc8gUss-15b3zUnTlena3T-DGBXN7VucOBC-ws6DcQJrtRpFssKC3iFXJ9Yk7BHnS9xQwZf7Ip1Toya_Y2jmbl-rdTATuHPTOqlsKLT18D/s1600/claude-codex.jpg"
+      }
+    },
+    {
+      "kicker": "AI",
+      "headline": "OpenAI、ChatGPT（macOS）のコンピュータ操作「Skydive」を発表",
+      "body": "The Deep Viewによると、OpenAIはGPT-6.1 Terraで動くコンピュータ操作機能「Skydive」を発表した。従来のコンピュータ操作より17倍速いとしている。Pro（EEA・スイス・英国を除く）とBusiness Premiumで提供される。これはOpenAIの発表を伝える二次報道である。",
+      "url": "https://www.thedeepview.com/articles/openai-s-skydive-shifts-how-we-interact-with-ai",
+      "source": "The Deep View",
+      "image": {
+        "src": "https://cdn.sanity.io/images/0no9te5e/production/8cb005b6b84a88a1e92594addc3abb27140341d4-1672x941.png?rect=0,34,1672,874&w=1200&h=627&fm=jpg&q=85&fit=crop"
+      }
+    },
+    {
+      "kicker": "AI",
+      "headline": "OpenAI、「GPT-6.3 Astra」をAPIで公開",
+      "body": "MarkTechPostによると、GPT-6.3 Astraのコンテキストは105万トークンで、100万トークンあたりの価格は入力が8ドル、出力が40ドル。Terminal-Bench 4.1では67.3%で、これはOpenAIの自己申告の値である。",
+      "url": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release",
+      "source": "MarkTechPost",
+      "image": {
+        "src": "img/ai_00.jpg",
+        "ai": true
+      }
+    },
+    {
+      "kicker": "不正侵入",
+      "headline": "HCP Terraformに不正アクセス、水曜から停止し復旧時期は未定",
+      "body": "The Hacker Newsによると、HashiCorpはHCP Terraformへの不正アクセスにより一部の顧客に影響が出たと認めた。サービスは水曜から停止しており、復旧の時期は決まっていない。自社で運用する版は影響を受けていないという。",
+      "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "source": "The Hacker News",
+      "image": {
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjIWHRolW6VYP-ASE7_1pX5zTQyBV2aJUtmoYZudzBBODqG1Y9Bk53Z23jiwKmXiP9UN_Ax_Lj6Ip1268nELmrbKNtWurMzW-TDS97NdfVciOVgIMYvqeRBZM7h_WwUT-37iZr1d5Ewozw7zQqvUeGQUTKvfbZwmqPopbnog7m-RzCtJHLFVpQ2K-i-T3Y/s1600/hash-corp.jpg"
+      }
+    },
+    {
+      "kicker": "米政策",
+      "headline": "米大統領、政府システムの脆弱性対策メモNSPM-19に署名",
+      "body": "The Next Webによると、各省庁はネットワークに接続したシステムを30日以内に一覧にし、90日以内に全システムのリスクを評価するよう指示された。AIは「authorized, appropriate, and effective」な場合に使うとされている。",
+      "url": "https://thenextweb.com/news/trump-ai-cyber-memo-agencies-internet-systems",
+      "source": "The Next Web",
+      "image": {
+        "src": "https://media.thenextweb.com/2026/10/donald-trump-reporters-air-force-one-tarmac.jpg"
+      }
+    },
+    {
+      "kicker": "米株式",
+      "headline": "米株式市場、12月14日は主要3指数がそろって下落",
+      "body": "AP配信の記事によると、14日の終値はS&P500が6,984.58（-1.2%）、ダウ平均が48,499.55（-1.0%）、ナスダックが23,308.75（-1.2%）だった。",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html",
+      "source": "AP（Yahoo Finance）",
+      "image": {
+        "src": "https://s.yimg.com/lo/mysterio/api/150afeec82b96c8edfb05d7e98a23e7e5f1e6917dc328e2c1a7c8ecc4d4736fe/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png"
+      }
+    },
+    {
+      "kicker": "農業",
+      "headline": "農業生産資材価格指数が過去最高、10月は135",
+      "body": "日本農業新聞によると、10月の農業生産資材価格指数は135（2020年=100）で、前月比1.1%、前年同月比8.6%上昇し、過去最高となった。飼料や燃油の高騰で、農家の採算が厳しくなっている。",
+      "url": "https://www.agrinews.co.jp/news/index/425274",
+      "source": "日本農業新聞",
+      "image": {
+        "src": "https://www.agrinews.co.jp/media/2026/12/13/MN20261213T501A0100A12_G121200T5766088B_S.jpg"
+      }
+    },
+    {
+      "kicker": "AI規制",
+      "headline": "米加州でフロンティアAIの計算資源を制限するSB 27を推す動き",
+      "body": "TechCrunchによると、元OpenAIと元Anthropicの安全担当者が、支援団体Encodeに参加した。AIによるAI開発の自動化が、立法の論点になってきている。",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "source": "TechCrunch",
+      "image": {
+        "src": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861"
+      }
+    }
+  ],
+  "briefs": [
+    "日銀の金融政策決定会合は12月17〜18日に開かれる。",
+    "OpenAIの「Skydive」は、従来のコンピュータ操作より17倍速いとされる。",
+    "GPT-6.3 Astraのコンテキストは105万トークン。"
+  ],
+  "column": {
+    "title": "編集後記",
+    "body": "今日の事実として、日銀短観の改善、Viteの脆弱性の悪用、HCP Terraformの停止が並んだ。短観が予測を上回ったことが会合でどう扱われるかは、17〜18日の結果を待つ必要がある。開発の現場では、AIツールの普及とともに、認証情報や開発サーバーの公開設定といった足元の管理が、あらためて問われているように見える。これは見立てである。"
+  },
+  "issue_no": 33,
+  "_build": "1797286034",
+  "numbers": [
+    {
+      "value": "6,984.58",
+      "label": "S&P500（12/14 終値・▼1.15%）"
+    },
+    {
+      "value": "58,684円",
+      "label": "日経平均（12/14 終値・▲1.94%）"
+    },
+    {
+      "value": "161.73円",
+      "label": "ドル円（12/15 07:07 時点・▲0.11%）"
+    }
+  ]
+}
