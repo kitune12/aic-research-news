@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-16",
+  "top": {
+    "kicker": "米物価",
+    "headline": "米11月PPI、コアは前月比+0.4%・前年比+4.9%、同日の米株は3指数続落",
+    "subhead": "最終需要は前月比-0.1%・前年比+5.7%",
+    "lead": "米労働統計局が12月15日に公表した11月の生産者物価指数（PPI）で、最終需要は前月比-0.1%、前年比+5.7%だった。",
+    "body": [
+      "食品・エネルギー・貿易サービスを除くコアは前月比+0.4%、前年比+4.9%だった。",
+      "コアの上振れは、利上げ観測を強める材料とみられる。これは見立てであり、金融政策の判断を示すものではない。",
+      "同日の米株式市場では、主要3指数がそろって続落した。"
+    ],
+    "url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+    "source": "米労働統計局",
+    "image": {
+      "src": "img/ai_00.jpg",
+      "ai": true
+    }
+  },
+  "stories": [
+    {
+      "kicker": "米株式",
+      "headline": "米株式市場、12月15日は主要3指数がそろって続落",
+      "body": "終値はダウ平均が47,713.51ドル（-786.04ドル、-1.62%）、S&P500が6,893.46（-1.30%）、ナスダックが23,106.43（-0.87%）だった。",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html",
+      "source": "Yahoo Finance",
+      "image": {
+        "src": "https://s.yimg.com/lo/mysterio/api/4b2e483cc80975a59dc6051c2d60d57dc8b99390552500e17165e8d2ba29e796/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F53634d00-991d-4c04-8826-90a2259089c9"
+      }
+    },
+    {
+      "kicker": "脆弱性",
+      "headline": "Google MCP Toolboxに重大な脆弱性CVE-2026-115487、CVSS 9.1",
+      "body": "CVE Briefによると、CVEは12月14日に公開された。対象は0.26.0〜1.14.0で、UseClientOAuthが無効の場合、未認証の攻撃者が特権ツールを実行し、Google Cloudのリソースを変更できる。修正版の記載はなく、UseClientOAuthの有効化とネットワーク制限が推奨されている。",
+      "url": "https://cvebrief.com/cve/cve-2026-115487/",
+      "source": "CVE Brief",
+      "image": {
+        "src": "https://cvebrief.com/og-image.png"
+      }
+    },
+    {
+      "kicker": "AI",
+      "headline": "Sakana AI、「Sakana Code」と「Fugu Max v2」を発表",
+      "body": "12月15日の発表で、コアとCLIはApache 2.0でGitHubに公開された。Fugu Max v2の価格は100万トークンあたり入力1.0ドル、出力4.5ドル、キャッシュ0.1ドル。Terminal-Bench 4.0で72.2、DeepSWEで85.0とされ、いずれも同社の発表値である。",
+      "url": "https://sakana.ai/sakana-code-release/",
+      "source": "Sakana AI",
+      "image": {
+        "src": "https://sakana.ai/assets/home/sakana_ogp.png"
+      }
+    },
+    {
+      "kicker": "EU規制",
+      "headline": "EU「デジタル公正法」案、AIエージェントによる自動契約なども対象",
+      "body": "Cleary Gottliebの12月14日付の解説によると、欧州委員会が11月11日に提案した。不公正取引慣行指令を直接適用される規則に置き換え、ダークパターン、依存性を生む設計、サブスクの解約、インフルエンサー広告、パーソナライズ価格、AIエージェントによる自動契約などが対象となる。欧州委の直接執行では、世界年間売上高の最大6%の制裁金が科される。",
+      "url": "https://www.clearyantitrustwatch.com/2026/12/eu-consumer-package-the-digital-fairness-act-stronger-enforcement-and-implications-for-businesses/",
+      "source": "Cleary Gottlieb",
+      "image": {
+        "src": "https://images.bannerbear.com/direct/y0aJ23zRDdqMxX4OGl/requests/000/173/267/962/523LdrvK6107q0Zqz7nypx4jW/94d8da86a12697258bbc0242e57afdfe82eb5856.png"
+      }
+    },
+    {
+      "kicker": "資金調達",
+      "headline": "Runlayer、シリーズBで9,000万ドルを調達",
+      "body": "STARTUP LOGによると、12月14日の発表で、企業向けAIエージェントのアクセス制御・ガバナンス基盤を手がける。投資家名は記事に記載がない。",
+      "url": "https://startuplog.com/n/naeb94342ed64?gs=afa7cd3d9a31fb1aa26abc65cf76e541",
+      "source": "STARTUP LOG",
+      "image": {
+        "src": "https://assets.st-note.com/production/uploads/images/349429313/rectangle_large_type_2_e41ed43204796aff4fa99fc2abeff94a.png?fit=bounds&quality=85&width=1280"
+      }
+    },
+    {
+      "kicker": "音声AI",
+      "headline": "Fish Audio、音声エージェント向けopen-weight「Realtime1-Mini」",
+      "body": "12月14日の発表で、総パラメータ35B、アクティブ3B、ライセンスはFish Audio Community License v1.1。ターン検出F1は英語で92.5%、S2S Indexは84.9で23システム中5位とされ、いずれも同社の記載である。",
+      "url": "https://fish.audio/blog/fish-audio-realtime1-mini/",
+      "source": "Fish Audio",
+      "image": {
+        "src": "https://public-platform.r2.fish.audio/media/blog-images/e66c9cdcc4ec49c78a548dac3e31be69"
+      }
+    },
+    {
+      "kicker": "脆弱性",
+      "headline": "ToolJetに重大な脆弱性CVE-2026-151641、CVSS 9.9",
+      "body": "CVE Briefによると、CVEは12月14日に公開された。4.0.11-lts未満が対象で、builderアカウントからのSQLインジェクションでDB管理者権限を得られ、条件次第ではホストでのコマンド実行まで及ぶ。修正版は4.0.11-lts。",
+      "url": "https://cvebrief.com/cve/cve-2026-151641/",
+      "source": "CVE Brief",
+      "image": {
+        "src": "https://cvebrief.com/og-image.png"
+      }
+    },
+    {
+      "kicker": "農業",
+      "headline": "農相会見、採卵鶏農場で鳥インフル4例、殺処分は約34万羽",
+      "body": "アグリジャーナルによると、12月15日の会見で、採卵鶏農場の高病原性鳥インフルエンザ4例、殺処分対象約34万羽（全国約1億3,860万羽の約0.24%）が示された。卵の卸売価格は10月20日以降横ばい。食料品の消費減税関連法が成立し、イタリア産生ハムの輸入条件が12月16日に発効したが、輸入開始時期は未定。",
+      "url": "https://agrijournal.jp/aj-market/97397",
+      "source": "アグリジャーナル",
+      "image": {
+        "src": "https://agrijournal.jp/wp-content/uploads/2026/12/12132884b566aa2f1eeab31a2197fc0d.png"
+      }
+    }
+  ],
+  "briefs": [
+    "イタリア産生ハムの輸入条件が12月16日に発効した。輸入開始時期は未定。",
+    "ToolJetの修正版は4.0.11-lts。",
+    "EUのデジタル公正法案は、欧州委の直接執行で世界年間売上高の最大6%の制裁金を定める。"
+  ],
+  "column": {
+    "title": "編集後記",
+    "body": "今日は、Google MCP ToolboxとToolJetという2件の重大な脆弱性が並んだ。AIエージェントが広がるほど、認証と権限の設定が弱点になるように見える。Runlayerの資金調達や欧州の規制案も、アクセス制御への関心の高まりを映しているとみられる。これは見立てである。"
+  },
+  "issue_no": 34,
+  "_build": "1797372351",
+  "numbers": [
+    {
+      "value": "6,893.46",
+      "label": "S&P500（12/15 終値・▼1.30%）"
+    },
+    {
+      "value": "58,198円",
+      "label": "日経平均（12/15 終値・▼0.83%）"
+    },
+    {
+      "value": "161.76円",
+      "label": "ドル円（12/16 07:05 時点・▲0.21%）"
+    }
+  ]
+}
