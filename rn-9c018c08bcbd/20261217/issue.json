@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-17",
+  "top": {
+    "kicker": "規制",
+    "headline": "米4州の司法長官、OpenAI・Anthropic・Googleなど大手AI企業を提訴",
+    "subhead": "安全性の立証まで新規フロンティアモデルの訓練を止める差止めを求める",
+    "lead": "ロードアイランド・ニューメキシコ・ケンタッキー・ニューハンプシャーの4州の司法長官が、OpenAI、Anthropic、Googleなど大手AI企業を提訴した。Axiosの報道による。",
+    "body": [
+      "提訴先はロードアイランドの連邦地裁。安全性が立証されるまで、新規のフロンティアモデルの訓練を止める差止めを求めている。金銭的制裁は求めていない。",
+      "このほか、安全監視人の設置、インシデントの開示、内部告発を妨げる秘密保持契約の禁止、計算資源の10%以上を安全研究に充てることなどを求めた。",
+      "規制当局ではなく州の訴訟という形での規制圧力とみられる。これは見立てである。訴状そのものは未確認で、内容はAxiosの報道に基づく。"
+    ],
+    "url": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai",
+    "source": "Axios",
+    "image": {
+      "src": "img/ai_00.jpg",
+      "ai": true
+    }
+  },
+  "stories": [
+    {
+      "kicker": "脆弱性",
+      "headline": "OpenAI、GPT-6 CyberがNGINXの脆弱性で全試行でコード実行に至ったと公表",
+      "body": "OpenAIは12月15日、NGINX HTTP/2の脆弱性CVE-2026-123007について、GPT-6 Cyberが従来型のエクスプロイトが失敗する条件でも全試行でコード実行に至ったとする研究を公表した（同社発表）。発見はCodexを使った国内のIkotas Labsによる。修正版はNGINX OSS 1.31.9 / 1.30.7。悪用が環境に合わせて自動で適応すると、パッチ適用の猶予が縮むとみられる（見立て）。",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming/",
+      "source": "OpenAI",
+      "image": {
+        "src": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill"
+      }
+    },
+    {
+      "kicker": "脆弱性",
+      "headline": "VMware vCenterの認証バイパスCVE-2026-123903、CISA KEVに追加",
+      "body": "CVSSは9.8で、KEVへの追加は12月15日、連邦機関の対応期限は12月18日とされる。修正版はvCenter 9.1.2 / 9.0.2.0300 / 8.0 U3mで、8.0 U3mは11月24日から提供されている。修正版があっても未適用の環境が狙われるとみられる（見立て）。二次報道であり、一次資料は未確認。",
+      "url": "https://ceoeconomy.com/article/cisa-gives-agencies-three-days-to-patch-critical-vmware-vcenter-flaw-t",
+      "source": "CEO Economy",
+      "image": {
+        "src": "https://ceoeconomy.com/kr/img/ai-illust-security-4.jpg"
+      }
+    },
+    {
+      "kicker": "景気",
+      "headline": "米11月小売売上高は7,487億ドル、前月比ほぼ横ばい",
+      "body": "米国勢調査局によると、11月の小売売上高は季節調整済みで7,487億ドル。前月比はほぼ横ばい（±0.4%以内）、前年比は+6.2%（±0.7%）だった。名目の伸びは止まったが、前年比は堅調とみられる（見立て）。",
+      "url": "https://www.census.gov/retail/sales.html",
+      "source": "米国勢調査局",
+      "image": {
+        "src": "img/ai_01.jpg",
+        "ai": true
+      }
+    },
+    {
+      "kicker": "市場",
+      "headline": "米株は3日ぶり反発、ナスダックは+1.48%の23,448.50",
+      "body": "12月16日の終値はダウが47,916.42（+0.43%）、S&P500が6,974.08（+1.17%）、ナスダックが23,448.50（+1.48%）。半導体株が牽引し、ダウは5連敗を脱した。二次報道で、S&P500とダウは媒体間で数ポイントの差があり、一次資料は未確認。",
+      "url": "https://usnewsamerica.com/nasdaq-jumps-1-48-percent-to-23448-50-as-chip-stocks-lead-a-us-market-rebound/",
+      "source": "US News America",
+      "image": {
+        "src": "https://usnewsamerica.com/wp-content/uploads/2026/12/media-generation-photorealistic-news-style-wide-0-e148c2b6-471c-4104-b991-b7cf460e50af-1024x576.webp"
+      }
+    },
+    {
+      "kicker": "AI",
+      "headline": "Google、音楽生成モデル「Lyria 4」を発表",
+      "body": "45秒から5分の曲を48kHzで生成でき、セクション単位で編集できる。Flow Musicで提供を開始し、Gemini APIとAI Studioでも利用できる。Geminiアプリでは Ultra 向けの早期プレビュー。音楽生成が部分編集型のワークフローに寄っているとみられる（見立て）。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "source": "Google",
+      "image": {
+        "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png"
+      }
+    },
+    {
+      "kicker": "SaaS",
+      "headline": "Teamworks、3.9億ドルを調達しSynergy Sportsを買収",
+      "body": "Hgが主導し、Sixth Streetが新規に参加した。評価額は21億ドル超で、前年夏の10億ドルから2倍超になった。スポーツ向けの垂直SaaSにも大型の成長資金が入った形だ。",
+      "url": "https://teamworks.com/blog/teamworks-raises-390m-and-acquires-synergy-sports",
+      "source": "Teamworks",
+      "image": {
+        "src": "https://media.p1.pantheon.io/image/b4ce1f14-c196-4ac1-a287-68f90e321f18/assets/04895c39-5120-4320-ac82-a18d08307f21/5514944f-e036-4678-909a-a1b47a261be6-Synergy-Announcement---Press-Release.jpg?fit=scale-down&format=webp"
+      }
+    },
+    {
+      "kicker": "政策",
+      "headline": "下院民主党がAI政策の10項目の枠組みを公表",
+      "body": "先端モデルの導入前審査、データセンター立地の規制、AIへの「トークン料」などを含む。法案ではなく政策提案で、2027年以降の議会の論点になりうる（見立て）。二次報道のみで、一次資料は未確認。",
+      "url": "https://explainx.ai/blog/jeffries-house-democrats-ai-bill-of-rights-10-pillars-data-centers-token-fees-lieu-december-2026",
+      "source": "explainx.ai",
+      "image": {
+        "src": "https://explainx.ai/images/blog-library/policy-regulation.webp"
+      }
+    },
+    {
+      "kicker": "ブラウザ",
+      "headline": "Chrome 159安定版を公開、セキュリティ修正は236件",
+      "body": "Windows/Macは159.0.8154.107/.108、Linuxは.107。セキュリティ修正は236件で、悪用の記載はない。",
+      "url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "source": "Google",
+      "image": {
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjP1xLDmFLSwhDBm3s-ybDpo-Wh_uM2bjqmbh5PiX-svixf-idIIDE-Nd6oLSHvvnpAql9hyPKBtK1zSufmg8RS1g16YmCZbbzPMhw72S7Dv7JBojpNzzMj5qDQtkAewk8K_r3mrRSGiPZs/s1600/googlelogo_color_200x200.png"
+      }
+    },
+    {
+      "kicker": "農業",
+      "headline": "イタリア産生ハムの輸入再開へ、家畜衛生条件で合意",
+      "body": "農林水産省によると、12月16日に発効した。400日以上の乾燥熟成などが条件。ただし「直ちに輸入が開始されるものではありません」とされ、現地調査と施設指定が先になる。店頭への影響は先とみられる（見立て）。",
+      "url": "https://www.maff.go.jp/j/press/syouan/douei/261215.html",
+      "source": "農林水産省",
+      "image": {
+        "src": "img/ai_02.jpg",
+        "ai": true
+      }
+    }
+  ],
+  "briefs": [
+    "米11月小売売上高は7,487億ドルで前月比ほぼ横ばい、前年比+6.2%（米国勢調査局）",
+    "Chrome 159安定版、セキュリティ修正236件、悪用の記載なし（Google）",
+    "NGINX OSS の修正版は1.31.9 / 1.30.7（OpenAI発表の研究に関連）"
+  ],
+  "column": {
+    "title": "編集後記",
+    "body": "今日は州の訴訟、AIが生む脆弱性の悪用、公開済み脆弱性の未適用と、AIと安全をめぐる話が並んだ。訴状や一次資料が未確認の項目もあるため、続報を待ちたい。"
+  },
+  "issue_no": 35,
+  "_build": "1797458827",
+  "numbers": [
+    {
+      "value": "6,974.08",
+      "label": "S&P500（12/16 終値・▲1.17%）"
+    },
+    {
+      "value": "58,033円",
+      "label": "日経平均（12/16 終値・▼0.28%）"
+    },
+    {
+      "value": "162.14円",
+      "label": "ドル円（12/17 07:07 時点・▲0.23%）"
+    }
+  ]
+}
