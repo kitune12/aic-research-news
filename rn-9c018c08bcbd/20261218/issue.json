@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-18",
+  "top": {
+    "kicker": "市場",
+    "headline": "米株が半導体主導で大幅高、ナスダックは+4.14%の24,420.18",
+    "subhead": "ダウは48,973.79、S&P500は7,196.60で、3指数とも大きく上昇した",
+    "lead": "12月17日の米株式市場は、半導体株が相場を引っ張る展開となった。ナスダックは前日比4.14%高、S&P500は3.19%高で取引を終えた。JBizNewsの報道による。",
+    "body": [
+      "終値はダウが48,973.79（+2.21%）、S&P500が7,196.60（+3.19%）、ナスダックが24,420.18（+4.14%）。個別ではNvidiaが11.75%上昇した。",
+      "3指数の数値は、別の媒体の報道とも一致している。",
+      "半導体への資金回帰が進んだ動きとみられる。これは見立てである。本件は二次報道に基づく。"
+    ],
+    "url": "https://jbiznews.com/dow-jumps-1057-points-as-nasdaq-surges-on-chip-rally/",
+    "source": "JBizNews",
+    "image": {
+      "src": "https://jbiznews.com/wp-content/uploads/2026/12/dow-jumps-1057-points-as-nasdaq-surges-on-chip-rally-940x425-1.jpg"
+    }
+  },
+  "stories": [
+    {
+      "kicker": "決算",
+      "headline": "Micron、売上636億ドルで前年同期の約4.7倍、次期見通しは680億ドル",
+      "body": "Micronは12月17日、2027年度第1四半期の決算を公表した（同社発表）。売上高は636.13億ドルで、前年同期の136.43億ドルから大きく増えた。非GAAPの粗利率は87.0%、EPSは39.93ドル。次期の売上見通しは680億ドル±15億ドルとした。AI向けメモリの需要は続くとみられる（見立て）。",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx",
+      "source": "Micron",
+      "image": {
+        "src": "img/ai_00.jpg",
+        "ai": true
+      }
+    },
+    {
+      "kicker": "金融政策",
+      "headline": "ECBは預金金利を2.75%へ引き上げ、英中銀は4.00%で据え置き",
+      "body": "ECBは預金金利を2.50%から2.75%へ上げた。今年3回目の利上げで、適用は12月23日。英中銀は政策金利を4.00%に据え置いたが、採決は5対4で、反対の4名は利上げ票だった（別媒体）。エネルギー高が物価を押し上げているとみられ、欧州の判断は割れた（見立て）。二次報道に基づく。",
+      "url": "https://www.euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high",
+      "source": "Euronews",
+      "image": {
+        "src": "https://images.euronews.com/articles/stories/10/03/78/06/1200x675_cmsv2_a8ff6818-6c77-5458-8c18-2d33168f2769-10037806.jpg"
+      }
+    },
+    {
+      "kicker": "AI",
+      "headline": "Google、サイバー防御特化の「Gemini Titanium」を限定公開",
+      "body": "Googleが12月16日に発表した。審査付きの「Fairwind Beacon」層で、重要インフラ、政府、認定研究者に限って提供する。SEC-bench Proは92.2%、未知の脆弱性を140件見つけたとしている（同社発表）。攻撃にも転用できる能力は、限定提供で出す流れが強まるとみられる（見立て）。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "source": "Google",
+      "image": {
+        "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png"
+      }
+    },
+    {
+      "kicker": "買収",
+      "headline": "ReplitがOSS開発エージェントのClineを買収、金額は非公開",
+      "body": "Replitが12月16日に発表した（同社発表）。同社最大の買収で、金額は明らかにされていない。Clineはダウンロード1,500万超、日次の利用者10万人超で、Apache 2.0のまま継続する。終了日を報じる二次情報があるが、公式に記載がないため採らない。OSS開発エージェントの集約が進むとみられる（見立て）。",
+      "url": "https://replit.com/news/replit-acquires-cline",
+      "source": "Replit",
+      "image": {
+        "src": "https://replit.com/cdn-cgi/imagedelivery/3caXs657xcWBvFz04GwEnw/cacb8e0e-cf1e-4f8f-bc91-d3d07dfd7f00/width=1200,quality=80,fit=scale-down,format=jpeg"
+      }
+    },
+    {
+      "kicker": "輸出管理",
+      "headline": "米商務長官、AI半導体の対中密輸を認める",
+      "body": "上院銀行委員会の公聴会で、密輸があることは「certain」と述べ、元幹部の起訴は「very, very shortly」と発言した。一方、司法長官は差し迫った起訴を把握していないと述べた。Yahoo Financeの報道による。輸出管理の執行強化が焦点になるとみられる（見立て）。",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+      "source": "Yahoo Finance",
+      "image": {
+        "src": "https://s.yimg.com/lo/mysterio/api/8b704e671b15f69d8165e3ddbbab2840405d67fe2446c4d9048623b54a1b27c3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F4ec44a6a-a737-4b7b-97e7-59fcd299393d"
+      }
+    },
+    {
+      "kicker": "税制",
+      "headline": "与党が12月18日に税制改正大綱を決定へ、法人事業税の再配分を拡大",
+      "body": "法人事業税の地方再配分の割合を、約30%から約52%に引き上げる方針だ。NHKの報道で、冒頭部分のみ照合した。税収の東京集中の是正が柱とみられる（見立て）。住宅や相続・贈与に関する中身は未確認で、公表後に確認する。",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261218de93423",
+      "source": "NHK",
+      "image": {
+        "src": "https://imgu.web.nhk/news/u/news/nd/kiji/20261218de93423/20261218de93423_E0000287723_1_l.jpg"
+      }
+    },
+    {
+      "kicker": "脆弱性",
+      "headline": "PHPの全サポート版にセキュリティ更新、最高はCRITICAL",
+      "body": "12月17日14:00 UTC頃に公開される予定で、最高の深刻度はCRITICAL。ただし、非既定の設定が条件になる。CVEは未確認。運用者は適用状況の確認が望ましい（見立て）。The Hacker Newsの報道による二次情報で、一次資料は未確認。",
+      "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+      "source": "The Hacker News",
+      "image": {
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtsmXQ1QiSg8PN0mOHGkeKOT99NaZbVMYOOfHAkplGW89ERGBMYPwsc1GHVJR_tLjGemengEu5GT07M6YQ1sP1kC6aKrXclkZMzZgoYc41tZwMq769VLSkp8-R25NxjdiLIq7dXpb-6Y6q7RlWTTImnPP_F8Qdn_jBT_cf1N3-98Ufq7A9ZsX21bRbEgbz/s1600/php-score.jpg"
+      }
+    }
+  ],
+  "briefs": [
+    "ECBの預金金利2.75%は12月23日から適用（Euronews）",
+    "Clineは買収後もApache 2.0で継続、ダウンロードは1,500万超（Replit）",
+    "Gemini Titaniumの価格は入力6ドル・出力30ドル（100万トークンあたり、Google）"
+  ],
+  "column": {
+    "title": "編集後記",
+    "body": "今日は半導体株の急伸と好決算、欧州の金融政策の分かれ方が並んだ。報道に基づく項目が多く、税制改正大綱の中身も公表後の確認が要る。数字は出典ごとに見比べて読みたい。"
+  },
+  "issue_no": 36,
+  "_build": "1797545354",
+  "numbers": [
+    {
+      "value": "7,196.60",
+      "label": "S&P500（12/17 終値・▲3.19%）"
+    },
+    {
+      "value": "59,766円",
+      "label": "日経平均（12/17 終値・▲2.99%）"
+    },
+    {
+      "value": "161.53円",
+      "label": "ドル円（12/18 07:08 時点・▼0.16%）"
+    }
+  ]
+}
