@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-19",
+  "top": {
+    "kicker": "日銀",
+    "headline": "日銀が利上げ、政策金利は1.5%程度に",
+    "subhead": "年3回目の引き上げは37年ぶり",
+    "lead": "日本銀行は12月18日、短期の政策金利を1.25%程度から1.5%程度へ引き上げた。NHKが伝えた。",
+    "body": [
+      "NHKによると、今回の利上げは6月、9月に続く年3回目。年3回の利上げは37年ぶりとされる。",
+      "借入コストや為替の前提を見直す動きが広がるとの見方もある。",
+      "なお、日銀の声明原文や決定時の票数は、現時点では確認できていない。"
+    ],
+    "url": "https://news.web.nhk/newsweb/na/nd-20261218de93478",
+    "source": "NHK",
+    "image": {
+      "src": "https://imgu.web.nhk/news/u/news/nd/kiji/20261218de93478/20261218de93478_E0000288319_1_l.jpg"
+    }
+  },
+  "stories": [
+    {
+      "kicker": "税制",
+      "headline": "与党が令和9年度税制改正大綱を決定",
+      "body": "自民党は12月18日、与党の令和9年度税制改正大綱の決定を伝えた。住宅取得等資金贈与の非課税は2029年末まで延長し、空き家の3,000万円控除は4年延長する。新築マンションの超短期転売には、2028〜29年の譲渡で税率52%を課すとされる。内訳は解説サイトによるもので、法が成立するまでは確定しない。",
+      "url": "https://www.jimin.jp/news/policy/214884.html",
+      "source": "自民党",
+      "image": {
+        "src": "https://www.jimin.jp/news/policy/img/214884_01.png"
+      }
+    },
+    {
+      "kicker": "米株",
+      "headline": "米株は3日続伸、ナスダックは1.9%高",
+      "body": "12月18日の米株式市場は3日続けて上昇した。終値はダウ平均が4万9,574.63ドル（+1.23%）、S&P500が7,301.33（+1.46%）、ナスダックが2万4,888.18（+1.92%）。Yahoo Financeが伝えた。年末の買い戻しが背景との見方もある。",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
+      "source": "Yahoo Finance",
+      "image": {
+        "src": "https://s.yimg.com/lo/mysterio/api/d83aac9828642da36276f57bd5259a545ced5339c73ce3a4fe2de02acdece3a5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F3e85c52c-f529-4020-8ceb-da83e9ebed9c"
+      }
+    },
+    {
+      "kicker": "AI規制",
+      "headline": "米4州の司法長官がAI企業9社を提訴",
+      "body": "ロードアイランド、ケンタッキー、ニューハンプシャー、ニューメキシコの4州の司法長官が、OpenAI、Meta、Anthropic、Googleなどを提訴したとScripps Newsが報じた。高リスクAIの公開前に第三者評価と事故報告を求めており、金銭の請求はない。連邦法がない中、州が訴訟で規制を先行させる形となる。",
+      "url": "https://www.scrippsnews.com/science-and-tech/artificial-intelligence/four-states-sue-ai-companies-to-require-safety-measures-before-release-of-high-risk-models",
+      "source": "Scripps News",
+      "image": {
+        "src": "https://ewscripps.brightspotcdn.com/dims4/default/4946f5b/2147483647/strip/true/crop/6048x3175+0+371/resize/1200x630!/quality/90/?url=http%3A%2F%2Fewscripps-brightspot.s3.amazonaws.com%2F57%2F16%2Fe2481e8c44cfb0da41198fc4a6b0%2Fap26323761398707.jpg"
+      }
+    },
+    {
+      "kicker": "米議会",
+      "headline": "シューマー氏「AI規制を新議会の最優先に」",
+      "body": "シューマー上院議員が、AIの安全対策を新議会の最優先課題にすべきだと述べたとROIC Newsが伝えた。インシデント報告や重要インフラ対策が議題で、連邦政府が州法に優先する「先占」が争点という。来年は州法との整合が焦点になるとの見方もある。",
+      "url": "https://www.roic.ai/news/schumer-ai-guardrails-must-be-top-priority-for-new-congress-12-18-2026",
+      "source": "ROIC News",
+      "image": {
+        "src": "https://img.roic.ai/cdn-cgi/image/width=1200,format=webp,quality=75/https://img.roic.ai/news/schumer-ai-guardrails-must-be-top-priority-for-new-congress-12-18-2026.webp"
+      }
+    },
+    {
+      "kicker": "AI開発",
+      "headline": "Mistralが新モデル2種を公開",
+      "body": "仏Mistralが「Flash 5」と「Nano」を公開したとTechCrunchが報じた。Flash 5は4,220億パラメータで、NanoはH100 1枚で動く。いずれもNvidiaと共同で事前学習した。中国勢が先行するオープンモデル領域への、欧州勢の反攻との見方もある。",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "source": "TechCrunch",
+      "image": {
+        "src": "https://techcrunch.com/wp-content/uploads/2026/03/GettyImages-2264771189.jpg?resize=1200,800"
+      }
+    },
+    {
+      "kicker": "音声AI",
+      "headline": "Thinking Machinesがリアルタイム対話AIを限定公開",
+      "body": "Thinking Machinesが、リアルタイム音声・映像モデル「Inkling Interaction」を限定プレビューで公開したとTechCrunchが報じた。聴きながら話し、裏で動くエージェントに作業を渡せる。米国向けの無料デモは1回6分。音声AIの競争軸が速さから並行処理へ移るとの見方もある。",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "source": "TechCrunch",
+      "image": {
+        "src": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-1730510668.jpg?resize=1200,800"
+      }
+    },
+    {
+      "kicker": "開発",
+      "headline": "Lovableがネイティブのスマホアプリ作成に対応",
+      "body": "AIでアプリを作るLovableが、iOSとAndroidのネイティブアプリの作成に対応したとTechCrunchが伝えた。Expo / React Nativeで構築し、ストア申請まで一括で行える。全プランで使える。今後はストア審査が新たな制約になるとの見方もある。",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "source": "TechCrunch",
+      "image": {
+        "src": "https://techcrunch.com/wp-content/uploads/2018/02/tc-backlight-e1689786273147.png?w=1200"
+      }
+    },
+    {
+      "kicker": "セキュリティ",
+      "headline": "Mercorの事案で一部顧客が案件を一時停止",
+      "body": "Mercorは、セキュリティ事案を受けて一部の顧客が案件を一時停止したことを認めたとTechCrunchが報じた。CEOは影響は限定的で、24時間以内に封じ込めたと説明した。漏えいした内容は明らかにされていない。",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "source": "TechCrunch",
+      "image": {
+        "src": "https://techcrunch.com/wp-content/uploads/2026/12/mercor.jpg?resize=1200,800"
+      }
+    },
+    {
+      "kicker": "農業",
+      "headline": "農相、不在村農地の活用策を検討と表明",
+      "body": "農林水産相が12月18日の会見で、不在村農地の活用策を検討すると表明したとagrijournalが伝えた。確認できたのは見出しのみで、詳細は不明。相続後の農地の扱いが制度上の論点になるとの見方もある。",
+      "url": "https://agrijournal.jp/aj-market/97740/",
+      "source": "agrijournal",
+      "image": {
+        "src": "https://agrijournal.jp/wp-content/uploads/2026/12/93df86971a977582f21822a269b5afc4.png"
+      }
+    },
+    {
+      "kicker": "資金調達",
+      "headline": "Rhinoflux、シリーズAの第1回クローズで29億円",
+      "body": "バイオマスを燃やさずに発電する技術を持つRhinofluxが、シリーズAの第1回クローズで29億円を調達したとTHE BRIDGEが報じた。食品工場や下水施設向けの小型発電を展開する。",
+      "url": "https://thebridge.jp/2026/12/rhinoflux-series-a-first-close",
+      "source": "THE BRIDGE",
+      "image": {
+        "src": "https://i0.wp.com/thebridge.jp/wp-content/uploads/2026/12/ogp_582923.png?resize=1200%2C675&ssl=1"
+      }
+    }
+  ],
+  "briefs": [
+    "米株は12月18日に3日続伸し、S&P500は7,301.33で引けた（Yahoo Finance）。",
+    "Thinking Machinesの新モデルの米国向け無料デモは、1回6分までという（TechCrunch）。",
+    "住宅取得等資金贈与の非課税は、2029年末まで延長される方向（税制改正大綱）。"
+  ],
+  "column": {
+    "title": "編集後記",
+    "body": "日銀の利上げ、与党の税制改正大綱、米州によるAI企業への提訴と、制度や規則の節目が重なった一日だった。大綱は法の成立まで確定せず、AI規制も連邦と州の関係が焦点になりそうだ。続報を追いたい。"
+  },
+  "issue_no": 37,
+  "_build": "1797631767",
+  "numbers": [
+    {
+      "value": "7,301.33",
+      "label": "S&P500（12/18 終値・▲1.46%）"
+    },
+    {
+      "value": "60,482円",
+      "label": "日経平均（12/18 終値・▲1.20%）"
+    },
+    {
+      "value": "161.78円",
+      "label": "ドル円（12/19 06:59 時点・▼0.23%）"
+    }
+  ]
+}
