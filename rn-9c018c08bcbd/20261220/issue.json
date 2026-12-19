@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-20",
+  "top": {
+    "kicker": "AI",
+    "headline": "Anthropic、AI研究向けのセーフガードを拡大",
+    "subhead": "次期Opusから、LLMの事前学習研究への支援を遮断",
+    "lead": "Anthropicは12月18日、AI研究向けセーフガードの拡大を発表した。次期Opusから、LLMの事前学習に関わる作業への支援を遮断する。",
+    "body": [
+      "Anthropicによると、遮断の対象は事前学習データ、トークナイザ、アーキテクチャ、オプティマイザ、スケーリングに関する作業。LLM以外の機械学習は対象外とされている。",
+      "遮断が働いた場合、アプリでは旧モデルへ自動的に切り替わる。",
+      "汎用モデルの用途制限が「研究分野」単位に広がるとの見方もある。"
+    ],
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "source": "Anthropic",
+    "image": {
+      "src": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop"
+    }
+  },
+  "stories": [
+    {
+      "kicker": "AI",
+      "headline": "Google、低価格の「Gemini Helium」を公開",
+      "body": "Googleが12月18日、低価格のAIモデル「Gemini Helium」を公開したとThe Decoderが伝えた。価格は入力が100万トークンあたり1.50ドル、出力が7.50ドルで、文脈長は100万トークン。AA Index v5.1ではxhighで55点、1タスクあたり3.80ドルで、同じ55点のOpus 5.5（max）の11.99ドルを下回る。上位性能の価格競争が進むとの見方もある。",
+      "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
+      "source": "The Decoder",
+      "image": {
+        "src": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_helium.png"
+      }
+    },
+    {
+      "kicker": "セキュリティ",
+      "headline": "GitHubのIssueで偽の修正コメント、マルウェアに誘導",
+      "body": "CodexやClaude CodeのGitHub Issueで、バグ報告に偽の解決策を返信し、PowerShellの1行を実行させる手口が確認されたとBleepingComputerが報じた。研究者の集計では45リポジトリ、36アカウント、50件にのぼる。Issueのコメントは実行前に疑う運用が要るとの見方もある。",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "source": "BleepingComputer",
+      "image": {
+        "src": "https://www.bleepstatic.com/content/hl-images/2026/12/11/GitHub.jpg"
+      }
+    },
+    {
+      "kicker": "AI開発",
+      "headline": "Anthropic、検証用言語「Rattle」を研究プレビュー公開",
+      "body": "Anthropicが、AI生成コードの検証を目的とするプログラミング言語「Rattle」を研究プレビューとして公開したとAnalytics India Magazineが伝えた。依存型と証明支援系の仕組みで正しさを検証し、ライセンスはApache 2.0。本番利用は推奨されていない。検証済みのzlibは予備測定でlibdeflateより約1.5倍速い展開だったという。",
+      "url": "https://analyticsindiamag.com/ai-news/anthropic-launches-rattle-a-new-programming-language-to-verify-ai-generated-code",
+      "source": "Analytics India Magazine",
+      "image": {
+        "src": "https://analyticsindiamag.com/og/image.jpg?src=https%3A%2F%2Fgspoceeuwjazjpplxtxe.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fimported-images%2F1787916785299-2ai6du.webp&v=2"
+      }
+    },
+    {
+      "kicker": "輸出管理",
+      "headline": "米商務省、エンティティリストに47団体を追加",
+      "body": "米商務省産業安全保障局（BIS）は、エンティティリストに47団体を追加し、3件を改訂した。12月18日に発効し、EARの対象となる全品目に許可が必要となる。特定の出荷には2027年1月19日までの経過措置がある。先端計算資源の転用対策が続くとの見方もある。",
+      "url": "https://public-inspection.federalregister.gov/2026-26009.pdf",
+      "source": "米連邦官報",
+      "image": {
+        "src": "img/ai_00.jpg",
+        "ai": true
+      }
+    },
+    {
+      "kicker": "為替",
+      "headline": "来週のドル円、焦点は米PCEと植田総裁講演",
+      "body": "外為どっとコムによると、ドル円は12月16日に162.26円前後と約4カ月半ぶりの高値をつけ、17日には一時161.05円前後となった。来週は12月23日に米11月PCE、24日に植田総裁の講演が予定される。利上げ後も円安圧力が続くかが焦点との見方もある。",
+      "url": "https://gaitame.com/media/entry/2026/12/20/070000",
+      "source": "外為どっとコム",
+      "image": {
+        "src": "https://cdn.image.st-hatena.com/image/scale/557c26fef83194c3e652ac608e7d1f7a28cda6db/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fn%2Fnavimedia%2F20261211%2F20261211153151.png"
+      }
+    },
+    {
+      "kicker": "新興企業",
+      "headline": "米Goodfire、シリーズCで2億ドルを調達",
+      "body": "米GoodfireがシリーズCで2億ドルを調達した。リードはNEAで、累計の調達額は4億ドルを超える。AIモデルの中の信号から訓練中の異常を検知する解釈可能性ツールを手がける。「安全性」が単独の事業領域になりつつあるとの見方もある。",
+      "url": "https://thebridge.jp/2026/12/goodfire-series-c",
+      "source": "BRIDGE",
+      "image": {
+        "src": "https://i0.wp.com/thebridge.jp/wp-content/uploads/2026/12/screenshot_583079.png?resize=1200%2C675&ssl=1"
+      }
+    },
+    {
+      "kicker": "農業",
+      "headline": "食料システム法の価格協議、赤字単価をどう扱うか",
+      "body": "2026年4月1日に施行された食料システム法では、取引の相手方は価格協議に誠実に応じる努力義務を負う。違反した場合は農林水産大臣の指導・勧告・公表の可能性があると、弁護士の解説をマイナビ農業が伝えた。法は施行済みでも、運用は手探りとの見方もある。",
+      "url": "https://agri.mynavi.jp/2026_12_19_632441/",
+      "source": "マイナビ農業",
+      "image": {
+        "src": "https://agri.mynavi.jp/wp-content/uploads/2026/12/pixta_135312689_M-1.jpg"
+      }
+    },
+    {
+      "kicker": "不動産",
+      "headline": "2027年の不動産投資市場、金利上昇下の需給は",
+      "body": "健美家によると、都心5区のグレードAオフィスの空室率は9月末時点で0.7%（JLL）。首都圏の新築マンション平均価格は10月に9,308万円で、3カ月連続で下落した（ニッセイ基礎研究所）。金利上昇下でも需給は逼迫しているとの見方もある。",
+      "url": "https://www.kenbiya.com/ar/ns/jiji/purchase_know_how/10815.html",
+      "source": "健美家",
+      "image": {
+        "src": "https://www.kenbiya.com/news_img/123586-1.jpg?4179822318"
+      }
+    }
+  ],
+  "briefs": [
+    "12月23日に米11月PCE、24日に植田総裁の講演が予定されている。",
+    "BISのエンティティリスト追加は12月18日に発効、特定の出荷は2027年1月19日まで経過措置。",
+    "食料システム法は2026年4月1日に施行済みで、価格協議への誠実対応が努力義務となっている。"
+  ],
+  "column": {
+    "title": "編集後記",
+    "body": "週末のため、今号は素材が少なめでした。それでも、AIの安全と検証が今週の共通項だったように思います。研究への支援遮断、検証用の言語、偽の修正コメントへの警戒、安全性を掲げる企業への投資と、話題は多岐にわたりました。来週は米PCEや植田総裁の講演が控えています。"
+  },
+  "issue_no": 38,
+  "_build": "1797718035",
+  "numbers": [
+    {
+      "value": "7,301.33",
+      "label": "S&P500（12/18 終値・▲1.46%）"
+    },
+    {
+      "value": "60,482円",
+      "label": "日経平均（12/18 終値・▲1.20%）"
+    },
+    {
+      "value": "161.78円",
+      "label": "ドル円（12/19 06:59 時点・▼0.23%）"
+    }
+  ]
+}
