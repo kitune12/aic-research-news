@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-21",
+  "top": {
+    "kicker": "日銀",
+    "headline": "日銀、政策金利を1.50%程度へ引き上げ　賛成7・反対2",
+    "subhead": "0.25ポイントの利上げは12月21日適用、ドル円は公表直後に161円台前半",
+    "lead": "日本銀行は12月18日、政策金利を0.25ポイント引き上げ、1.25%から1.50%程度とすることを決めた。適用は12月21日からとなる。",
+    "body": [
+      "決定は賛成7、反対2だった。浅田委員と佐藤委員が、政策金利の据え置きを主張した。",
+      "為替市場では、ドル円が公表前の161.01円付近から、公表直後に161.30円付近となった。16時37分には161.20円で推移していた。",
+      "利上げ後も円安が続くかが焦点になるとの見方もある。"
+    ],
+    "url": "https://www.oanda.jp/lab-education/market_news/boj-dec-2026-review/",
+    "source": "OANDA証券",
+    "image": {
+      "src": "https://storage.googleapis.com/oanda-prod-asne1-oj-jp-wordpress/2026/12/boj-dec-2026-review-20261218120816.png"
+    }
+  },
+  "stories": [
+    {
+      "kicker": "AI",
+      "headline": "Meta、300億パラメータの「Muse Glimmer 1.5」を公開",
+      "body": "Metaは12月18日、300億パラメータのdenseマルチモーダルモデル「Muse Glimmer 1.5」をApache 2.0で公開した。DeepSWE v1.1のスコアは74.1で、Qwen4-35B-A3Bの63.0、前版1.0の4.4を上回る（Meta自社公表値）。4bit KVキャッシュ量子化を使えば、32GB RAMで100万トークンの文脈を扱えるという。",
+      "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+      "source": "Meta",
+      "image": {
+        "src": "https://research.meta.ai/articles/muse-glimmer-1-5/social/muse-glimmer-1-5-social-v2.webp"
+      }
+    },
+    {
+      "kicker": "AI",
+      "headline": "OpenAI、音声モデル「GPT-Live-1.2」を提供開始",
+      "body": "OpenAIは12月18日、聞く・話す・見るを同時に扱う音声モデル「GPT-Live-1.2」を発表した。ChatGPTではPlus、Pro、Business、Enterpriseで既定となり、FreeとGoでは「GPT-Live-1.2 Quip」が使われる。ChatGPTは41音声・11言語に対応し、APIでも提供される。",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI",
+      "image": {
+        "src": "img/ai_00.jpg",
+        "ai": true
+      }
+    },
+    {
+      "kicker": "AI制度",
+      "headline": "内閣府、AI制度WGとりまとめ（案）の意見募集を開始",
+      "body": "内閣府は12月18日、人工知能戦略専門調査会の「制度の在り方検討ワーキンググループとりまとめ（案）」について意見募集を始めた。締切は2027年1月17日（日）11時で、郵送は1月15日消印有効。",
+      "url": "https://www8.cao.go.jp/cstp/stmain/20261218ai.html",
+      "source": "内閣府",
+      "image": {
+        "src": "https://www.cao.go.jp/common4/img/ogp_image001.jpg"
+      }
+    },
+    {
+      "kicker": "米国株",
+      "headline": "米国株が反発、ナスダックは週間で5.5%上昇",
+      "body": "12月18日の米国株は反発し、S&P500は7,301.33（+1.5%）、ダウは49,574.63（+1.2%）、ナスダック総合は24,888.18（+1.9%）、ラッセル2000は2,687.17（+0.7%）で取引を終えた。週間ではS&P500が+3.3%、ダウが+1.2%、ナスダックが+5.5%だった。上昇の要因は、元の記事では示されていない。",
+      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/",
+      "source": "La Nación",
+      "image": {
+        "src": "https://www.lanacion.com.ar/resizer/v2/how-major-us-stock-indexes-fared-friday-H3754OJF35FYVDCSFOACPN5TB4.JPG?auth=e4fc9e47fed809843353a504b3f38bdd0879649370b7ce6fa2324e265199d32f&width=1200&height=800&quality=70&smart=true"
+      }
+    },
+    {
+      "kicker": "税制",
+      "headline": "令和9年度税制改正大綱、住宅資金の贈与税非課税を2029年末まで延長",
+      "body": "与党は12月18日に大綱を決定し、住宅取得等資金の贈与税非課税の期限を2026年12月31日から2029年12月31日へ延長する。子育て世帯等の限度額は、新築等で良質住宅1,500万円、一般住宅700万円となり（現行は1,000万円・500万円）、2027年1月1日以後の贈与から引き上げられる。非上場株式の評価方式の見直しは見送られ、3年程度かけて論点を整理する。大綱の段階であり、法案審議で変わる可能性がある。",
+      "url": "https://aoi-mirai.jp/blog/2026/12/89726/",
+      "source": "あおい未来（税理士法人ブログ）",
+      "image": {
+        "src": "https://aoi-mirai.jp/images/blogparts/images20261218210246.png"
+      }
+    },
+    {
+      "kicker": "コメ",
+      "headline": "コメ5kg平均2,734円、4週ぶりに上昇",
+      "body": "農水省が12月18日に発表した12月7〜13日の全国約1,000店舗の平均価格は、5kgあたり2,734円で、前週比30円高だった。銘柄米は2,773円（36円高）、ブレンド米・PBは2,548円（3円高）。農水省は、長期的な下落傾向は変わらず、今回の上昇は「誤差の範囲内」としている。",
+      "url": "https://www.oanda.jp/lab-education/market_news/kn_2026121801001712/",
+      "source": "共同通信（OANDA掲載）",
+      "image": {
+        "src": "img/ai_01.jpg",
+        "ai": true
+      }
+    },
+    {
+      "kicker": "Claude",
+      "headline": "Claude、ブラウザ作業で「保存済みログイン」を提供",
+      "body": "Anthropicは12月18日、クラウドブラウザでログインを保存し、次回以降に再ログインできる機能を発表した。パスワード欄はClaudeから見えない。既定ではパスキーで毎回承認する方式で、「Always allow」を選ぶとAnthropicが暗号鍵を保持する。米国のPro、Max、Ultraで段階的にベータ提供され、多くの銀行やSSOは保存できない。",
+      "url": "https://claude.com/changelog/saved-logins-for-browser-tasks",
+      "source": "Anthropic",
+      "image": {
+        "src": "https://assets.claude.com/d3ec40517ffa65445bbbb8c60d8ff4bfe15d9ec6.png?rect=0%2C72%2C3840%2C2016&w=2400&h=1260&fit=crop"
+      }
+    },
+    {
+      "kicker": "資金調達",
+      "headline": "スウェーデンのXIOS/3、1,200万ユーロを調達",
+      "body": "Tech.euによると、スウェーデンのXIOS/3はエンジェル投資家とファミリーオフィスから1,200万ユーロを調達した。AI生成アプリを保守しやすくする実行環境を手がけ、Claude連携の「XIOS/3 Studio」を待機リスト方式で提供している。",
+      "url": "https://tech.eu/2026/12/18/swedens-xios3-discloses-eur12m-backing-to-make-ai-generated-apps-easier-to-maintain/",
+      "source": "Tech.eu",
+      "image": {
+        "src": "https://cdn.tech.eu/uploads/2026/12/untitled-design-57-642.png"
+      }
+    },
+    {
+      "kicker": "開発",
+      "headline": "VS CodeをRustで再実装した「RSCode」が登場",
+      "body": "RSCodeは今週公開された（正確な日付は不明）。VS CodeをRustで再実装したもので、Apache-2.0で提供され、既存の拡張が動作する。作者の計測では、VS Codeのソース（21,627ファイル）を開く時間は1.9秒（VS Codeは12.6秒）、ピークメモリは199MiB（同1,153MiB）だった。いずれも1ケースの自己申告値である。",
+      "url": "https://www.producthunt.com/products/rscode",
+      "source": "Product Hunt",
+      "image": {
+        "src": "img/ai_02.jpg",
+        "ai": true
+      }
+    }
+  ],
+  "briefs": [
+    "コメ5kgの平均価格は2,734円で、前週比30円高。4週ぶりの上昇となった。",
+    "AI制度WGとりまとめ（案）の意見募集は2027年1月17日（日）11時が締切。",
+    "非上場株式の評価方式の見直しは税制改正大綱で見送られ、3年程度かけて論点を整理する。"
+  ],
+  "column": {
+    "title": "編集後記",
+    "body": "12月18日は、日銀の利上げという大きな決定に、米国株の反発、コメ価格の4週ぶりの上昇が重なった一日だった。AI分野でも、MetaのモデルやOpenAIの音声モデル、Claudeの保存済みログインなど新しい発表が相次いだ。内閣府のAI制度に関する意見募集は2027年1月17日まで続く。ただし、各社の性能値の多くは自社や作者による公表値であり、受け止めには慎重さも要る。"
+  },
+  "issue_no": 39,
+  "_build": "1797804328",
+  "numbers": [
+    {
+      "value": "7,301.33",
+      "label": "S&P500（12/18 終値・▲1.46%）"
+    },
+    {
+      "value": "60,482円",
+      "label": "日経平均（12/18 終値・▲1.20%）"
+    },
+    {
+      "value": "161.51円",
+      "label": "ドル円（12/21 07:05 時点・▲0.01%）"
+    }
+  ]
+}
