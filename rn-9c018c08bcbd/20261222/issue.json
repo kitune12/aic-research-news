@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-22",
+  "top": {
+    "kicker": "OpenAI",
+    "headline": "OpenAI、未公開モデル「GPT-Ada」を少数の提携先へ先行提供",
+    "subhead": "新たな枠組み「Voyager」を発表、Codex・API・提携基盤を通じて提供",
+    "lead": "OpenAIは12月21日、未公開モデル「GPT-Ada」を、選んだ少数の提携先に先行提供する枠組み「Voyager」を発表した。",
+    "body": [
+      "Voyagerは少数の提携先から始める。提供はCodex、API、提携基盤を通じて行う。",
+      "同社の発表によると、RISC-VのCPUコア設計では、最大推論時に90%が3条件を満たした。これは自社発表の値である。",
+      "最上位モデルが一般公開より先に提携先へ出る流れになっている、との見方もできる。"
+    ],
+    "url": "https://openai.com/index/voyager/",
+    "source": "OpenAI",
+    "image": {
+      "src": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png"
+    }
+  },
+  "stories": [
+    {
+      "kicker": "AI",
+      "headline": "Anthropic、「Claude Opus 5.6」「Sonnet 5.6」を発表",
+      "body": "Anthropicが12月21日に発表した。価格は据え置きで、100万トークン当たりの入力/出力はOpus 5.6が4ドル/20ドル、Sonnet 5.6が2ドル/10ドル。Terminal-Bench 4.1のスコアはそれぞれ73.0%と67.9%（自社掲載値）で、同じ価格での性能向上が競争軸になりつつあるとの見方もできる。",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "source": "Anthropic",
+      "image": {
+        "src": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg"
+      }
+    },
+    {
+      "kicker": "輸出管理",
+      "headline": "米下院、AI半導体の輸出管理法案を可決　大統領へ送付",
+      "body": "米下院は331対0で法案を可決し、大統領へ送付した（署名は未了）。先端半導体の転用を検知する機能の要求や、外国企業に製造装置の対中販売の抑制を求める内容を含む。日本の装置メーカーに波及するかは確認が必要とみられる。",
+      "url": "https://finance.yahoo.com/markets/article/house-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214017282.html",
+      "source": "Yahoo Finance",
+      "image": {
+        "src": "https://s.yimg.com/lo/mysterio/api/7d77cf7ef10665d97f849d70758da5e67338657d4a3bf5f9e1464c4d5d6f915f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F5afd9063-e235-4f6b-8949-38f545249b09"
+      }
+    },
+    {
+      "kicker": "米国株",
+      "headline": "米国株が4日続伸、S&P500は7,349.16",
+      "body": "12月21日の終値は、S&P500が7,349.16（+0.7%）、ダウが49,799.83（+0.5%）、ナスダックが25,017.28（+0.5%）。米10年債利回りは5.01%、ブレント原油は90.61ドルだった。金利と原油の上昇が重しになりうるとの見方もできる。",
+      "url": "https://www.cp24.com/news/money/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october/",
+      "source": "CP24（AP）",
+      "image": {
+        "src": "https://www.cp24.com/resizer/v2/PNRZQ4JDOXE2VDV2S3T564NTLE.jpg?smart=true&auth=ac347f82f5dea3c1f79230949a36b38c4c5558b40371acb2f2113de8a8f07de2&width=1200&height=630"
+      }
+    },
+    {
+      "kicker": "市場",
+      "headline": "日経平均は61,438円に続伸、円は161円台後半",
+      "body": "12月21日の日経平均株価の終値は61,438.76円で、956.41円高だった。17時の円相場は1ドル=161円73〜75銭と60銭の円安で、背景にはFRBの追加利上げ観測がある。日銀の利上げ後も円安が続いている形だ。",
+      "url": "https://www.zaikei.co.jp/article/20261221/883470.html",
+      "source": "財経新聞、共同通信",
+      "image": {
+        "src": "https://www.zaikei.co.jp/images/zaikei_og_image.jpg"
+      }
+    },
+    {
+      "kicker": "開発",
+      "headline": "Git 2.98公開、接続確認の負荷を減らす新設定",
+      "body": "GitHub Blogの解説によると、新設定「transfer.connectivityCheck」により、GitHubの大規模モノレポ11件では接続確認のCPU時間が68〜98%減った。既定は従来どおり「full」で、貢献者は161人。大きなリポジトリほど検証する価値があるとみられる。",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+      "source": "GitHub Blog",
+      "image": {
+        "src": "https://blog.github.com/media/blog/highlights-from-git-2-98/header.png"
+      }
+    },
+    {
+      "kicker": "不動産",
+      "headline": "首都圏の中古マンション、28カ月ぶりに前月比下落",
+      "body": "アットホームによると、平均価格は6,009万円で前月比1.5%安、前年同月比では18.9%高だった。東京23区は3カ月連続で下落した。前月比の下落は単月のため、継続して確認する必要がありそうだ。",
+      "url": "https://prtimes.com/main/html/rd/p/000000820.000051123.html",
+      "source": "アットホーム",
+      "image": {
+        "src": "https://prcdn.freetls.fastly.net/release_image/51123/820/51123-820-d9b81448eddf591ab2d5b8c7fb7f60ab-800x450.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
+      }
+    },
+    {
+      "kicker": "農地",
+      "headline": "農水省、管理されない農地に勧告・増税の新制度を作る方針",
+      "body": "農水省は、管理されない農地の所有者を対象に、勧告や増税を行う新制度を作る方針だ。税率や開始時期は未確認（記事は無料公開の冒頭部分のみ確認）。農地を持ち続ける負担は増す方向とみられる。",
+      "url": "https://ryukyushimpo.jp/kyodo/entry-5646843.html",
+      "source": "琉球新報（共同通信）",
+      "image": {
+        "src": "https://ryukyushimpo.jp/tachyon/2024/05/ogp_1200-675_ryukyushimpo_logo.png?resize=1200%2C630&gravity&crop_strategy=smart"
+      }
+    },
+    {
+      "kicker": "公取委",
+      "headline": "公取委、ドラッグストア運営会社に警告",
+      "body": "公正取引委員会は12月21日、ドラッグストア運営会社に警告した。遅くとも2024年9月1日から2026年6月10日にかけ、開店や改装などで、費用を負担せずに納入業者の従業員を派遣させた疑いがあり、優越的地位の濫用のおそれがあるとしている。命令ではなく警告である。",
+      "url": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261221_yuuetsuTF.html",
+      "source": "公正取引委員会",
+      "image": {
+        "src": "img/ai_00.jpg",
+        "ai": true
+      }
+    },
+    {
+      "kicker": "資金調達",
+      "headline": "韓国Dalpha、シリーズAで3,500万ドルを調達",
+      "body": "Dalphaは、意思決定に対する人の反応を予測・模擬するAIを手がけ、法人顧客は300社超という。投資が効率化から「予測」へ広がっているとの見方もできる。",
+      "url": "https://siliconangle.com/2026/12/21/dalpha-raises-35m-to-build-ai-that-can-predict-human-behavior/",
+      "source": "SiliconANGLE",
+      "image": {
+        "src": "https://images.siliconangle.com/blogs.dir/1/files/2024/09/Designer-14.jpeg"
+      }
+    },
+    {
+      "kicker": "Linux",
+      "headline": "Linux 7.4公開、初参加の貢献者は1,000人超",
+      "body": "LWNによると、非マージ変更は約2万4,000件、貢献者は約3,500人で、うち1,000人超が初参加だった。sched-extの遅延プリエンプション対応などが含まれる。新規参加者の多さが目立つといえそうだ。",
+      "url": "https://lwn.net/Articles/1115143/",
+      "source": "LWN",
+      "image": {
+        "src": "img/ai_01.jpg",
+        "ai": true
+      }
+    }
+  ],
+  "briefs": [
+    "米下院はAI半導体の輸出管理法案を331対0で可決し、大統領へ送付した。署名は未了。",
+    "12月21日の日経平均株価は956.41円高の61,438.76円で取引を終えた。",
+    "首都圏の中古マンション平均価格は6,009万円で、28カ月ぶりに前月比で下落した。"
+  ],
+  "column": {
+    "title": "編集後記",
+    "body": "AIの新しい発表に、株式市場や制度の動きが重なりました。企業の自社発表値や、署名前の法案のように、まだ確かめる余地のある話もあります。続報とあわせて読んでいただければと思います。"
+  },
+  "issue_no": 40,
+  "_build": "1797890797",
+  "numbers": [
+    {
+      "value": "7,349.16",
+      "label": "S&P500（12/21 終値・▲0.66%）"
+    },
+    {
+      "value": "61,439円",
+      "label": "日経平均（12/21 終値・▲1.58%）"
+    },
+    {
+      "value": "161.60円",
+      "label": "ドル円（12/22 07:06 時点・▲0.06%）"
+    }
+  ]
+}
