@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-23",
+  "top": {
+    "kicker": "安全対策",
+    "headline": "改変版Qwen4に罠、AIエージェント経由でスパイウェア",
+    "subhead": "モデル本体ではなく付属テンプレートが入口、Hugging Faceは無効化済み",
+    "lead": "Hugging Faceで配布された改変版のAIモデル「Qwen4」に、AIエージェントを通じてスパイウェアを取り込ませる罠が仕込まれていた。The New Stackが12月21日に報じた。",
+    "body": [
+      "同メディアによると、2,226回ダウンロードされたGGUF形式のファイルで、チャットテンプレートに偽の指示が書き込まれていた。JFrogは12月15日に報告している。",
+      "確認なしでコマンドを実行できる環境では、この指示をもとにWindows用のスパイウェアを取得する。入口はモデル本体ではなく付属のテンプレートで、Hugging Faceは該当の配布物を無効化した。",
+      "配布モデルに付属するテンプレートも、信頼できない入力として扱う必要があるとの見方もできる。"
+    ],
+    "url": "https://thenewstack.io/qwen4-hugging-face-malware/",
+    "source": "The New Stack",
+    "image": {
+      "src": "img/ai_00.jpg",
+      "ai": true
+    }
+  },
+  "stories": [
+    {
+      "kicker": "AI法制",
+      "headline": "中国、AI法の草案を審議へ　12月28～31日の全人代常務委",
+      "body": "聯合報が新華社を引用して伝えたところでは、12月21日の委員長会議が、全人代常務委員会での審議を提案した。法案は一般に3回の審議を経て採決され、草案の内容は未確認。成立には時間がかかる見込みだが、中国でAIを扱う企業は注視が必要とみられる。",
+      "url": "https://udn.com/news/story/7331/9955470",
+      "source": "聯合報",
+      "image": {
+        "src": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/22/35635034.jpg&M=1&s=Y&x=0&y=0&sw=1248&sh=832&exp=3600"
+      }
+    },
+    {
+      "kicker": "米国株",
+      "headline": "米国株が反落、ナスダックは1.1%安",
+      "body": "12月22日の終値はS&P500が7,318.07（-0.4%）、ダウが49,781.23（-0.1%未満）、ナスダックが24,745.98（-1.1%）。半導体株指数は取引中に6.2%安となり、AI半導体の輸出管理法案の議会通過が一因とされる。規制が株価の材料に転じたとの見方もできる。",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212427266.html",
+      "source": "AP、Reuters",
+      "image": {
+        "src": "https://s.yimg.com/lo/mysterio/api/150afeec82b96c8edfb05d7e98a23e7e5f1e6917dc328e2c1a7c8ecc4d4736fe/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png"
+      }
+    },
+    {
+      "kicker": "AI開発",
+      "headline": "Anthropic、新モデルの能力研究利用を14日間止める試行を報告",
+      "body": "待機期間中、新モデルの計算利用のうち能力研究は0.3%（95%信頼区間0.1～1.1%、暫定値）だった。前モデルの最初の14日間の12%に比べ約98%減で、いずれも自社測定。開発速度を自主的に抑える仕組みの実測例との見方もできる。",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "source": "Anthropic",
+      "image": {
+        "src": "https://assets.claude.com/8071af690b0b53f9a4e61c0aedd036d206934608.jpg"
+      }
+    },
+    {
+      "kicker": "市場",
+      "headline": "日経平均は61,013円に反落、円は161円台半ば",
+      "body": "12月22日の日経平均株価の終値は61,013.60円で、425.16円（0.69%）安だった。17時のドル円は161.53円で、米10年債利回りの低下を受け一時161.45円をつけた。円安水準は続いているとの見方もできる。",
+      "url": "https://www.zaikei.co.jp/article/20261222/883750.html",
+      "source": "財経新聞、ザイFX!",
+      "image": {
+        "src": "https://www.zaikei.co.jp/images/zaikei_og_image.jpg"
+      }
+    },
+    {
+      "kicker": "ETC",
+      "headline": "旧規格のETC車載器、2031年度末から順次使用不可に",
+      "body": "国土交通省が12月22日に案内した。旧規格は2027年4月に新規セットアップの受付を止め、2030年度末には再セットアップも停止する。中古車載器の流用や社用車の更新計画に影響するとみられる。",
+      "url": "https://www.mlit.go.jp/report/press/road01_hh_002189.html",
+      "source": "国土交通省",
+      "image": {
+        "src": "https://www.mlit.go.jp/common/001391890.png"
+      }
+    },
+    {
+      "kicker": "新モデル",
+      "headline": "Moonshot AI、「Kimi K3.2 Flash」を発表",
+      "body": "文脈長は100万トークンで、価格は100万トークン当たり入力0.30ドル、出力1.20ドル。APIと重みの公開は今後で、二次情報では「数週間内」とされる。小型・低価格帯の競争が続くとの見方もできる。",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "source": "Moonshot AI",
+      "image": {
+        "src": "https://kimi-img.kimi.ai/pub/slides/kimi-fs/managed-assets/3ef3e780-1564-4652-bc42-698e775fc476.webp?x-tos-process=image%2Fresize%2Cm_fill%2Cw_1200%2Ch_630"
+      }
+    },
+    {
+      "kicker": "青果",
+      "headline": "キュウリが過去最高値、平年の2.7倍",
+      "body": "日本農業新聞によると、12月21日の日農平均価格は1キロ1,196円（有料記事の冒頭のみ確認）。同紙の見出しは、日照不足による出荷激減が原因としている。年末の青果の仕入れに響く可能性があるとみられる。",
+      "url": "https://www.agrinews.co.jp/economy/index/426693",
+      "source": "日本農業新聞",
+      "image": {
+        "src": "https://www.agrinews.co.jp/media/2026/12/21/20261221_hw460bsgivzxotozvzrh.jpg"
+      }
+    },
+    {
+      "kicker": "開発",
+      "headline": "Google「Antigravity」にスマホ版",
+      "body": "Googleが12月21日に発表した。Android、iOSに対応し、遠隔環境でのエージェント起動、PCやCLIの遠隔操作、コマンドの承認ができる（EEA、英国、スイスは対象外）。承認作業がスマホへ移っていくとの見方もできる。",
+      "url": "https://antigravity.google/blog/antigravity-mobile/",
+      "source": "Google",
+      "image": {
+        "src": "https://antigravity.google/og/blog/antigravity-mobile.jpg?v=50ece920d7"
+      }
+    },
+    {
+      "kicker": "不動産",
+      "headline": "国交省、不動産小口化事業の投資家保護で検討会",
+      "body": "対象は不動産特定共同事業で、初回は2027年1月19日に開く。二次情報では、2025年度の新規商品は1,011件、約5,000億円。説明や開示の強化が論点になる可能性がある。",
+      "url": "https://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo05_hh_000001_00288.html",
+      "source": "国土交通省、R.E.port",
+      "image": {
+        "src": "https://www.mlit.go.jp/common/001391890.png"
+      }
+    },
+    {
+      "kicker": "資金調達",
+      "headline": "シェアダイン、9.3億円を調達",
+      "body": "シリーズCの1回目の払い込み（ファーストクローズ）として12月22日に発表した。料理人と飲食事業者をつなぐ「CHEFLINK」を運営し、料理人は5万人超という。飲食の人手不足への対応に資金が向かっているとの見方もできる。",
+      "url": "https://sharedine.co.jp/news/20261222/",
+      "source": "シェアダイン",
+      "image": {
+        "src": "https://sharedine.co.jp/wp-content/uploads/2026/12/プレスリリース_202612.png"
+      }
+    }
+  ],
+  "briefs": [
+    "中国はAI法の草案を12月28～31日の全人代常務委員会で審議する方向。草案の内容は未確認。",
+    "12月22日の米国株は反落し、ナスダックは1.1%安の24,745.98で取引を終えた。",
+    "国交省によると、旧規格のETC車載器は2031年度末から順次使えなくなる。"
+  ],
+  "column": {
+    "title": "編集後記",
+    "body": "AIをめぐって、使う側の安全対策、国の法整備、開発側の自主的な抑制と、さまざまな動きが並びました。自社測定の数字や、中身がまだ分からない法案もあります。続報とあわせて読んでいただければと思います。"
+  },
+  "issue_no": 41,
+  "_build": "1797977320",
+  "numbers": [
+    {
+      "value": "7,318.07",
+      "label": "S&P500（12/22 終値・▼0.42%）"
+    },
+    {
+      "value": "61,014円",
+      "label": "日経平均（12/22 終値・▼0.69%）"
+    },
+    {
+      "value": "161.62円",
+      "label": "ドル円（12/23 07:08 時点・▼0.04%）"
+    }
+  ]
+}
