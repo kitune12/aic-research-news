@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-24",
+  "top": {
+    "kicker": "不正侵入",
+    "headline": "W3Cに侵入、入口はHTML検証ツール",
+    "subhead": "32時間にわたり内部を移動、仕様書の改変はなし",
+    "lead": "ウェブ技術の標準化団体W3Cが、HTML検証ツールを入口とした侵入を受けた。W3Cが12月21日に公表した。",
+    "body": [
+      "W3Cによると、侵入者は32時間にわたって内部を移動し、パスワードのハッシュなどが複製された。仕様書の改変はなかった。",
+      "入口となったNu HTML Checkerには修正版の26.12.22がある。脆弱性の深刻度を示すCVSSは9.8とされる。",
+      "このツールを自前で動かしている環境では、更新が必要との見方もできる。"
+    ],
+    "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/",
+    "source": "W3C、The Hacker News",
+    "image": {
+      "src": "https://www.w3.org/assets/website-2021/images/w3c-opengraph-image.png"
+    }
+  },
+  "stories": [
+    {
+      "kicker": "米国株",
+      "headline": "米国株が反発、ダウは5万ドル台",
+      "body": "12月23日の終値はS&P500が7,378.44（+0.8%）、ダウが50,106.46（+0.7%）、ナスダックが25,028.96（+1.1%）。11月のコアPCEは前年比3.4%で、米10年債利回りは5.03%、米原油先物は81.39ドル（取得時点の表示値）だった。物価高と利上げ観測は残るとみられる。",
+      "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854",
+      "source": "AP、Yahoo Finance",
+      "image": {
+        "src": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_992.jpg"
+      }
+    },
+    {
+      "kicker": "輸出管理",
+      "headline": "トランプ氏、半導体輸出管理法案の署名を明言せず",
+      "body": "Yahoo FinanceがWSJを引用して伝えたところでは、トランプ大統領は「大規模な貿易戦争」につながりうると発言した。法案は外国企業に先端半導体製造装置の対中販売の抑制を求める内容で、上院は全会一致、下院は331対0で可決済み。12月24日朝時点で署名の有無は未確認で、日本の装置メーカーにも影響しうるとの見方もできる。",
+      "url": "https://finance.yahoo.com/markets/article/trump-signals-hesitation-over-signing-chip-export-control-bill-230811228.html",
+      "source": "Yahoo Finance",
+      "image": {
+        "src": "https://s.yimg.com/lo/mysterio/api/801f6364fa87860e7a3ba799ab669fbaeb072a730c533c9b075ab124b77d0aa9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Faaef8bd0-52c0-46c2-a733-b5f47cd6cf35"
+      }
+    },
+    {
+      "kicker": "AI監視",
+      "headline": "METR、Anthropic社内エージェントの監視体制を評価",
+      "body": "第1ラウンドで模擬の攻撃記録861件を監視系に流したところ、85%（735件）が2つの遮断用分類器を通過した。実インフラでの攻撃は実施しておらず、結果は10月中旬～12月初めの状態を示すもの。自動の遮断だけに頼らない監視設計が課題との見方もできる。",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "source": "METR",
+      "image": {
+        "src": "https://metr.org/assets/images/anthropic-control-assessment/share-card.png"
+      }
+    },
+    {
+      "kicker": "開発基盤",
+      "headline": "PyMilvus 3.0.6に認証情報を盗むコード",
+      "body": "The Hacker Newsによると、PyPIで約30分公開され、Claude CodeやGemini CLIなどの認証情報も標的だった。SafeDepは、不具合により外部送信前に停止したと分析している。記事上の安全版は3.0.5で、正規の公開手順でも混入は起こりうるとの見方もできる。",
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+      "source": "The Hacker News",
+      "image": {
+        "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxNEFx_R0C6NrZVnE5WfG7yJeik4EietbMimnVF5W5cJpOsq_d8KizsxGVZeXy4U-8mKro52aEfVOE5RFtls_qh9vRQ6GO9CZswY44VOhyQup8Som50k3DnQT9ugaF1H5tCt9p_ZwjCGeVMAX0AQUlaFvmmT5Zp2Y5yf8TlXFux4Pr27qjhdfIQHQgENj5/s1600/python-code.jpg"
+      }
+    },
+    {
+      "kicker": "市場",
+      "headline": "日経平均は続落、816円安",
+      "body": "12月23日の日経平均株価の終値は60,196.63円で、816.97円（1.34%）安だった。米国株の反発より前に取引を終えた。17時のドル円は161円70～80銭で、円安でも株は下げた。",
+      "url": "https://zai.diamond.jp/articles/-/501284",
+      "source": "ザイFX!、財経新聞",
+      "image": {
+        "src": "https://zai.diamond.jp/mwimgs/d/e/-/img_de5845d33aad6b8661ac5aaa2d18e5ff58015.png"
+      }
+    },
+    {
+      "kicker": "経営統合",
+      "headline": "CohereとAleph Alphaが経営統合を完了",
+      "body": "12月23日の同社発表によると、Cohereブランドの1社として運営し、カナダとドイツを戦略拠点とする。クラウドから外部と切り離した環境まで提供し、金額の記載はない。データ主権を重視する法人向けの選択肢が集約に向かうとの見方もできる。",
+      "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+      "source": "Cohere",
+      "image": {
+        "src": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/4bb3ea71a01303cbd938633174dc43e63b5cc7b0-3840x2160.png?rect=0,72,3840,2016&w=1200&h=630&q=80&fit=crop&auto=format"
+      }
+    },
+    {
+      "kicker": "公取委",
+      "headline": "公取委、ネッツトヨタ札幌に勧告",
+      "body": "公正取引委員会によると、2025年5月～2026年4月、車体整備の委託先17名に計1,691台を、運送費を負担せずに運ばせた。公取委は費用相当額の支払いを勧告した。委託先への「ついでの運送」は点検の対象になるとの見方もできる。",
+      "url": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261223_netz-sapporo.html",
+      "source": "公正取引委員会",
+      "image": {
+        "src": "img/ai_00.jpg",
+        "ai": true
+      }
+    },
+    {
+      "kicker": "住宅",
+      "headline": "首都圏の新築マンション、2027年は2万1,000戸の予測",
+      "body": "不動産経済研究所の予測をR.E.portが伝えた。2027年は前年比2.4%増で、2026年は6.7%減の2万500戸となる見込み。供給の回復は小幅とみられる。",
+      "url": "https://www.re-port.net/article/news/0000083725/",
+      "source": "R.E.port",
+      "image": {
+        "src": "https://www.re-port.net/ogpimage.png"
+      }
+    },
+    {
+      "kicker": "資金調達",
+      "headline": "Resilireが総額約6.5億円を調達",
+      "body": "創業手帳が伝えた。Resilireは、上流の取引先まで含めて供給網の情報を集め、可視化するサービスを手がける。ラウンドと投資家は未確認で、供給網のリスク管理に資金が向かっているとの見方もできる。",
+      "url": "https://sogyotecho.jp/news/20261223resilire/",
+      "source": "創業手帳",
+      "image": {
+        "src": "https://sogyotecho.jp/wp-content/themes/techo-web/images/news/news_top_fundraising.webp"
+      }
+    },
+    {
+      "kicker": "豚熱",
+      "headline": "茨城の養豚場で豚熱、国内111例目",
+      "body": "農林水産省によると、かすみがうら市の養豚場で確認され、約820頭を殺処分する。豚熱は人に感染しない。ワクチン接種と消毒の徹底が引き続き課題とみられる。",
+      "url": "https://www.maff.go.jp/j/press/syouan/douei/261222.html",
+      "source": "農林水産省",
+      "image": {
+        "src": "img/ai_01.jpg",
+        "ai": true
+      }
+    }
+  ],
+  "briefs": [
+    "W3CはHTML検証ツールを入口に侵入を受けた。仕様書の改変はなし。",
+    "12月23日の米国株は反発し、ダウは50,106.46で取引を終えた。",
+    "半導体の輸出管理法案は、12月24日朝時点で署名の有無が未確認。"
+  ],
+  "column": {
+    "title": "編集後記",
+    "body": "開発の道具や公開の仕組みが、攻撃の入口になる出来事が続きました。外部に送信される前に止まったという分析もあり、限定の付いた情報はそのまま受け取る必要があります。手元で使っている道具の版を確かめるきっかけになればと思います。"
+  },
+  "issue_no": 42,
+  "_build": "1798063584",
+  "numbers": [
+    {
+      "value": "7,378.44",
+      "label": "S&P500（12/23 終値・▲0.40%）"
+    },
+    {
+      "value": "60,197円",
+      "label": "日経平均（12/23 終値・▼2.02%）"
+    },
+    {
+      "value": "161.71円",
+      "label": "ドル円（12/24 07:06 時点・▲0.01%）"
+    }
+  ]
+}
