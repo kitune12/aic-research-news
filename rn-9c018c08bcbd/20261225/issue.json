@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-25",
+  "top": {
+    "kicker": "輸出管理",
+    "headline": "トランプ氏、半導体輸出管理法案に「署名する」",
+    "subhead": "署名の完了は未確認、米中は貿易休戦を延長",
+    "lead": "トランプ大統領が、半導体輸出管理法案に「署名する」と述べた。12月25日朝時点で、署名の完了は確認されていない。",
+    "body": [
+      "Storm Mediaによると、トランプ氏は12月24日のNBC Newsの電話取材で、法案は「多くの問題を起こしうる」としつつ、拒否権は使わないと述べた。米中は貿易休戦を2027年7月10日まで延長した。",
+      "法案は最先端のAI半導体の対中輸出を禁じる内容だ。製造装置については、同盟国に150日以内の規則の調整を求めている。",
+      "日本の装置メーカーにとっては、この150日の猶予の扱いが焦点になるとの見方もできる。"
+    ],
+    "url": "https://world.storm.mg/articles/1194367",
+    "source": "Storm Media、Fox Business",
+    "image": {
+      "src": "https://images.storm.mg/cloud/3fa342308303cdf4ddb5bf897981ed7697c48667.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2279449%2FH8miCiyrAR20SwcxzIG025R6dzM9FHjOUm05MwFK.jpg&g=sm&h=900&resize=fill&w=1600&format=jpg"
+    }
+  },
+  "stories": [
+    {
+      "kicker": "米国株",
+      "headline": "米国株は続伸、S&P500は7,430.92",
+      "body": "12月24日の短縮取引で、S&P500は7,430.92（+0.71%）、ダウは50,539.15（+0.86%）、ナスダックは25,187.15（+0.63%）で終えた。米中の貿易休戦延長が支えとなった。出来高は平均を下回っており、勢いの判断は休暇明けを待つ必要があるとの見方もできる。",
+      "url": "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/",
+      "source": "Reuters",
+      "image": {
+        "src": "https://thumb.spokesman.com/zmP0d9PRysvaI4EZxA39jj9MBhM=/2400x1260/smart/media.spokesman.com/photos/2026/12/24/6b2d68969e382.image.jpg"
+      }
+    },
+    {
+      "kicker": "市場",
+      "headline": "日経平均は反発、418円高",
+      "body": "12月24日の日経平均株価の終値は60,615.39円で、418.76円（0.70%）高だった。15時のドル円は161円88銭付近。前日の下げ幅816.97円の約半分を戻した形とみることもできる。",
+      "url": "https://zai.diamond.jp/articles/-/501367",
+      "source": "ザイFX!",
+      "image": {
+        "src": "https://zai.diamond.jp/mwimgs/d/e/-/img_de5845d33aad6b8661ac5aaa2d18e5ff58015.png"
+      }
+    },
+    {
+      "kicker": "安全対策",
+      "headline": "本番以外の環境が標的に、Cloudflareが報告",
+      "body": "Cloudflareは12月22日、対応チームへのインシデント対応の電話が12月1日以降3,000%増えたと発表した（実数は未記載）。検証・開発・テスト用のサイトが主な標的という。防御製品を売る会社の発表である点は割り引きつつ、放置した検証環境の確認が先決との見方もできる。",
+      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+      "source": "Cloudflare",
+      "image": {
+        "src": "https://blog.cloudflare.com/_emdash/api/media/file/01MAFBE3Z6B1SDZQH6HYH0PT2D.png"
+      }
+    },
+    {
+      "kicker": "AI開発",
+      "headline": "OSS Scanner、修正済みは報告の25%",
+      "body": "Anthropicによると、12月15日時点で85,077件の問題を報告し、修正されたのは21,337件だった。同社は、修正の完全な自動化はまだできないとしている。見つける速さに、直す側の人手が追いついていないとの見方もできる。",
+      "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+      "source": "Anthropic",
+      "image": {
+        "src": "https://assets.claude.com/c5b018f5421023150e06f4540c948dd349da0e8f.jpg"
+      }
+    },
+    {
+      "kicker": "AI音声",
+      "headline": "ChatGPT、文章からステレオ音声を生成",
+      "body": "The Decoderが12月24日に伝えたところでは、ChatGPTとCodexで効果音や環境音、器楽、合成音声を重ねた音声を作れる。Webとデスクトップの全有料プランに順次提供され、APIは未対応。単独の楽曲や歌唱、特定のアーティスト風の生成はできない。",
+      "url": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks",
+      "source": "The Decoder",
+      "image": {
+        "src": "https://the-decoder.com/wp-content/uploads/2026/12/openai_chatgpt-3.png"
+      }
+    },
+    {
+      "kicker": "消費者",
+      "headline": "消費者委員会、AI利用で意見",
+      "body": "内閣府の消費者委員会は12月23日、個別化された支援の利点が、過度な介入や過度な信頼・依存に転じうると指摘した。事業者への具体的な義務は示していない。消費者向けAIサービスは、依存を招く設計を早めに点検する意味があるとの見方もできる。",
+      "url": "https://www.cao.go.jp/consumer/iinkaikouhyou/2026/1223_iken.html",
+      "source": "内閣府消費者委員会",
+      "image": {
+        "src": "https://www.cao.go.jp/common4/img/ogp_image001.jpg"
+      }
+    },
+    {
+      "kicker": "開発基盤",
+      "headline": "Vercel、AIのバッチ処理をベータ提供",
+      "body": "Vercelは12月22日、AI Gatewayで非同期の文章生成をまとめて処理する機能を発表した。24時間以内に完了し、料金は各提供元のバッチ割引価格となる。データを保持しない設定（ZDR）とは併用できない。",
+      "url": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway",
+      "source": "Vercel",
+      "image": {
+        "src": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/ca1553a5392b0c412e932541/a4c239eb7212d55f88564c9f40e151c2/batch-processing-og.png"
+      }
+    },
+    {
+      "kicker": "まちづくり",
+      "headline": "「まち未来創造事業」創設へ、1,048億円",
+      "body": "国土交通省によると、2027年度予算の大臣折衝で創設が認められた。災害リスクを踏まえ、都市の安全な場所への開発や機能の集約を重点的に支援する。立地適正化計画の有無が、まちへの投資の差につながりうるとの見方もできる。",
+      "url": "https://www.mlit.go.jp/report/press/kanbo05_hh_000314.html",
+      "source": "国土交通省",
+      "image": {
+        "src": "https://www.mlit.go.jp/common/001391890.png"
+      }
+    },
+    {
+      "kicker": "農産物",
+      "headline": "地理的表示に4産品を登録",
+      "body": "農林水産省は12月24日、横輪いも（三重）、稲庭うどん（秋田）、ようていゆり根（北海道）、明石鯛（兵庫）の登録を発表した。国内の登録は174産品になる。産地名を守りながら売る選択肢が広がるとの見方もできる。",
+      "url": "https://www.maff.go.jp/j/press/yusyutu_kokusai/chizai/261224.html",
+      "source": "農林水産省",
+      "image": {
+        "src": "img/ai_00.jpg",
+        "ai": true
+      }
+    },
+    {
+      "kicker": "資金調達",
+      "headline": "ハイクリが約5,000万円を調達",
+      "body": "創業手帳が12月24日に伝えた。あわせて、アパレル企業向けに、需要予測を応用して将来の売上の一部を買い取る形で資金を出す「Vestory Capital」も発表した。投資家と調達方法は記載されていない。",
+      "url": "https://sogyotecho.jp/news/20261224hicrea/",
+      "source": "創業手帳",
+      "image": {
+        "src": "https://sogyotecho.jp/wp-content/themes/techo-web/images/news/news_top_fundraising.webp"
+      }
+    }
+  ],
+  "briefs": [
+    "トランプ氏は半導体輸出管理法案に「署名する」と発言。12月25日朝時点で署名の完了は未確認。",
+    "12月24日の米国株は続伸し、S&P500は7,430.92で取引を終えた。",
+    "12月24日の日経平均は反発し、終値は60,615.39円だった。"
+  ],
+  "column": {
+    "title": "編集後記",
+    "body": "AIが弱点を見つける速さや、攻撃の速さが話題になりました。一方で、直す側や守る側の人手は課題として残っています。身の回りで使っていない検証用の環境がないか、見直すきっかけになればと思います。"
+  },
+  "issue_no": 43,
+  "_build": "1798149987",
+  "numbers": [
+    {
+      "value": "7,430.93",
+      "label": "S&P500（12/24 終値・▲0.71%）"
+    },
+    {
+      "value": "60,615円",
+      "label": "日経平均（12/24 終値・▲0.70%）"
+    },
+    {
+      "value": "161.95円",
+      "label": "ドル円（12/25 06:59 時点・▲0.21%）"
+    }
+  ]
+}
