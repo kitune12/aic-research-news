@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-27",
+  "top": {
+    "kicker": "セキュリティ",
+    "headline": "anacronに約1年潜んだバックドア",
+    "subhead": "Debian安定版は影響なし、Ubuntu 26.10などは更新が必要",
+    "lead": "Debian系のanacronに、約1年潜んでいたバックドア（CVE-2026-159651）が発覚した。Googleが発見した。",
+    "body": [
+      "対象は版2.3-46から2.3-53まで。Debianのtestingとunstable、Ubuntu 26.10、Kaliに混入した。",
+      "Debianの安定版（trixie、bookworm）は影響を受けない。Debianの修正版は2.3-53.1となる。",
+      "悪用の有無は分かっていない。該当する環境では、まず版の確認が先との見方もできる。"
+    ],
+    "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+    "source": "BleepingComputer、Debian",
+    "image": {
+      "src": "https://www.bleepstatic.com/content/hl-images/2026/12/25/malicious-linux.jpg"
+    }
+  },
+  "stories": [
+    {
+      "kicker": "消費税",
+      "headline": "食料品の税率1%へ、国税庁がQ&A改訂",
+      "body": "飲食料品の消費税率は2027年4月1日から2029年3月31日までの2年間1%となり、外食は10%のまま。国税庁は12月改訂（日の記載なし）のQ&Aに、レシート、レジ改修、農協への委託販売などの問を追加した。農林水産省の説明会は1月12日の関東から全国8ブロックで開かれ、申込は各開催の1週間前まで。",
+      "url": "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/0026008-127_qa.pdf",
+      "source": "国税庁、農林水産省",
+      "image": {
+        "src": "img/ai_00.jpg",
+        "ai": true
+      }
+    },
+    {
+      "kicker": "脆弱性",
+      "headline": "PaperCut、AI生成の多段攻撃を警告",
+      "body": "印刷管理ソフトのPaperCut NG/MFで、26.0.7と25.0.14も影響を受けるとBleepingComputerが12月24日に報じた。修正版26.0.8と25.0.15は日本時間12月29日8時に公開予定で、それまではサーバーの外部接続をすべて遮断するよう案内している。",
+      "url": "https://bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks",
+      "source": "BleepingComputer、PaperCut",
+      "image": {
+        "src": "https://www.bleepstatic.com/content/hl-images/2026/12/24/papercut.jpg"
+      }
+    },
+    {
+      "kicker": "取引適正化",
+      "headline": "公取委、ポプラ社にフリーランス法で勧告",
+      "body": "公正取引委員会は12月25日、ポプラ社に勧告した。2024年11月から2025年12月の委託で、取引条件を直ちに明示しなかったのが137名分、支払期日を定めず受領日までに支払わなかったのが133名分あった。期日までの未払いは5名、60日を超える期日の設定は2名だった。",
+      "url": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261225_poplar.html",
+      "source": "公正取引委員会",
+      "image": {
+        "src": "img/ai_01.jpg",
+        "ai": true
+      }
+    },
+    {
+      "kicker": "国債",
+      "headline": "来年度の国債発行、総額189.0兆円",
+      "body": "財務省が12月25日に公表した2027年度の国債発行計画は、総額189.0兆円で前年度当初比8.3兆円増となった。新規国債は39.5兆円、借換債は135.5兆円。定期入札の市中発行は168.5兆円で横ばい、個人向け販売分は9.6兆円増の15.5兆円とした。",
+      "url": "https://www.mof.go.jp/jgbs/issuance_plan/fy2027/20261225.html",
+      "source": "財務省",
+      "image": {
+        "src": "https://www.mof.go.jp/common/images/og_img.png"
+      }
+    },
+    {
+      "kicker": "開発ツール",
+      "headline": "pnpm 12.31.0、署名鍵を更新",
+      "body": "pnpm 12.31.0は、内蔵するNode.jsの署名鍵を更新した。公開直後の版を避けるminimumReleaseAgeの設定が、日付のない版が1つあるだけでそのパッケージ全体に効かなくなる問題も修正した。この待機設定を使うチームは更新を検討したいとの見方もできる。",
+      "url": "https://pnpm.io/blog/releases/12.31.0",
+      "source": "pnpm",
+      "image": {
+        "src": "https://pnpm.io/img/ogimage.png"
+      }
+    },
+    {
+      "kicker": "AI連携",
+      "headline": "Sakana AI、国立情報学研究所と連携",
+      "body": "Sakana AIは12月25日、国立情報学研究所（NII）との連携を発表した。国産のLLM-jpモデルを、複数のモデルを協調させるSakana Fuguと組み合わせる。研究者向けの試験提供は2027年の予定。",
+      "url": "https://sakana.ai/nii-press-release/",
+      "source": "Sakana AI",
+      "image": {
+        "src": "https://sakana.ai/assets/home/sakana_ogp.png"
+      }
+    },
+    {
+      "kicker": "市場日程",
+      "headline": "年末は日銀「主な意見」や大納会",
+      "body": "12月28日に日銀の12月会合の「主な意見」と11月の鉱工業生産が公表され、30日は東証の大納会。31日4時（日本時間）には米FOMCの議事要旨が出る。ドル円は12月24日に一時162円03銭前後をつけた。",
+      "url": "https://www.gaitame.com/media/entry/2026/12/27/070000",
+      "source": "外為どっとコム",
+      "image": {
+        "src": "https://cdn.image.st-hatena.com/image/scale/557c26fef83194c3e652ac608e7d1f7a28cda6db/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fn%2Fnavimedia%2F20261211%2F20261211153151.png"
+      }
+    },
+    {
+      "kicker": "野菜",
+      "headline": "1月の野菜価格、はくさいは平年超え",
+      "body": "農林水産省の見通しでは、1月のはくさいは平年を上回り、きゅうりは前半が平年超、後半はやや高め。だいこん、キャベツ、たまねぎ、ばれいしょ、さといもは平年を下回る見込み。",
+      "url": "https://www.maff.go.jp/j/press/nousan/engei/261225.html",
+      "source": "農林水産省",
+      "image": {
+        "src": "img/ai_02.jpg",
+        "ai": true
+      }
+    },
+    {
+      "kicker": "資金調達",
+      "headline": "クリューグル、コムチュアから2億円",
+      "body": "古いシステムのソースコードを解析するAI基盤のクリューグルが、コムチュアから2億円を調達する。新株予約権の引き受けによるもので、払い込みは12月28日の予定。8月の業務提携に資本関係が加わる。",
+      "url": "https://thebridge.jp/2026/12/krugle-comture-200-million-yen",
+      "source": "BRIDGE",
+      "image": {
+        "src": "https://i0.wp.com/thebridge.jp/wp-content/uploads/2026/12/20261225_ogp2_d6.jpg?resize=1200%2C675&ssl=1"
+      }
+    }
+  ],
+  "briefs": [
+    "anacronにバックドアが発覚。Debian安定版は影響なし、Ubuntu 26.10などは更新が必要。",
+    "飲食料品の消費税1%に向け、国税庁がQ&Aを改訂し、農林水産省は1月12日から説明会を開く。",
+    "PaperCutの修正版は日本時間12月29日8時の予定で、それまでは外部接続の遮断を案内。"
+  ],
+  "column": {
+    "title": "編集後記",
+    "body": "年末の休みに入る前に、使っている道具の版と、何かあったときの連絡先を確かめておきたいところです。小さな備えが、休み明けの落ち着きにつながります。"
+  },
+  "issue_no": 45,
+  "_build": "1798322873",
+  "numbers": [
+    {
+      "value": "7,430.93",
+      "label": "S&P500（12/24 終値・▲0.71%）"
+    },
+    {
+      "value": "60,245円",
+      "label": "日経平均（12/25 終値・▼0.61%）"
+    },
+    {
+      "value": "161.80円",
+      "label": "ドル円（12/25 17:19 時点・▼0.01%）"
+    }
+  ]
+}
