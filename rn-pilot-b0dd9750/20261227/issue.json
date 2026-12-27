@@ -1,135 +1,94 @@
 {
   "date": "2026-12-27",
   "top": {
-    "kicker": "AI",
-    "headline": "AI攻撃ツールが情報漏えいを連鎖させる、シンガポール当局が公式に認定",
-    "subhead": "警察とサイバーセキュリティ庁が共同声明、約110万人分の情報流出にも関与",
-    "lead": "シンガポールの警察とサイバーセキュリティ庁は27日、最近続く情報漏えいにAIを組み込んだ攻撃ツールが使われたと発表した。AIが攻撃の自動化を進め、防御側に新たな負担をかけている。",
+    "kicker": "政策",
+    "headline": "トランプ氏、対中AI半導体の輸出規制強化法に署名へ 日蘭も懸念",
+    "subhead": "米中は貿易休戦を2027年7月まで延長 一方で規制強化を巡り北京は報復を示唆",
+    "lead": "トランプ米大統領は12月25日、先進半導体と製造装置の対中輸出を絞る「輸出管理近代化法」に署名する考えを示した。議会は全会一致で可決しており、署名期限は来年1月1日だ。",
     "body": [
-      "当局の説明では、海外の攻撃者が「エージェント型攻撃フレームワーク」を使っていた。これはAIモデルとセキュリティ用ツールを組み合わせ、脆弱性の探索から侵入までを自動で進める仕組みだ。名前が挙がったのはARTEX、CyberStrikeAI、Cairnの3つで、ARTEXは複数の攻撃で実際に悪用された。",
-      "被害の一例が、NHG Healthの顧客管理システムへの侵入だ。約110万人分の個人情報にアクセスされた。ここ1か月でMoneyMax、Koufu、Aspial Lifestyleなども侵害を届け出ている。警察は攻撃者の一部を特定したとし、外国の捜査当局に協力を求めている。",
-      "当局は組織に対し、多要素認証の有効化、重要データのオフラインバックアップ、脆弱性の速やかな修正を求めた。市民には、盗まれた情報を使った旅行予約詐欺や公的機関のなりすまし詐欺への警戒を呼びかけている。同様の手口は中国の決済事業者や韓国の税関にも及んでいる。攻撃の自動化が地域をまたいで進んでいることを示す事例だ。"
+      "報道によると、同法は最先端チップの対中輸出を禁じる。H200など性能の低いチップのライセンス審査には議会の監視を強める。最先端チップには位置の追跡と検証を義務づけ、密輸や転用があれば速やかに報告させる。違反した場合の罰金上限は30万ドルから120万ドルに上がり、時効は10年に延びる。装置メーカーにも米国の方針に沿う対応を求める。",
+      "トランプ氏は当初、株式市場の悪化や貿易摩擦の拡大を理由にためらっていた。最終的には「問題を起こしうる法案だが署名する」と述べた。中国政府は署名しないよう求め、署名すれば「断固たる対抗措置」を取ると警告した。米半導体工業会は「極端な法案だ」と批判した。オランダの貿易相は関連条項を「不要で賢明でない」とした。日本の赤沢経済産業相も、各国の主権に基づく輸出管理協力を損なうおそれがあると指摘した。",
+      "市場の反応は限られた。25日の東京市場では日経平均が0.6%下がり、6万245円で引けた。米欧の市場は休場だった。AP通信によると、米中は24日に貿易休戦の延長で合意したばかりだ。アナリストは、今回の法律がトランプ氏の対中関係安定化の試金石になるとみる。中国はレアアースの生産を握っており、報復の手段になりうる。同盟国の装置メーカーが受ける影響も、今後の焦点になる。"
     ],
-    "url": "https://www.asiaone.com/singapore/csa-police-ai-data-breaches",
-    "source": "AsiaOne",
+    "url": "https://aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know",
+    "source": "Al Jazeera",
     "image": {
-      "src": "https://media.asiaone.com/sites/default/files/styles/article_top_image/public/original_images/Dec2026/CSA%20Police%20AI%20data%20breaches.jpg?itok=HkT5ypuH"
+      "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-16T223020Z_1918226891_RC2UCZ9WTK05_RTRMADP_3_NVIDIA-CEO-LUTNICK-CHINA-1797813528.jpg?resize=1920%2C1440"
     }
   },
   "stories": [
     {
-      "kicker": "政策",
-      "headline": "トランプ氏、AI半導体の対中輸出管理を強める法案に署名の意向",
-      "body": "議会が全会一致で可決した輸出管理近代化法案に、トランプ大統領が署名すると表明した。先端チップの所在確認を義務づけ、罰金の上限を引き上げる内容だ。中国は対抗措置を警告し、日本とオランダも協力の枠組みを損なうと懸念を示している。",
-      "url": "https://aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know",
-      "source": "Al Jazeera",
-      "image": {
-        "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-16T223020Z_1918226891_RC2UCZ9WTK05_RTRMADP_3_NVIDIA-CEO-LUTNICK-CHINA-1797813528.jpg?resize=1920%2C1440"
-      }
-    },
-    {
       "kicker": "市場",
-      "headline": "米株、クリスマスイブは3指数とも上昇、米中の休戦延長が追い風",
-      "body": "短縮取引となった24日の米市場では、S&P500が0.71%高の約7,431、ダウが0.86%高の約50,539で引けた。米中が貿易休戦を半年延長したことが好感された。一方で物価の粘り強さから、1月に追加利上げがあるとの見方が優勢で、半導体株は週間で大きく下げた。",
-      "url": "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains",
-      "source": "Kitco(ロイター配信)",
+      "headline": "クリスマスの東京・上海株は下落 米10年債利回りは5%台",
+      "body": "25日は米欧が休場で、日経平均は0.6%安の6万245円、上海総合は0.8%安だった。米10年債利回りは5.03%で横ばいだった。S&P500は、先週一時、最高値を約12%下回った後、5%以内まで戻している。ブレント原油は88ドル台、ドル円は161円台後半だった。",
+      "url": "https://www.wsls.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/",
+      "source": "AP通信(WSLS掲載)",
       "image": {
-        "src": "https://images.kitco.com/img/extract_0_0_1279_720,width_1200,enlarge,format_jpeg/icms/a1b24c45-3549-4749-8ff8-49b0b966f967.webp"
+        "src": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/DW4OOG6DNFA47O47FOZQW5QPYA.jpg?api_key=wsls_8c3a4bc35af7684e"
+      }
+    },
+    {
+      "kicker": "農業",
+      "headline": "農水省、管理不十分な農地の固定資産税を1.8倍にする方針",
+      "body": "耕作放棄を防ぐため、農林水産省は管理が行き届かない農地の所有者に指導できる仕組みを設ける。従わない場合は固定資産税を1.8倍に上げる方針だ。農地の集約化を促す狙いがある。詳細は有料部分のため確認できていない。",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97758",
+      "source": "NHKニュース",
+      "image": {
+        "src": "https://imgu.web.nhk/news/u/news/nd/kiji/20261225de97758/20261225de97758_E0000313483_1_l.jpg"
+      }
+    },
+    {
+      "kicker": "金融",
+      "headline": "日銀、政策金利を1.5%程度へ 年3回の利上げは37年ぶり",
+      "body": "日銀は18日までの金融政策決定会合で、政策金利を1.25%程度から1.5%程度に引き上げた。今年は6月と9月にも利上げしており、年3回は1989年以来となる。この記事は会員向けで、全文は確認できていない。",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261218de93478",
+      "source": "NHKニュース",
+      "image": {
+        "src": "https://imgu.web.nhk/news/u/news/nd/kiji/20261218de93478/20261218de93478_E0000288319_1_l.jpg"
       }
     },
     {
       "kicker": "AI",
-      "headline": "SKハイニックス、HBM4Eの量産を開始",
-      "body": "SKハイニックスは27日、8層・32GBのHBM4Eの量産を始めたと発表した。HBM4に比べ電力効率が20%以上高いという。サムスン電子は量産開始を2027年上期と見込んでおり、AI向けメモリの競争が続いている。",
-      "url": "https://www.koreaherald.com/article/10980844",
-      "source": "The Korea Herald",
+      "headline": "Claude、ログイン情報を保存してサイトに代理サインインする機能をベータ公開",
+      "body": "Anthropicは、Claudeのクラウドブラウザがユーザーに代わってサイトにログインできる「Saved Logins」を、米国の有料プラン向けにベータで出した。標準では、サインインのたびにパスキーで承認する。「常に許可」を選ぶと、承認なしで入れる場合がある。この設定のログインは、Anthropicが暗号鍵を保持し、パスワードを開けられる。銀行の多くやシングルサインオンの一部は保存できない。",
+      "url": "https://claude.com/changelog/saved-logins-for-browser-tasks",
+      "source": "Claude changelog(Anthropic)",
       "image": {
-        "src": "https://wimg.heraldcorp.com/news/cms/2026/12/27/news-p.v1.20261227.c64be2b33e2d4e6c87a90bef6eb9eace_P1.jpg"
-      }
-    },
-    {
-      "kicker": "セキュリティ",
-      "headline": "中国の決済事業者50社超がAI駆動の攻撃を受ける",
-      "body": "財新の報道によれば、ERPや業務システムの弱点を突かれ、銀行との直結インターフェースを悪用した不正送金が行われた。一部の企業では数百万元規模の損失が出たとされる。Group-IBは、AI攻撃ツールを動かすサーバーが12月6日時点で1万2千台超に上ると指摘している。",
-      "url": "https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html",
-      "source": "Security Affairs",
-      "image": {
-        "src": "https://securityaffairs.com/wp-content/uploads/2026/12/image-31.png"
-      }
-    },
-    {
-      "kicker": "セキュリティ",
-      "headline": "韓国関税庁、旅行者申告システムへのAI攻撃で約86万人分が流出か",
-      "body": "韓国関税庁は、旅行者の電子申告システムに22日に異常なアクセスがあったと公表した。AIを使った攻撃の可能性があり、氏名、生年月日、旅券番号の一部などが流出したおそれがある。流出の全容や侵入経路はまだ分かっていない。",
-      "url": "https://en.sedaily.com/business/2026/12/25/korea-customs-says-ai-hack-of-traveler-declaration-site-may",
-      "source": "Seoul Economic Daily",
-      "image": {
-        "src": "https://wimg.sedaily.com/news/cms/2026/12/25/news-p.v1.20260121.9dd6099faaea433fb5b2199bd938647a_P1.jpg"
+        "src": "https://assets.claude.com/d3ec40517ffa65445bbbb8c60d8ff4bfe15d9ec6.png?rect=0%2C72%2C3840%2C2016&w=2400&h=1260&fit=crop"
       }
     },
     {
       "kicker": "AI",
-      "headline": "リード・ホフマン氏、オープンウェイトAIが2027年にサイバー危機を招くと警告",
-      "body": "LinkedIn共同創業者のホフマン氏は、誰でも入手できるAIモデルから安全対策を外した版が攻撃に使われる懸念を語った。開発の停止ではなく、大手開発者に計算資源の一定割合を安全対策へ振り向けさせることなどを提案している。実効性のある対策には米中の合意が必要だとの立場だ。",
-      "url": "https://thenextweb.com/news/reid-hoffman-cybersecurity-apocalypse-open-weight-ai",
+      "headline": "スペインのBBVA、AIエージェントへの銀行パスワード共有を契約で禁止へ",
+      "body": "BBVAは2027年2月24日から、パスワードを「本人専用で譲渡不可」とし、ボットやAIツールへの共有も禁じる。外部のAIツールの判断や誤りにBBVAは責任を負わない。異議のある顧客は通知から2か月以内に解約できる。AIエージェントによる金融操作の責任分担を巡る議論が広がりそうだ。",
+      "url": "https://thenextweb.com/news/bbva-ai-agents-bank-passwords-contract-clause",
       "source": "The Next Web",
       "image": {
-        "src": "https://media.thenextweb.com/2026/12/reid-hoffman-speaking-global-entrepreneurship-summit.jpg"
+        "src": "https://media.thenextweb.com/2026/11/leather-wallet-euro-banknotes-coins-table.jpg"
       }
     },
     {
       "kicker": "政策",
-      "headline": "日本、運転席のない自動運転車のハンドル等の要件を27日に緩和",
-      "body": "国土交通省は、運転席のない自動運転車について、ハンドルやペダル、ミラーの装備要件を27日から外した。対象は手動では時速約6km以下でしか動かせない車両だ。特定のメーカーの車両が適合するかは示されておらず、テスラは日本での投入時期を未定としている。",
-      "url": "https://evxl.co/2026/12/26/japan-drops-steering-wheel-rule-driverless-cars-tesla-cybercab/",
-      "source": "EVXL",
+      "headline": "中国のデータ当局、AI開発向けデータ規則案の意見募集を終了",
+      "body": "国家データ局は「AIの革新と発展を後押しするデータ規則の整備に関する意見」案への意見募集を、11月26日から12月6日まで行った。案は、適法に取得したデータをAI開発に使えるようにする方向とされる。最終文書は未公表で、確認できたのは公開された概要までだ。",
+      "url": "https://digitalpolicyalert.org/event/46354-national-data-administration-closes-consultation-on-draft-opinions-on-improving-data-rules-to-empower-artificial-intelligence-innovation-and-development",
+      "source": "Digital Policy Alert",
       "image": {
-        "src": "https://cdn.evxl.co/wp-content/uploads/2026/12/tesla-cybercab-gold-crosswalk-downtown.webp"
-      }
-    },
-    {
-      "kicker": "不動産",
-      "headline": "2027年度税制改正大綱、短期転売マンションへの課税強化と住宅贈与の非課税枠拡大",
-      "body": "18日公表の大綱では、新築マンションの短期売却益への課税を強め、個人は2028年1月から2年間、最大52%の税率を適用する。住宅取得のための贈与の非課税枠は、若い夫婦や子育て世帯で最大1,500万円に広がる。内容は今後の与党協議や国会審議で変わる可能性がある。",
-      "url": "https://www.ey.com/en_jp/technical/ey-japan-tax-library/tax-alerts/2026/tax-alerts-12-24",
-      "source": "EY Japan",
-      "image": {
-        "src": "https://www.ey.com/content/dam/ey-unified-site/ey-com/ja-jp/technical/ey-japan-tax-library/tax-alerts/images/ey-fund-managers-team-consultation.jpg"
-      }
-    },
-    {
-      "kicker": "AI",
-      "headline": "アリババのQwenを97%削減しても推論力は残ると主張する研究",
-      "body": "研究プロジェクトCaleは、350億パラメータのモデルから専門家ニューロンの約97%を取り除き、再学習なしで約30億パラメータに縮めた。事実知識は失われた一方、論理パズルや計算ツールの利用は維持された。まだ初期段階だが、ノートPCやスマートフォンでの実行を目指している。",
-      "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
-      "source": "The Decoder",
-      "image": {
-        "src": "https://the-decoder.com/wp-content/uploads/2026/12/cale_qwen.jpg"
-      }
-    },
-    {
-      "kicker": "開発",
-      "headline": "AIコーディングツールは年末も毎日更新、Claude CodeやCodex CLIが相次ぎ新版",
-      "body": "リリース追跡サイトによると、23〜25日にClaude Code、OpenAI Codex CLI、Devin、Lovable、Factory Droidなどが更新された。AI開発ツールは、祝日を挟んでも短い間隔で改良が続いている。",
-      "url": "https://www.havoptic.com/index.md",
-      "source": "Havoptic",
-      "image": {
-        "src": "img/ai_00.jpg",
-        "ai": true
+        "src": "https://digitalpolicyalert.org/img/main_image.png"
       }
     }
   ],
   "briefs": [
-    "SKハイニックスのHBM4Eは、データ転送が1ピンあたり16Gbps以上で、複数の顧客へ量産品相当の製品を供給済みという。",
-    "24日の米株は出来高が薄く、NYSEでは値上がり銘柄が値下がり銘柄の約4倍に達した。",
-    "日本でWaymo、日本交通、GOは、2027年に東京で約100台のレベル4タクシーを商用運行する計画だと国交省は説明している。"
+    "米中は貿易休戦を2027年7月まで延長することで合意した(AP通信、12月25日)。",
+    "25日の円相場は1ドル=161円台後半、ブレント原油は1バレル=88ドル台だった(AP通信)。",
+    "Debianのanacronパッケージに約1年前から潜んでいたバックドアをGoogleが発見したと報じられた。修正版は公開済みと伝えられている(BleepingComputer、12月25日)。"
   ],
   "column": {
     "title": "編集後記",
-    "body": "年の瀬でも、AIの話題は止まりません。今日は攻撃側も防御側もAIを使う場面が目立ちました。道具が速くなるほど、確認の手間や基本の対策の重みが増します。多要素認証やバックアップといった地味な備えを、年内に見直しておきたいところです。なお本号では農業・一次産業の記事は、元記事を開いて確認できず見送りました。"
+    "body": "休場の多い年末は材料が薄くなりがちだが、今年は規制の話題が目立った。半導体の輸出管理、AIエージェントの責任分担、農地の課税強化と、ルールを動かす決定が静かに積み上がっている。数字の動きよりも、決まり事の変化のほうが長く効くことが多い。今号の確認では、会員限定で全文を読めなかった記事が2本あった。そのため、その2本の記事は見出しと公開済みの要点だけを扱った。"
   },
   "issue_no": 1,
-  "_build": "1798380597",
+  "_build": "1798381093",
   "numbers": [
     {
       "value": "7,430.93",
