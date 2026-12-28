@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-29",
+  "top": {
+    "kicker": "政策",
+    "headline": "対中AI半導体の新規制、署名なしで成立へ",
+    "subhead": "トランプ氏は署名の意向を撤回、拒否権も使わず。中国は対抗措置を示唆",
+    "lead": "トランプ米大統領は27日、AI向け半導体と製造装置の対中輸出規制を強める法案に署名せず、そのまま法律にすると表明した。",
+    "body": [
+      "対象は「2026年輸出管理現代化法案」で、上下両院を全会一致で通過し、21日に大統領へ送られていた。大統領は数日前に署名する意向を示していたが一転し、法案は「不要」で対中関係を深刻に損なうと批判した。一方で拒否権は使わないため、年明け1月1日にも法律になる見通しだ。",
+      "法案は先端AI半導体の輸出管理を厳しくし、密輸を防ぐための追跡の仕組みを求める。同盟国にも製造装置の輸出規制を米国にそろえるよう促す内容を含む。オランダの首相や欧州連合（EU）からは異論が出ている。",
+      "中国商務省は、米国が安全保障の概念を広げすぎていると反発し、対抗措置を取る構えを示していた。28日は東京市場で半導体関連株が売られ、米市場でも朝方に主要な半導体銘柄が下げた。供給網と米中関係の両面で、年明け以降の運用が焦点になる。"
+    ],
+    "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142",
+    "source": "NBC News",
+    "image": {
+      "src": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-11/261109-trump-huang-vsb-1713-efce7c.jpg"
+    }
+  },
+  "stories": [
+    {
+      "kicker": "市場",
+      "headline": "米株は小幅安、キューバ攻撃と半導体規制が重荷",
+      "body": "28日の米株式市場はダウ平均が0.1%安の5万0481ドル、ナスダック総合指数が0.4%安の2万5090で取引を終えた。米軍がキューバ・ハバナの軍事施設などを攻撃し、対中半導体規制への警戒も重なった。",
+      "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
+      "source": "CNBC",
+      "image": {
+        "src": "https://image.cnbcfm.com/api/v1/image/108571093-1797356418611-gettyimages-2309277510-US_STOCKS.jpeg?v=1797356555&w=1920&h=1080"
+      }
+    },
+    {
+      "kicker": "市場",
+      "headline": "日経平均297円安、6万円を割り込む",
+      "body": "28日の東京株式市場で日経平均株価は297円77銭安の5万9947円27銭となり、終値で7営業日ぶりに6万円を下回った。米国の対中半導体規制への懸念から関連株が売られ、年末の損失確定売りも重なったとされる。",
+      "url": "https://zaikei.co.jp/article/20261228/884733.html",
+      "source": "財経新聞",
+      "image": {
+        "src": "https://www.zaikei.co.jp/images/zaikei_og_image.jpg"
+      }
+    },
+    {
+      "kicker": "金融",
+      "headline": "日銀委員「引き締めまで相当な距離」",
+      "body": "日銀は28日、政策金利を約1.5%に引き上げた12月会合の「主な意見」を公表した。利上げの継続を求める声があり、円安による物価上昇を懸念する指摘も出ていた。",
+      "url": "https://www.chunichi.co.jp/article/1359181",
+      "source": "中日新聞",
+      "image": {
+        "src": "https://static.chunichi.co.jp/image/article/size1/c/e/e/9/cee96def8defcf0e4ac9a5ab9d8b0951_1.jpg"
+      }
+    },
+    {
+      "kicker": "AI規制",
+      "headline": "中国、包括的なAI法案の審議を開始",
+      "body": "中国の全国人民代表大会常務委員会に28日、81条からなるAI法の草案が提出された。リスクなどに応じた段階的な管理、国の調整の仕組み、安全上の法的責任を盛り込んでおり、成立にはさらに審議が必要だ。",
+      "url": "https://www.investing.com/news/stock-market-news/china-submits-draft-ai-law-to-top-legislature-for-first-review-xinhua-reports-5104269",
+      "source": "Investing.com",
+      "image": {
+        "src": "img/ai_00.jpg",
+        "ai": true
+      }
+    },
+    {
+      "kicker": "安全",
+      "headline": "AI悪用の攻撃、中国の決済50社超に被害",
+      "body": "中国の決済会社50社超で、AIを使った攻撃により決済口座が不正に操作されたと、財新の報道を基に伝えられた。社内の管理システムの弱点を突いてコードを書き換え、銀行に送金指示を出す手口で、当局は金融機関に防御の強化を求めた。",
+      "url": "https://www.aiaffairs.com/news/ai-assisted-attacks-chinese-payment-firms/",
+      "source": "AI Affairs",
+      "image": {
+        "src": "https://www.aiaffairs.com/wp-content/uploads/2026/12/ai-assisted-attacks-chinese-payment-firms.jpg"
+      }
+    },
+    {
+      "kicker": "開発",
+      "headline": "Codex Cloud、XcodeなしでiPhoneアプリ開発",
+      "body": "OpenAIのCodex Cloudで、iPhoneやiPad向けアプリを作り、ブラウザー上で動作を確認できるようになった。対象はChatGPTのPlus、Pro、Businessの利用者で、完成したアプリを実機に入れるには引き続きXcodeを動かすMacが必要だ。",
+      "url": "https://thenextweb.com/news/openai-codex-cloud-iphone-apps-without-xcode",
+      "source": "The Next Web",
+      "image": {
+        "src": "https://media.thenextweb.com/2026/10/openai-logo-on-monitor-blue-wall.jpg"
+      }
+    },
+    {
+      "kicker": "SaaS",
+      "headline": "SAP、AI経営計画の仏Pigment買収へ独占交渉",
+      "body": "独SAPは22日、AIを活用した経営計画ソフトを手がける仏Pigmentの買収に向け、独占交渉に入ったと発表した。条件は非公表で、従業員代表への諮問や当局の承認を経て、2027年前半の完了を見込む。",
+      "url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
+      "source": "SAP News Center",
+      "image": {
+        "src": "https://news.sap.com/wp-content/blogs.dir/1/files/2026/12/15/309215_GettyImages-1415080765_medium_uncropped_F.jpg"
+      }
+    },
+    {
+      "kicker": "農業",
+      "headline": "農林水産予算案、新たな水田政策に3865億円",
+      "body": "25日に閣議決定された2027年度予算案で、農林水産関係は当初3兆2240億円、2026年度の補正分を合わせると3兆4498億円となった。新たな水田政策には3865億円を充て、うち3000億円は生産性や付加価値の向上を支える直接支払いに使う。",
+      "url": "https://www.jacom.or.jp/articles/AkCtLCUJggDtMc8YZXh-O",
+      "source": "農業協同組合新聞",
+      "image": {
+        "src": "https://assets.coreda.biz/jacom/fd977a57-a52b-41be-9e32-f6f9c712e820"
+      }
+    },
+    {
+      "kicker": "不動産",
+      "headline": "相続空き家の控除、4年延長へ　税制改正大綱",
+      "body": "2027年度の税制改正大綱は、相続した空き家を売る際の最大3000万円の特別控除を延長し、対象となる建物の範囲も広げる内容となった。住宅資金の贈与の非課税措置も3年延長し、新築マンションの短期転売には課税を強める方針で、実施には法案の国会成立が必要だ。",
+      "url": "https://www.sakurajimusyo.com/opinion/law/3079/",
+      "source": "さくら事務所",
+      "image": {
+        "src": "https://www.sakurajimusyo.com/opinion/wp-content/uploads/2026/12/名称未設定のデザイン-6.png"
+      }
+    }
+  ],
+  "briefs": [
+    "11月の鉱工業生産指数（速報）は前月比0.2%上昇の102.6となり、2カ月ぶりのプラス。",
+    "Google DeepMindは、Geminiが広く使われる暗号の解読に悪用されないようにする安全策の導入を始めた。防御目的の作業や学術研究は引き続き支援する。",
+    "S&P Global系の集計では、10億ドル以上の大型資金調達は今年11月末までに4100億ドルと記録的な規模で、約67%をAIのモデル・ソフト企業が占めた。"
+  ],
+  "column": {
+    "title": "編集後記",
+    "body": "米国は半導体の輸出を、中国はAIそのものを、それぞれ法律で縛ろうとしています。同じ日の紙面には、AIで開発が手軽になる話と、AIを使った不正送金の話が並びました。道具が便利になるほど、守りの手入れも欠かせません。年末の大掃除のついでに、使っていないアカウントや古いパスワードも見直してみてはいかがでしょうか。"
+  },
+  "issue_no": 47,
+  "_build": "1798496540",
+  "numbers": [
+    {
+      "value": "7,418.97",
+      "label": "S&P500（12/28 終値・▼0.16%）"
+    },
+    {
+      "value": "59,947円",
+      "label": "日経平均（12/28 終値・▼0.49%）"
+    },
+    {
+      "value": "162.65円",
+      "label": "ドル円（12/29 07:22 時点・▲0.52%）"
+    }
+  ]
+}
