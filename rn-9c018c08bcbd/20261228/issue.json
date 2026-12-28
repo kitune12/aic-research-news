@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-28",
+  "top": {
+    "kicker": "政策",
+    "headline": "米AI安全法、65法案で成立は1本",
+    "subhead": "1月に下院を握る民主党、規制の立法を本格化へ",
+    "lead": "米議会は2026年、AIの安全性をめぐる包括的な立法をほとんど前に進められなかった。年明けに下院の多数派となる民主党は、この分野を主要課題に据える構えだ。",
+    "body": [
+      "ロサンゼルス・タイムズの報道（スポークスマン・レビュー掲載）が引くブレナン・センターの集計では、今の第119議会に出されたAI安全関連の65法案のうち、成立したのは性的なディープフェイクを対象とする限定的な1本にとどまる。カリフォルニア州選出の議員らが、次の議論を主導するとみられている。",
+      "案は複数ある。危険なモデルの減速や停止を政府が命じられるようにする法案、独立した評価者に開発企業の安全対策を点検させる法案、最低限の安全基準を定める新センターを置く草案などだ。超知能AIの配備を恒久的に禁じる、より踏み込んだ提案も出ている。",
+      "焦点は、誰が基準を作って執行するのか、そして制度が技術の速さに追いつけるのかである。特別委員会を新設するかどうかでは党内の委員会の間に綱引きもある。法律にするには共和党の協力と大統領の署名が必要で、道筋はまだ見えない。"
+    ],
+    "url": "https://www.spokesman.com/stories/2026/dec/27/washington-failed-on-ai-safety-all-year-how-califo/",
+    "source": "The Spokesman-Review（Los Angeles Times配信）",
+    "image": {
+      "src": "https://thumb.spokesman.com/tAqyeFFUibnJQfcyEuBPrsm0BKk=/2400x1260/smart/media.spokesman.com/photos/2026/12/27/6b31856817eb3.hires.jpg"
+    }
+  },
+  "stories": [
+    {
+      "kicker": "財政",
+      "headline": "来年度予算案は151.6兆円、3年連続で最大",
+      "body": "政府は25日、一般会計総額151兆6587億円の2027年度予算案を閣議決定した。国債費は34兆6657億円に膨らみ、新規の国債発行は約39兆5000億円となる。来年1月に通常国会へ提出し、3月末までの成立を目指す。",
+      "url": "https://news.yahoo.co.jp/articles/5d8a6ac51e2a642d2cfbf1e2c8b959ef37b302d2",
+      "source": "産経新聞（Yahoo!ニュース）",
+      "image": {
+        "src": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261225-00000181-san-000-1-view.jpg?exp=10800"
+      }
+    },
+    {
+      "kicker": "市場",
+      "headline": "年末の米市場、30日のFOMC議事要旨に注目",
+      "body": "米S&P500種株価指数は前週を7430.93で終え、週間で1.78%上昇した。今週は休日を挟んで薄商いが見込まれ、日本時間31日未明に公表される12月会合の議事要旨が最大の材料となる。同会合で米連邦準備理事会（FRB）は政策金利を4.00〜4.25%へ引き上げている。",
+      "url": "https://www.fxleaders.com/news/2026/12/27/sp-500-forecast-santa-rally-targets-7830-before-fed-minutes-test/",
+      "source": "FX Leaders",
+      "image": {
+        "src": "https://dr46azxe5rdcu.cloudfront.net/wp-content/uploads/2026/12/27084446/SP500-SPX-Santa-Rally-Fed-Minutes-scaled.webp"
+      }
+    },
+    {
+      "kicker": "AI",
+      "headline": "Google、Geminiに暗号解読を防ぐ制限",
+      "body": "Google DeepMindは、広く使われる暗号方式を破る用途にGeminiが使われないようにする安全策の適用を始めた。暗号の学習、耐量子暗号への移行、防御目的の点検は引き続き利用できる。同社は、一部で不要な拒否が起きる可能性も認めている。",
+      "url": "https://casrai.org/news/google-gemini-cryptanalysis-safeguards-2026",
+      "source": "CASRAI",
+      "image": {
+        "src": "https://objectstorage.us-ashburn-1.oraclecloud.com/n/ido7qwlr5kaw/b/casrai-news-images/o/google-gemini-cryptanalysis-safeguards-2026-9c19.jpg"
+      }
+    },
+    {
+      "kicker": "安全",
+      "headline": "シンガポール当局「情報流出にAI攻撃ツール」",
+      "body": "シンガポールの警察とサイバーセキュリティー庁は、最近の一連の情報流出で、海外の攻撃者がAIエージェント型の攻撃ツールを使ったと発表した。約110万人分のデータが流出した医療グループの事案も含まれる。当局は多要素認証の導入、オフラインのバックアップ、迅速な脆弱性修正を呼びかけた。",
+      "url": "https://www.asiaone.com/singapore/csa-police-ai-data-breaches",
+      "source": "AsiaOne",
+      "image": {
+        "src": "https://media.asiaone.com/sites/default/files/styles/article_top_image/public/original_images/Dec2026/CSA%20Police%20AI%20data%20breaches.jpg?itok=HkT5ypuH"
+      }
+    },
+    {
+      "kicker": "半導体",
+      "headline": "SKハイニックス、HBM4Eの量産を開始",
+      "body": "韓国のSKハイニックスは、次世代の広帯域メモリー「HBM4E」の量産を始めたと発表し、業界初だとしている。8層で容量は32GB、電力効率はHBM4より20%以上高いという。競合のサムスン電子は来年前半の量産開始を計画している。",
+      "url": "https://www.koreaherald.com/article/10980844",
+      "source": "The Korea Herald",
+      "image": {
+        "src": "https://wimg.heraldcorp.com/news/cms/2026/12/27/news-p.v1.20261227.c64be2b33e2d4e6c87a90bef6eb9eace_P1.jpg"
+      }
+    },
+    {
+      "kicker": "中国",
+      "headline": "工業利益14.8%増、11月単月は4.9%増",
+      "body": "中国国家統計局によると、一定規模以上の工業企業の利益は1〜11月に前年同期比14.8%増えた。AI需要を背景に電子産業の利益が倍増して全体を押し上げた一方、電力・ガス・水道などは17.6%減った。11月単月の伸びは4.9%だった。",
+      "url": "https://www.chinadaily.com.cn/a/202612/27/WS6b307088e4b03ebf851a494b.html",
+      "source": "China Daily（新華社配信）",
+      "image": {
+        "src": "https://img2.chinadaily.com.cn/images/202612/27/6b309347e4b03ebf74666d69.jpeg"
+      }
+    },
+    {
+      "kicker": "開発",
+      "headline": "Claudeのクラウド作業環境に障害、ファイル確認を",
+      "body": "Anthropicのウェブ版Claude CodeとCoworkで一部のセッションが応答しなくなり、ファイルが欠けたり壊れたりした可能性がある。同社はクラウド事業者側の問題が原因だとし、世界標準時27日10時40分〜11時30分に使ったセッションの確認を求めた。異常があれば新しいセッションで作業を続け、古いセッションは削除しないよう案内している。",
+      "url": "https://dailyaibrief.com/news/anthropic-claude-code-cowork-outage-files-missing-damaged-nc0exjbu",
+      "source": "AI Brief",
+      "image": {
+        "src": "https://dailyaibrief.com/og/ai-brief.png"
+      }
+    },
+    {
+      "kicker": "新興企業",
+      "headline": "韓国のM&A、AI追い風に過去最高",
+      "body": "ソウル経済新聞の集計では、2026年に韓国国内で完了したM&Aと出資は493件、約86兆2700億ウォンで、前年を約40.5%上回った。AIで先行を狙う動きが主な原動力で、AI半導体設計のリベリオンズへの資金供給なども含まれる。",
+      "url": "https://en.sedaily.com/news/2026/12/27/ai-awakens-big-deal-instincts-korea-ma-jumps-40-percent",
+      "source": "Seoul Economic Daily",
+      "image": {
+        "src": "https://wimg.sedaily.com/news/cms/2026/12/27/news-p.v1.20261226.c4ab7656a5e14fd2a2a006cf2bab498f_P1.jpg"
+      }
+    },
+    {
+      "kicker": "農業",
+      "headline": "農用地区域の農地、目標までの余裕わずかに",
+      "body": "農林水産省の公表によると、2025年末の農用地区域内の農地は約393.8万ヘクタールで、1年で約1.58万ヘクタール減った。2035年に390万ヘクタールを確保する目標までの余裕は約3.8万ヘクタールしかない。地域計画の区域では、農地の30%で将来の受け手が決まっていない。",
+      "url": "https://sustainablejapan.jp/2026/12/27/japan-farm-area/134279",
+      "source": "Sustainable Japan",
+      "image": {
+        "src": "https://sustainablejapan.jp/wp-content/uploads/2026/12/japan-farm.jpg"
+      }
+    },
+    {
+      "kicker": "不動産",
+      "headline": "税制大綱、空き家控除は4年延長へ",
+      "body": "18日に決まった2027年度の与党税制改正大綱は、相続した空き家を売る際の3000万円控除を4年延長し、対象となる家屋も広げる。相続登記の登録免許税の免税措置は、一部を見直したうえで2年延長する。いずれも法律の成立が前提で、内容や時期は変わる可能性がある。",
+      "url": "https://peace-up.com/zeisei-kaisei-taikou-2027",
+      "source": "ピースアップ司法書士法人",
+      "image": {
+        "src": "https://peace-up.com/wp-content/uploads/2026/12/eyecatch-zeisei-kaisei-taikou-2027.png"
+      }
+    }
+  ],
+  "briefs": [
+    "政府は2027〜31年度に官民で160兆円を投じる成長戦略の行動計画を閣議決定。半導体には39.4兆円を充てる（Seoul Economic Daily、25日）。",
+    "インドのIT大手はAIによる事業モデルへの圧力などで成長が鈍り、主要株価指数のIT部門は今年約14%下落（Daily Excelsior／PTI、27日）。",
+    "Anthropicは、Claudeがサイトのログイン情報を保存して代わりにサインインする機能を米国の有料利用者向けに試験提供中（The Next Web、25日）。"
+  ],
+  "column": {
+    "title": "編集後記",
+    "body": "今号は「AIにどこまで任せ、どこで止めるか」という話が重なりました。暗号解読の制限、AIを使った攻撃、ログインの代行、そして進まない立法。便利さが先を走る年の瀬こそ、バックアップと認証設定の点検をおすすめします。大掃除のついでに、ぜひ。"
+  },
+  "issue_no": 46,
+  "_build": "1798421447",
+  "numbers": [
+    {
+      "value": "7,430.93",
+      "label": "S&P500（12/24 終値・▲0.71%）"
+    },
+    {
+      "value": "60,127円",
+      "label": "日経平均（12/28 終値・▼0.20%）"
+    },
+    {
+      "value": "161.95円",
+      "label": "ドル円（12/28 10:30 時点・▲0.09%）"
+    }
+  ]
+}
