@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-30",
+  "top": {
+    "kicker": "AI",
+    "headline": "Gemini 4のコード流出、グーグルが公表",
+    "subhead": "クリスマスに試験環境へ侵入、従業員の認証情報を悪用",
+    "lead": "グーグル親会社のアルファベットは29日（米国時間）、開発中の環境が不正侵入を受け、AIモデル「Gemini 4」の2種類のコードが盗まれたと米証券当局への提出書類で明らかにしました。",
+    "body": [
+      "被害を受けたのは「Hydrogen」と「Carbon」の2モデルです。攻撃者は12月24日から25日にかけ、従業員の認証情報に絡む弱点を突いて、クラウド上の試験環境に入り込みました。グーグルはすでにアクセスを遮断し、捜査当局と協力して攻撃者の特定を進めています。",
+      "同社によると、モデルの改ざんや内部者の関与は確認されていません。顧客や利用者のデータ、学習データへの不正アクセスの形跡もなく、未公開を含むほかのモデルに到達した兆しもないとしています。一方、モデルの基本設計が相手に渡ったかどうかは明らかにしていません。",
+      "Carbonについては、広く使われる暗号方式の解読に悪用されないよう、グーグルが対策の強化を約束したばかりでした。29日のアルファベット株は1.6%下落し、セキュリティー大手の株は上昇しました。最先端モデルそのものが攻撃対象になる中、開発環境と認証情報の守り方が改めて問われています。"
+    ],
+    "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+    "source": "CNBC",
+    "image": {
+      "src": "https://image.cnbcfm.com/api/v1/image/108570301-1797268432376-gettyimages-2303932643-TFSPI_09112026-7907.jpeg?v=1797268495&w=1920&h=1080"
+    }
+  },
+  "stories": [
+    {
+      "kicker": "AI",
+      "headline": "Anthropic、端末情報の収集コードを停止し削除へ",
+      "body": "Anthropicは、Claudeのデスクトップアプリに事前説明なく組み込んでいた端末識別の試験機能を停止しました。大量作成された不正アカウントの検出が目的で、会話や文書は読んでいないとする一方、必要以上に広い作りだったと認め、収集データを削除するとしています。",
+      "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
+      "source": "Engadget",
+      "image": {
+        "src": "https://www.engadget.com/img/gallery/anthropic-removes-device-fingerprinting-code-from-claude-apps-following-public-backlash/l-intro-1798562369.jpg"
+      }
+    },
+    {
+      "kicker": "市場",
+      "headline": "米株は続落、ハイテク安と金利上昇が重荷",
+      "body": "29日の米株式市場は、ダウ平均が0.1%安、S&P500が0.3%安、ナスダックが0.6%安で取引を終えました。割高感のある大型ハイテク株が売られ、米国債利回りは上昇、原油価格は下落しました。",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html",
+      "source": "AP通信（Yahoo Finance）",
+      "image": {
+        "src": "https://s.yimg.com/lo/mysterio/api/150afeec82b96c8edfb05d7e98a23e7e5f1e6917dc328e2c1a7c8ecc4d4736fe/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png"
+      }
+    },
+    {
+      "kicker": "市場",
+      "headline": "日経平均808円高、6万円台を回復",
+      "body": "29日の日経平均株価は前日比808円54銭高の6万755円81銭と、3営業日ぶりに上昇しました。米議会で先端半導体の輸出管理を強化する法案が可決されたことなどを背景に、AI・半導体関連を中心に幅広く買われました。",
+      "url": "https://news.yahoo.co.jp/articles/85362191dbaa1bcb05d86f6c3f8927343356a459",
+      "source": "読売新聞オンライン（Yahoo!ニュース）",
+      "image": {
+        "src": "https://s.yimg.jp/images/news-web/versions/20261225-3c79bfb/all/images/ogp_default.png"
+      }
+    },
+    {
+      "kicker": "政策",
+      "headline": "中国、包括的なAI法案の審議を開始",
+      "body": "中国の全国人民代表大会常務委員会は28日、6章81条からなるAI法案の初回審議に入りました。分類・等級別の監督や安全義務違反の法的責任を盛り込みますが、特別規定の対象となる「重要AI」の定義は公表されておらず、成立は2027年末ごろとの見方があります。",
+      "url": "https://www.techtimes.com/articles/333109/20261229/china-ai-law-draft-flags-key-ai-special-rules-summary-leaves-it-undefined.htm",
+      "source": "Tech Times",
+      "image": {
+        "src": "https://d.techtimes.com/en/full/476915/china-flag.jpg"
+      }
+    },
+    {
+      "kicker": "政策",
+      "headline": "米下院委、AI大手トップを2月に公聴会へ",
+      "body": "米下院エネルギー・商業委員会の次期委員長、パローン議員は、AIの安全性に関する公聴会を2月9日に開くと発表しました。OpenAI、Anthropic、グーグル、メタ、SpaceXの各トップが出席する予定と報じられています。",
+      "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety",
+      "source": "Engadget",
+      "image": {
+        "src": "https://www.engadget.com/img/gallery/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/l-intro-1798568561.jpg"
+      }
+    },
+    {
+      "kicker": "開発",
+      "headline": "AWS、AI向け半導体の新規予約を値引き対象外に",
+      "body": "AWSは大口顧客の個別値引きについて、12月以降に提供を始めたAI向け計算資源の予約枠などを対象から外したと報じられました。最新のNvidia製チップを使う企業には実質的な値上げになりうるため、契約条件の確認が必要になりそうです。",
+      "url": "https://thenextweb.com/news/aws-discounts-new-ai-chip-bookings-capacity-blocks",
+      "source": "TNW",
+      "image": {
+        "src": "https://media.thenextweb.com/2026/12/aws-logo-gitex-global-2026-dubai-1.jpg"
+      }
+    },
+    {
+      "kicker": "財政",
+      "headline": "来年度予算案は151.7兆円、過去最大を更新",
+      "body": "政府が25日に閣議決定した2027年度予算案は、一般会計の総額が151兆6587億円となり、今年度当初から約29兆円増えました。社会保障費や防衛費、国債費の膨張が背景で、年明けの通常国会で審議されます。",
+      "url": "https://www.psrn.jp/topics/detail.php?id=44172",
+      "source": "PSRネットワーク",
+      "image": {
+        "src": "img/ai_00.jpg",
+        "ai": true
+      }
+    },
+    {
+      "kicker": "企業",
+      "headline": "AIエージェント新興、企業開示データ会社を買収",
+      "body": "企業向けAIエージェントを開発する米Wand AIは29日、企業の開示資料を機械で読めるデータに整えるQuantilliumの買収を発表しました。金額は非公表で、5万社超の上場企業データを企業調査や与信確認、買収時の調査に生かす狙いです。",
+      "url": "https://thenextweb.com/news/wand-ai-acquires-quantillium-financial-data-ai-agents",
+      "source": "TNW",
+      "image": {
+        "src": "https://media.thenextweb.com/2026/11/blue-ai-letters-blurred-textured-background.jpg"
+      }
+    },
+    {
+      "kicker": "相続",
+      "headline": "空き家特例は4年延長の方向、対象住宅も拡大へ",
+      "body": "2027年度の与党税制改正大綱では、相続した空き家を売る際の特別控除を4年延長し、対象を2001年末までに建てられた家屋へ広げる方向が示されました。相続登記の登録免許税の免税措置も内容を一部見直して2年延長する方向で、政府は25日に大綱を閣議決定しましたが、適用には法律の成立が必要です。",
+      "url": "https://peace-up.com/zeisei-kaisei-taikou-2027",
+      "source": "peace-up.com（司法書士による解説）",
+      "image": {
+        "src": "https://peace-up.com/wp-content/uploads/2026/12/eyecatch-zeisei-kaisei-taikou-2027.png"
+      }
+    },
+    {
+      "kicker": "農業",
+      "headline": "コメ5キロ2727円、2週ぶりの値下がり",
+      "body": "農林水産省が25日に発表した、12月14〜20日の全国のスーパーでのコメ5キロの平均価格は2727円でした。前週より7円安く、ブレンド米の値下がりが全体を押し下げました。",
+      "url": "https://www.niigata-nippo.co.jp/articles/-/968751",
+      "source": "新潟日報",
+      "image": {
+        "src": "https://niigata-nippo.ismcdn.jp/mwimgs/f/a/1200m/img_fab7c0a9efeef22c81ad30875a003fa526170.jpg?rd=202612252032"
+      }
+    }
+  ],
+  "briefs": [
+    "日銀が28日に公表した12月会合の「主な意見」では、円安による物価上振れを懸念し、利上げ見送りのリスクは大きいとの声が出ていました。",
+    "米ペンシルベニア州がWaymoの無人運転を同州で初めて認可し、フィラデルフィアでは数週間以内に無人車両が走り始める可能性があります（有料運行には追加の認可が必要）。",
+    "中国アント・グループから独立したロボット向けAI企業Robbyantが、シリーズAの資金調達を発表しました。"
+  ],
+  "column": {
+    "title": "編集後記",
+    "body": "今年最後の紙面づくりは、「守り」と「説明」の話が並びました。盗まれたコードも、黙って組み込まれた収集機能も、問われているのは信頼です。年末年始の休みに入る前に、使っていない認証情報やアプリの更新を一度見直しておくと安心です。どうぞ良いお年を。"
+  },
+  "issue_no": 48,
+  "_build": "1798582957",
+  "numbers": [
+    {
+      "value": "7,393.40",
+      "label": "S&P500（12/29 終値・▼0.34%）"
+    },
+    {
+      "value": "60,756円",
+      "label": "日経平均（12/29 終値・▲1.35%）"
+    },
+    {
+      "value": "162.68円",
+      "label": "ドル円（12/30 07:22 時点・▲0.48%）"
+    }
+  ]
+}
