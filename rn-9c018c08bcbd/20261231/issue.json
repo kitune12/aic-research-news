@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-31",
+  "top": {
+    "kicker": "金融",
+    "headline": "FRB、ほぼ全員が追加利上げを支持",
+    "subhead": "12月会合の議事要旨を公表。物価の鈍化は「停滞」、大幅利上げに備える声も",
+    "lead": "米連邦準備制度理事会（FRB）が30日に公表した12月会合の議事要旨で、ほぼすべての参加者が追加の利上げが適切になりそうだと判断していたことが分かった。",
+    "body": [
+      "12月8〜9日の会合では、政策金利を0.25％引き上げて年4.00〜4.25％とすることを全会一致で決めた。議事要旨によると、物価の伸びが目標の2％に向かう動きは止まっているとの見方が多い。2人ほどの参加者は、改善がはっきりしなければ0.25％を超える引き上げもあり得るとの考えを示した。",
+      "物価を押し上げる要因として挙がったのは、AI向けの設備投資、関税の価格転嫁、イランでの戦争に伴うエネルギー高だ。それでも大半の参加者は、中長期的には2％の目標と整合的だとみている。2027年の利上げ回数の見通しは、2回と3回に割れている。",
+      "市場では、次回の2027年1月26〜27日の会合でも0.25％の利上げがあるとの予想が出ている。一方、トランプ大統領は追加利上げに反対しており、金融政策をめぐる政治との緊張も続きそうだ。"
+    ],
+    "url": "https://www.thenationalnews.com/business/economy/2026/12/30/fed-minutes-rate-hikes/",
+    "source": "The National",
+    "image": {
+      "src": "https://www.thenationalnews.com/resizer/v2/ZFYQTELH3VHLKYM6OPPX5AJSEA.jpg?auth=16441436f12e1333d1bd6c92e259eaea7eb679635b5d0fa722e7ff4993f92f4c&smart=true&width=1200&height=630"
+    }
+  },
+  "stories": [
+    {
+      "kicker": "AI",
+      "headline": "Google、Geminiのコード流出を公表",
+      "body": "Googleは、従業員の認証情報を悪用した攻撃者がクラウド上の独立した試験環境に侵入し、Gemini 4の2モデルのコードを持ち出したと明らかにした。顧客や利用者のデータ、学習データへの不正アクセスや、モデル改ざんの痕跡は確認されていないという。同社は法執行機関と連携して対応している。",
+      "url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/",
+      "source": "9to5Google",
+      "image": {
+        "src": "https://9to5google.com/wp-content/uploads/sites/4/2025/08/google-logo-4.jpg?quality=82&strip=all&resize=1200,628"
+      }
+    },
+    {
+      "kicker": "市場",
+      "headline": "米株は3日続落、金利と技術株が重荷",
+      "body": "30日の米株式市場はダウ工業株30種平均が493ドル安の4万9962ドル、S&P500種が0.8％安の7331となった。追加利上げ観測を強めるFRB議事要旨に加え、地政学的な緊張やAIをめぐる懸念も投資家心理を冷やした。米10年債利回りは5.06％。",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
+      "source": "Yahoo Finance",
+      "image": {
+        "src": "https://s.yimg.com/lo/mysterio/api/fc29ab2a9d2461b362712f5be029a94b97e79268f2494676917fe50b0ab69c33/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-11%2Fbe804b96-70de-4d3d-aa77-c7187b9e99a8"
+      }
+    },
+    {
+      "kicker": "市場",
+      "headline": "日経平均6万1060円で大納会",
+      "body": "30日の東京市場で日経平均株価は前日比304円65銭高の6万1060円46銭、TOPIXは3981.45で年内の取引を終えた。AI関連株は開発規制への懸念で軟調だった一方、出遅れ感のあるほかの銘柄に買いが入った。",
+      "url": "https://equity.jiji.com/market_conditions/2026123000644",
+      "source": "時事エクイティ",
+      "image": {
+        "src": "https://equity.jiji.com/assets/img/common/logo_ogp.png"
+      }
+    },
+    {
+      "kicker": "AI",
+      "headline": "Oracle、OpenAI半導体へ巨額借り入れ",
+      "body": "OracleがOpenAIの独自半導体「Jalapeño」を購入するため、共同開発元のBroadcomから最大157億ドルを借りる手はずを整えたと、The Informationの報道としてロイターが伝えた。Oracleが半導体を保有してOpenAIに貸し出す形もあり得るという。ロイターは独自に確認できておらず、各社からの回答も得られていない。",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/30/oracle-borrowing-up-to-16-billion-to-buy-openai039s-jalapeo-chips-the-information-reports",
+      "source": "The Star（ロイター配信）",
+      "image": {
+        "src": "https://apicms.thestar.com.my/uploads/images/2026/12/30/4284973.jpg"
+      }
+    },
+    {
+      "kicker": "政策",
+      "headline": "NY州の先端AI規制、元日に施行",
+      "body": "ニューヨーク州のRAISE法が2027年1月1日に施行される。年間売上高5億ドル超の大規模な先端AI開発企業には、安全対策の枠組みの公開などが義務づけられる。重大な安全上の事故は、原則72時間以内に州の担当部署へ報告しなければならない。",
+      "url": "https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027",
+      "source": "Wiley",
+      "image": {
+        "src": "img/ai_00.jpg",
+        "ai": true
+      }
+    },
+    {
+      "kicker": "政策",
+      "headline": "Snap、最大5億ドルで州側と和解",
+      "body": "写真共有アプリSnapchatを運営するSnapは、子どもの利用をめぐる州司法長官らの訴えについて、最大5億ドルを支払うことで合意した。10代向けに不適切な画像の自動ぼかしを標準にし、保護者の管理機能も広げる。支払いには各州の裁判所の承認が必要となる。",
+      "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+      "source": "CNBC",
+      "image": {
+        "src": "https://image.cnbcfm.com/api/v1/image/108302255-1777989618743-gettyimages-2235601629-AXIOS_MEDIA_TRENDS.jpeg?v=1778105147&w=1920&h=1080"
+      }
+    },
+    {
+      "kicker": "開発",
+      "headline": "glibcに管理者権限を奪える欠陥",
+      "body": "Linuxの基本ライブラリglibcに、一般利用者がパスワードなしで管理者（root）権限を得られる脆弱性（CVE-2026-136270）があったと、発見した研究者側が詳細を公開した。修正は12月8日に公開済みで、調査対象の現行サポート版ディストリビューションはいずれも影響を受けた。利用者は更新の適用を確認したい。",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "source": "Wakefield",
+      "image": {
+        "src": "https://wakefield.co/og/research-glibc-lpe.png"
+      }
+    },
+    {
+      "kicker": "相続",
+      "headline": "貸付用不動産の新評価、元日から",
+      "body": "国税庁は12月21日付の通達で、相続や贈与の前5年以内に対価を払って取得・新築した貸付用不動産の評価方法を見直した。2027年1月1日以後の相続・贈与などから、原則として通常の取引価額で評価する。経過措置などの適用条件は原文で確認する必要がある。",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/261200/index.htm",
+      "source": "国税庁",
+      "image": {
+        "src": "img/ai_01.jpg",
+        "ai": true
+      }
+    },
+    {
+      "kicker": "農業",
+      "headline": "都城の鳥インフル、移動制限を解除",
+      "body": "宮崎県都城市で12月5日に確認された高病原性鳥インフルエンザ（今季国内7例目）について、発生農場から半径3km以内の移動制限が28日午前0時に解除された。防疫措置の完了から21日が経過したことを受けた対応となる。",
+      "url": "https://www.maff.go.jp/j/press/syouan/douei/261228.html",
+      "source": "農林水産省",
+      "image": {
+        "src": "img/ai_02.jpg",
+        "ai": true
+      }
+    },
+    {
+      "kicker": "SaaS",
+      "headline": "CodeRabbit、約5300万ドル調達を届け出",
+      "body": "AIによるコードレビューを手がけるCodeRabbitが、約5327万ドル分の証券を販売したと米証券取引委員会に届け出た。募集枠は約6000万ドルで、投資家は19件。届け出は12月28日付。",
+      "url": "https://aiweekly.co/alerts/coderabbit-discloses-533m-reg-d-raise-across-19-investors-in-dec-28-sec-form-d",
+      "source": "AI Weekly",
+      "image": {
+        "src": "https://aiweekly.co/sites/default/files/og-cards/alert-29716-e2f97a3198.png"
+      }
+    }
+  ],
+  "briefs": [
+    "OpenAIのCodex CloudがiPhone・iPadアプリのブラウザー上プレビューに対応。実機への導入には引き続きMacとXcodeが必要。",
+    "シンガポール当局が、Nvidia製半導体を搭載したサーバーの不正移転をめぐる共謀の疑いに関連し、Megaspeed社を起訴。",
+    "上海のロボット向けAI企業Robbyantが、シリーズAで60億元（約8億4000万ドル）を調達。"
+  ],
+  "column": {
+    "title": "編集後記",
+    "body": "大みそかの紙面は、金利、AIの守り、年明けに動き出すルールが並びました。AIは性能や投資額だけでなく、コードをどう守り、事故をどう報告するかも問われています。身近なところでは、使っている機器やサーバーの更新確認が年越し前の小さな大掃除になりそうです。どうぞよいお年を。"
+  },
+  "issue_no": 49,
+  "_build": "1798669318",
+  "numbers": [
+    {
+      "value": "7,331.44",
+      "label": "S&P500（12/30 終値・▼0.84%）"
+    },
+    {
+      "value": "61,060円",
+      "label": "日経平均（12/30 終値・▲0.50%）"
+    },
+    {
+      "value": "162.36円",
+      "label": "ドル円（12/31 07:22 時点・▼0.14%）"
+    }
+  ]
+}
