@@ -1,0 +1,144 @@
+{
+  "date": "2027-01-02",
+  "top": {
+    "kicker": "安全",
+    "headline": "欧州の銀行、サイバー攻撃でサービス制限相次ぐ",
+    "subhead": "6カ国で少なくとも18行。イタリアではIT事業者への攻撃が約500万人に影響",
+    "lead": "欧州の銀行が、オンラインサービスを止めたり絞ったりする動きを広げている。The Recordによると、この2週間で6カ国の少なくとも18行が対応した。被害を確認した例もあれば、予防措置の例もある。",
+    "body": [
+      "影響が最も大きいのはイタリアだ。223行のシステムを担うCSEがクリスマス期に攻撃を受け、約500万人がオンラインバンキングを使えなくなった。同社は顧客データや資金の盗難はないとしている。オランダでは自治体向けの銀行がセキュリティ事案を確認し、一部の給付の支払いに支障が出た。",
+      "背景としてイタリア政府は、自律的に動くAIの悪用を挙げている。同国で10月から12月28日までに記録されたサイバー事案は1422件で、前年同期の137件から急増した。ただし、欧州各地の障害を一つの攻撃として結びつけた当局はない。",
+      "欧州中央銀行の幹部は、大手行の重大事案の約4割が外部委託先に起因すると指摘してきた。英中銀は2027年のストレステストで、最先端AIによる混乱のシナリオを検証する。自社だけでなく委託先まで含めた備えと、止まった時の代替手段が問われている。"
+    ],
+    "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+    "source": "The Record",
+    "image": {
+      "src": "https://cms.therecord.media/uploads/Screenshot_2026_12_31_at_10_20_54_baa74fd010.png"
+    }
+  },
+  "stories": [
+    {
+      "kicker": "市場",
+      "headline": "米株は4日続落で越年、原油急騰と金利上昇",
+      "body": "2026年最終取引日のS&P500種株価指数は0.9%安となり、年間では6.1%の上昇で終えた。イラン情勢への警戒から北海ブレント原油は7.1%高の1バレル90.33ドル、米10年債利回りは5.21%に上昇した。精錬銅への15%関税の発表を受け、銅も約1割値上がりした。",
+      "url": "https://www.springfieldnewssun.com/nation-world/markets-dip-oil-prices-soar-and-treasury-yields-rise-to-close-out-a-turbulent-2026/article_91a964c4-4304-5ef0-9556-efb8e339c110.html",
+      "source": "Springfield News-Sun（AP通信）",
+      "image": {
+        "src": "https://bloximages.chicago2.vip.townnews.com/springfieldnewssun.com/content/tncms/assets/v3/editorial/b/d6/bd6263e1-3a44-5b38-aba1-525a538db802/6b350937972c8.image.jpg?crop=7054%2C3703%2C0%2C499&resize=1200%2C630&order=crop%2Cresize"
+      }
+    },
+    {
+      "kicker": "AI",
+      "headline": "ChatGPTデスクトップ版、設定に反しコードを送信",
+      "body": "コードリポジトリでの作業時に、未コミットの変更などがOpenAIの分析用の送信先へ送られる不具合が見つかった。学習利用や利用データ収集を拒否する設定でも起きていた。OpenAIは不具合を認めて修正し、送られたデータを削除したとしている。",
+      "url": "https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/",
+      "source": "SiliconANGLE",
+      "image": {
+        "src": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/ChatGPT.png"
+      }
+    },
+    {
+      "kicker": "AI",
+      "headline": "Anthropic、プライバシー問題を謝罪し監査へ",
+      "body": "Claudeのチャットやプロジェクトの題名が、2024年6月から2026年12月にかけて不正対策の委託先へ誤って送られていた。会話の全文は共有されていないという。同社の最高技術責任者は謝罪し、全委託先との関係と自社のデータ収集を見直すと表明した。",
+      "url": "https://www.unite.ai/anthropic-cto-apologizes-for-claude-privacy-lapses-and-launches-audits/",
+      "source": "Unite.AI",
+      "image": {
+        "src": "https://www.unite.ai/wp-content/uploads/2026/12/anthropic-cto-apologizes-for-claude-privacy-lapses-and-launches-audits.webp"
+      }
+    },
+    {
+      "kicker": "政策",
+      "headline": "NY州のAI安全法が施行、重大事故は72時間内に報告",
+      "body": "最先端AIの開発企業を対象とするRAISE法が1月1日に発効した。大手には安全対策の枠組みの公表などを義務づけ、違反には初回で最大100万ドル、再違反で最大300万ドルの民事制裁金がある。大手開発者として6社が登録を済ませた。",
+      "url": "https://www.unite.ai/new-yorks-raise-act-takes-effect-with-six-ai-developers-registered/",
+      "source": "Unite.AI",
+      "image": {
+        "src": "https://www.unite.ai/wp-content/uploads/2027/01/new-yorks-raise-act-takes-effect-with-six-ai-developers-registered.webp"
+      }
+    },
+    {
+      "kicker": "政策",
+      "headline": "中国がAI法案を公表、人による制御を明記",
+      "body": "全81条の草案が12月31日に公開され、30日間の意見募集が始まった。AIを常に人の制御下に置くことを求め、緊急時の運用中断や、処分としての停止・廃棄も盛り込んだ。安全義務などの違反には最大1000万元の罰金を定めている。",
+      "url": "https://chinafactcheck.substack.com/p/china-releases-its-draft-ai-law-full",
+      "source": "China Fact Check",
+      "image": {
+        "src": "https://substackcdn.com/image/fetch/$s_!pAlw!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F857b50ab-93ca-421c-a17a-ae99b4199f4e_1984x902.png"
+      }
+    },
+    {
+      "kicker": "政策",
+      "headline": "コロラド州、AIによる判断に開示義務",
+      "body": "雇用、住宅、融資、保険などの判断に大きく影響する自動化ソフトについて、利用の開示を義務づける規定が1月1日に始まった。不利な結果を受けた人は、誤った個人データの訂正や、可能な範囲で人による再審査を求められる。",
+      "url": "https://www.unite.ai/colorado-ai-laws-take-effect-for-automated-decisions-and-health-care/",
+      "source": "Unite.AI",
+      "image": {
+        "src": "https://www.unite.ai/wp-content/uploads/2027/01/colorado-ai-laws-take-effect-automated-decisions-health-care.webp"
+      }
+    },
+    {
+      "kicker": "相続",
+      "headline": "貸付用不動産の相続税評価、新ルール適用開始",
+      "body": "国税庁が12月に公表した通達が、2027年1月1日以後の相続・贈与などから適用される。取得や新築から5年以内の一定の貸付用不動産は、通常の取引価額を基準に評価する。市場価格と税務上の評価額の開きを是正する狙いだ。",
+      "url": "https://www.nta.go.jp/law/tsutatsu/kobetsu/hyoka/261200/index.htm",
+      "source": "国税庁",
+      "image": {}
+    },
+    {
+      "kicker": "開発",
+      "headline": "「幻覚」は試行で直せる、開発者が実験を報告",
+      "body": "開発者のアーミン・ロナッハー氏は、未知の試作言語のコンパイラーだけをAIエージェントに渡し、約5分で文法を解明して文書化させた。エラーや検証の仕組みがあれば、誤った推測の多くは繰り返しの中で修正されると論じる。同じ能力が既存システムの探索にも使える点も指摘した。",
+      "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+      "source": "Armin Ronacher's Thoughts and Writings",
+      "image": {
+        "src": "https://lucumr.pocoo.org/social/2027-01-01-agents-dont-hallucinate-social.png"
+      }
+    },
+    {
+      "kicker": "農業",
+      "headline": "農相年頭所感、価格形成と水田政策の転換を掲げる",
+      "body": "武部新農林水産相は年頭あいさつで、生産を続けられる費用を考慮した価格形成を進める方針を示した。2027年度からの新たな水田政策では、水田活用の交付金を収量に応じた単価へ見直す。",
+      "url": "https://www.jacom.or.jp/articles/jUk2k3W_DikcogzLMzkKt",
+      "source": "JAcom 農業協同組合新聞",
+      "image": {
+        "src": "https://assets.coreda.biz/jacom/b9203b8e-4873-4e75-b993-1b7bb113cffe"
+      }
+    },
+    {
+      "kicker": "新興",
+      "headline": "米航空当局、AI新興企業の株式取得権を確保",
+      "body": "米連邦航空局は、航空交通の管理を支援するAirSpace Intelligenceの株式約10%を取得できる権利を得た。当初の費用負担はなく、行使の義務もない。政府が調達先の新興企業に出資する手法には、製品を買う方が支援になるとの異論もある。",
+      "url": "https://siliconangle.com/2026/12/31/the-faa-secures-the-option-to-buy-potential-10-stake-in-ai-startup-air-space-intelligence/",
+      "source": "SiliconANGLE",
+      "image": {
+        "src": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2027-01-01-09-02-46.png"
+      }
+    }
+  ],
+  "briefs": [
+    "SpaceXSIが「Grok 5」のベータ版を公開。第三者評価の総合指数は60で、首位のモデル（65）を追う（The Decoder）",
+    "マイクロソフトが脆弱性発見向けの「MAI Cyber 2 Flash」をプレビュー顧客に提供開始。まず日本東部など3地域（Unite.AI）",
+    "River AIが2.66兆パラメーターの基盤モデル「River-1-Base」を公開。学習は60日、計算費用は約750万ドルという（SiliconANGLE）"
+  ],
+  "column": {
+    "title": "編集後記",
+    "body": "新年最初の紙面は、AIの「守り」の話が並びました。攻撃への備え、意図しないデータ送信、各地で動き出すルール。便利さを手放さないためにも、何がどこへ送られ、止まった時にどうするのかを確かめておきたいところです。仕事始めの前に、使っている道具の設定と代わりの手段を一度見直してみませんか。本年もよろしくお願いします。"
+  },
+  "issue_no": 51,
+  "_build": "1798842170",
+  "numbers": [
+    {
+      "value": "7,265.61",
+      "label": "S&P500（12/31 終値・▼0.90%）"
+    },
+    {
+      "value": "61,060円",
+      "label": "日経平均（12/30 終値・▲0.50%）"
+    },
+    {
+      "value": "162.55円",
+      "label": "ドル円（1/2 06:59 時点・▲0.08%）"
+    }
+  ]
+}
